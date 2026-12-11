@@ -1,0 +1,42 @@
+tool.exe in isolated directory
+usage: tool.exe verb <required options..> [non-required options]
+  animations <source-directory>
+  bitmap <source-file> [2d|3d|cubemaps|sprites|interface] [debug-plate?]
+  bitmaps <source-directory> [2d|3d|cubemaps|sprites|interface] [debug-plate?]
+  build-cache-file <scenario-name> <classic|remastered> [resource-map-usage<none|read|read_write>] [log-tag-loads]
+  build-resource-list <scenario-name>
+  camera-track <jma-file>
+  check-map <scenario-name>
+  check-shaders <root-directory>
+  collision-geometry <source-directory> [fix-phantom-bsp]
+  compile-shaders <xbox1|xbox1_debug|dx11|dx11_debug> <fx|psh|vsh|all>
+  copy-detail-objects <source scenario> <destination scenario>
+  dump-metagame-info
+  export-scenario-script-data-to-debug-text <scenario tag> <output file>
+  export-sounds-to-fsb sound\sfx
+  export-structure-mesh-obj [tag]
+  export-tag-to-xml <tag file> <output file>
+  export-tags-to-xml <params listing file> [ignore-structure-bsps?]
+  fbx-to-jma <in-file> <out-file> [animation-start-keyframe] [animation-end-keyframe]
+  fbx-to-jms <in-file> <out-file>
+  find-dialogue <dialogue tag> <directory>
+  fix-tags
+  hud-messages <path> [scenario-name]
+  import-device-defaults <defaults|profiles> <savegame path>
+  lightmaps <scenario-name> <bsp-name|all> <quality> <stop threshhold>
+  merge-scenery <source scenario> <destination scenario>
+  model <source-directory> [use-halo2-permutation-lod-selection-logic?]
+  physics <source-directory>
+  plate <source-path> <scale[2,8]> <alpha[0.0,1.0]> <desired_sequence_count>
+  print-tag-to-xml <tag file>
+  process-sounds <root path> <substring> <gain+|gain-|gain=|maximum-distance|minimum-distance> <value>
+  script-doc [function|global name]
+  sounds <directory-name> <xbox|wav|ogg> [ogg_only_value_flag<quality or bitrate>]
+  sounds-by-type <directory-name> <type> <round to 64 samples?>
+  structure <scenario-directory> <bsp-name> [fix-phantom-bsp]
+  structure-breakable-surfaces <bsp-name>
+  structure-lens-flares <bsp-name>
+  unicode-strings <source-directory>
+  windows-font
+
+Exit status 0x1

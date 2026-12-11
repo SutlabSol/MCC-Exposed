@@ -1,0 +1,24 @@
+tool.exe build-cache-file levels\test\tutorial\tutorial classic none
+Input scenario SHA-256 93150f2ee8256e062b49f1fb9f5ee47a36c65b815ec0bdefcc620ab9185db4a3
+WARNING hs: Did not find scripts directory for scenario, no level scripts will be used: data\levels\test\tutorial\scripts
+Successfully rebuilt 1 script files
+recompiling scripts after scenarios were merged.
+culling uncompressed model vertices...done
+culling uncompressed structure bsp vertices...done
+culling uncompressed model animation data...done
+building predicted resources for structures...done
+structure bsp 'levels\test\tutorial\tutorial' tags 0.17M, vertices 0.09M, 0 breakables
+adding bitmaps...done (709 bitmaps for 65.58M)
+adding sounds...done (979 sounds for 12.56M)
+tag headers and names are 0.18M
+streaming model vertex and index buffers...done
+streaming tags.......................done
+writing vertex and index buffers...done 6.81M
+writing tags...done (2343 tags for 5.70M)
+total tag size is 5.87M (58.13M free)
+total vbuf size is 6.90M (57.10M free)
+finalizing 90.92M...copying temporary uncompressed cache file.bin to maps\tutorial.map...done
+successfully built cache file.
+
+Exit status 0x0
+maps/tutorial.map 95335901 bytes, SHA-256 1ad85fb59cb43ddeb99f53e5003a65af543f9ae78cacf24537d39e4dca608ee3

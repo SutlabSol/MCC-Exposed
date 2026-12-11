@@ -1,0 +1,858 @@
+executable	category	section	encoding	file_offset	rva	value
+atlas_tag_play.exe	tag_subsystem	.rdata	ascii	0x101ebb0	0x101fdb0	c:\mcc\qfe1\odst\source\scenario\scenario_map_variant.h
+atlas_tag_play.exe	tag_subsystem	.rdata	ascii	0x109c0b0	0x109d2b0	c:\mcc\qfe1\odst\source\scenario\scenario.cpp
+atlas_tag_play.exe	tool_link	.rdata	ascii	0x109df70	0x109f170	Assert hit in an untracked build of ManagedBlam:
+atlas_tag_play.exe	assertion_text	.rdata	ascii	0x109e028	0x109f228	### ASSERTION FAILED:
+atlas_tag_play.exe	tag_subsystem	.rdata	ascii	0x10a4728	0x10a5928	c:\mcc\qfe1\odst\source\tag_files\tag_files.cpp
+atlas_tag_play.exe	tag_subsystem	.rdata	ascii	0x10b1650	0x10b2850	c:\mcc\qfe1\odst\source\tag_files\tag_groups.cpp
+atlas_tag_play.exe	runtime_command	.rdata	ascii	0x10b8c80	0x10b9e80	game_variant
+atlas_tag_play.exe	runtime_command	.rdata	ascii	0x10c15c0	0x10c27c0	map_name
+atlas_tag_play.exe	runtime_command	.rdata	ascii	0x10dc280	0x10dd480	game_start
+atlas_tag_play.exe	tool_link	.rdata	ascii	0x110a610	0x110b810	\tool.exe
+atlas_tag_play.exe	tag_subsystem	.rdata	ascii	0x1110bd8	0x1111dd8	c:\mcc\qfe1\odst\source\scenario\scenario_map_variant.cpp
+atlas_tag_play.exe	tag_subsystem	.rdata	ascii	0x11326a0	0x11338a0	c:\mcc\qfe1\odst\source\scenario\scenario_zone_resource_set.cpp
+atlas_tag_play.exe	tag_subsystem	.rdata	ascii	0x1133d28	0x1134f28	c:\mcc\qfe1\odst\source\scenario\scenario_definitions.cpp
+atlas_tag_play.exe	tag_subsystem	.rdata	ascii	0x113b450	0x113c650	c:\mcc\qfe1\odst\source\scenario\scenario_resource_definitions.cpp
+atlas_tag_play.exe	tag_subsystem	.rdata	ascii	0x113d358	0x113e558	c:\mcc\qfe1\odst\source\scenario\scenario_load_parameters.cpp
+atlas_tag_play.exe	tag_subsystem	.rdata	ascii	0x113d600	0x113e800	c:\mcc\qfe1\odst\source\scenario\scenario_pvs.cpp
+atlas_tag_play.exe	tag_subsystem	.rdata	ascii	0x113de08	0x113f008	c:\mcc\qfe1\odst\source\scenario\scenario_pvs_builder.cpp
+atlas_tag_play.exe	tag_subsystem	.rdata	ascii	0x1147758	0x1148958	c:\mcc\qfe1\odst\source\scenario\scenario_trigger_volumes.cpp
+atlas_tag_play.exe	tag_subsystem	.rdata	ascii	0x1147ba8	0x1148da8	c:\mcc\qfe1\odst\source\scenario\scenario_zone_resources.cpp
+atlas_tag_play.exe	tag_subsystem	.rdata	ascii	0x1148a20	0x1149c20	c:\mcc\qfe1\odst\source\scenario\scenario_audibility_builder.cpp
+atlas_tag_play.exe	tag_subsystem	.rdata	ascii	0x1149bb0	0x114adb0	c:\mcc\qfe1\odst\source\scenario\scenario_mostly_guaranteed_allocator.cpp
+atlas_tag_play.exe	tag_subsystem	.rdata	ascii	0x1150c30	0x1151e30	c:\mcc\qfe1\odst\source\tag_files\tag_groups_sync.cpp
+atlas_tag_play.exe	tag_subsystem	.rdata	ascii	0x1179c60	0x117ae60	c:\mcc\qfe1\odst\source\scenario\scenario_lightmap_definitions.cpp
+atlas_tag_play.exe	tag_subsystem	.rdata	ascii	0x1193080	0x1194280	c:\mcc\qfe1\odst\source\cache\cache_file_builder_tag_resource_manager.cpp
+atlas_tag_play.exe	tag_subsystem	.rdata	ascii	0x1194698	0x1195898	c:\mcc\qfe1\odst\source\cache\cache_file_builder.h
+atlas_tag_play.exe	tag_subsystem	.rdata	ascii	0x1195740	0x1196940	c:\mcc\qfe1\odst\source\cache\cache_file_builder_sharing_optimizer.cpp
+atlas_tag_play.exe	tag_subsystem	.rdata	ascii	0x11966c0	0x11978c0	c:\mcc\qfe1\odst\source\cache\cache_file_builder_layout_optimizer.h
+atlas_tag_play.exe	tag_subsystem	.rdata	ascii	0x119c0a0	0x119d2a0	c:\mcc\qfe1\odst\source\tag_files\tag_dependency_definitions.cpp
+atlas_tag_play.exe	tag_subsystem	.rdata	ascii	0x11a1c48	0x11a2e48	c:\mcc\qfe1\odst\source\cache\cache_file_builder.cpp
+atlas_tag_play.exe	tag_subsystem	.rdata	ascii	0x11ae9f0	0x11afbf0	c:\mcc\qfe1\odst\source\scenario\scenario_soft_ceilings.cpp
+atlas_tag_play.exe	tag_subsystem	.rdata	ascii	0x11b0a88	0x11b1c88	c:\mcc\qfe1\odst\source\scenario\scenario_interpolators.cpp
+atlas_tag_play.exe	tag_subsystem	.rdata	ascii	0x11b0ff0	0x11b21f0	c:\mcc\qfe1\odst\source\scenario\scenario_kill_trigger_volumes.cpp
+atlas_tag_play.exe	tag_subsystem	.rdata	ascii	0x11b15b0	0x11b27b0	c:\mcc\qfe1\odst\source\scenario\scenario_sky.cpp
+atlas_tag_play.exe	tag_subsystem	.rdata	ascii	0x11b6f88	0x11b8188	c:\mcc\qfe1\odst\source\cache\cache_files_windows.cpp
+atlas_tag_play.exe	tag_subsystem	.rdata	ascii	0x11bf230	0x11c0430	c:\mcc\qfe1\odst\source\cache\cache_files.cpp
+atlas_tag_play.exe	tool_command	.rdata	ascii	0x1220770	0x1221970	net_build_map_variant
+atlas_tag_play.exe	tool_command	.rdata	ascii	0x1229a88	0x122ac88	ai_verify_tags
+atlas_tag_play.exe	tag_subsystem	.rdata	ascii	0x124a148	0x124b348	c:\mcc\qfe1\odst\source\cache\cache_file_tag_api_interop.cpp
+atlas_tag_play.exe	tag_subsystem	.rdata	ascii	0x124add0	0x124bfd0	c:\mcc\qfe1\odst\source\scenario\scenario_decorator_definitions.cpp
+atlas_tag_play.exe	tag_subsystem	.rdata	ascii	0x124c130	0x124d330	c:\mcc\qfe1\odst\source\scenario\scenario_designer_zones_definitions.cpp
+atlas_tag_play.exe	tag_subsystem	.rdata	ascii	0x124c480	0x124d680	c:\mcc\qfe1\odst\source\scenario\scenario_cubemap_definitions.cpp
+atlas_tag_play.exe	tag_subsystem	.rdata	ascii	0x1252f40	0x1254140	c:\mcc\qfe1\odst\source\scenario\scenario_object_definitions.cpp
+atlas_tag_play.exe	tag_subsystem	.rdata	ascii	0x12559f0	0x1256bf0	c:\mcc\qfe1\odst\source\tag_files\tag_groups_tool.cpp
+atlas_tag_play.exe	tag_subsystem	.rdata	ascii	0x1261530	0x1262730	c:\mcc\qfe1\odst\source\scenario\scenario_zone_resource_attachment.cpp
+atlas_tag_play.exe	tag_subsystem	.rdata	ascii	0x12615d0	0x12627d0	c:\mcc\qfe1\odst\source\scenario\scenario_zone_set_multi_bsp.cpp
+atlas_tag_play.exe	tag_subsystem	.rdata	ascii	0x1262c00	0x1263e00	c:\mcc\qfe1\odst\source\tag_files\tag_file_interface.cpp
+atlas_tag_play.exe	tool_command	.rdata	ascii	0x12654d0	0x12666d0	tag_build_cache
+atlas_tag_play.exe	tag_subsystem	.rdata	ascii	0x12692f8	0x126a4f8	c:\mcc\qfe1\odst\source\cache\cache_file_bulk_reader.cpp
+atlas_tag_play.exe	tag_subsystem	.rdata	ascii	0x126cc98	0x126de98	c:\mcc\qfe1\odst\source\tag_files\tag_files_sync_pc.cpp
+atlas_tag_play.exe	tag_subsystem	.rdata	ascii	0x1273060	0x1274260	c:\mcc\qfe1\odst\source\cache\cache_file_builder_memory_override.cpp
+atlas_tag_play.exe	tag_subsystem	.rdata	ascii	0x1273190	0x1274390	c:\mcc\qfe1\odst\source\cache\cache_file_builder_windows.cpp
+atlas_tag_play.exe	tag_subsystem	.rdata	ascii	0x12735b0	0x12747b0	c:\mcc\qfe1\odst\source\cache\cache_file_builder_budgeting.cpp
+atlas_tag_play.exe	tag_subsystem	.rdata	ascii	0x1273730	0x1274930	c:\mcc\qfe1\odst\source\cache\cache_file_builder_game_resource_registrar.cpp
+atlas_tag_play.exe	tag_subsystem	.rdata	ascii	0x1274268	0x1275468	c:\mcc\qfe1\odst\source\cache\cache_file_builder_reports.cpp
+atlas_tag_play.exe	tag_subsystem	.rdata	ascii	0x1274ce0	0x1275ee0	c:\mcc\qfe1\odst\source\tag_files\tag_file_index.cpp
+atlas_tag_play.exe	tag_subsystem	.rdata	ascii	0x1275560	0x1276760	c:\mcc\qfe1\odst\source\tag_files\tag_file_index_builders.cpp
+atlas_tag_play.exe	tag_subsystem	.rdata	ascii	0x1276a40	0x1277c40	c:\mcc\qfe1\odst\source\cache\cache_file_builder_tag_resource_redirectors.cpp
+atlas_tag_play.exe	tag_subsystem	.rdata	ascii	0x1276fa0	0x12781a0	c:\mcc\qfe1\odst\source\cache\cache_file_builder_sectioned.cpp
+atlas_tag_play.exe	tag_subsystem	.rdata	ascii	0x1279090	0x127a290	c:\mcc\qfe1\odst\source\cache\cache_file_builder_layout_optimizer.cpp
+atlas_tag_play.exe	tag_subsystem	.rdata	ascii	0x127aa30	0x127bc30	c:\mcc\qfe1\odst\source\cache\cache_file_builder_resource_layout_optimizer.cpp
+atlas_tag_play.exe	tag_subsystem	.rdata	ascii	0x127ae80	0x127c080	c:\mcc\qfe1\odst\source\cache\cache_file_builder_map_usage_key.cpp
+atlas_tag_play.exe	tag_subsystem	.rdata	ascii	0x127afe8	0x127c1e8	c:\mcc\qfe1\odst\source\cache\cache_file_eslib_codec.cpp
+atlas_tag_play.exe	tag_subsystem	.rdata	ascii	0x127b2b8	0x127c4b8	c:\mcc\qfe1\odst\source\cache\cache_file_codec_helpers.h
+atlas_tag_play.exe	tag_subsystem	.rdata	ascii	0x127fa08	0x1280c08	c:\mcc\qfe1\odst\source\cache\cache_file_builder_stream.cpp
+atlas_tag_play.exe	tag_subsystem	.rdata	ascii	0x1281290	0x1282490	c:\mcc\qfe1\odst\source\cache\cache_file_builder_resource_library.cpp
+atlas_tag_play.exe	tag_subsystem	.rdata	ascii	0x12822e0	0x12834e0	c:\mcc\qfe1\odst\source\cache\cache_file_builder_tracer.cpp
+atlas_tag_play.exe	tag_subsystem	.rdata	ascii	0x1282990	0x1283b90	c:\mcc\qfe1\odst\source\cache\cache_file_builder_global_tag_registry.cpp
+atlas_tag_play.exe	tag_subsystem	.rdata	ascii	0x1282ab0	0x1283cb0	c:\mcc\qfe1\odst\source\cache\cache_file_builder_allocator.cpp
+atlas_tag_play.exe	tag_subsystem	.rdata	ascii	0x12836e8	0x12848e8	c:\mcc\qfe1\odst\source\cache\cache_file_builder_output.cpp
+atlas_tag_play.exe	tag_subsystem	.rdata	ascii	0x1284278	0x1285478	c:\mcc\qfe1\odst\source\cache\cache_file_builder_security.cpp
+atlas_tag_play.exe	tag_subsystem	.rdata	ascii	0x1293d88	0x1294f88	c:\mcc\qfe1\odst\source\scenario\scenario_scripting.cpp
+atlas_tag_play.exe	tag_subsystem	.rdata	ascii	0x1298240	0x1299440	c:\mcc\qfe1\odst\source\cache\cache_file_tag_resource_runtime.cpp
+atlas_tag_play.exe	tag_subsystem	.rdata	ascii	0x129a7d8	0x129b9d8	c:\mcc\qfe1\odst\source\cache\cache_file_io_failure.cpp
+atlas_tag_play.exe	tag_subsystem	.rdata	ascii	0x12a05e8	0x12a17e8	c:\mcc\qfe1\odst\source\tag_files\tag_file_remote_backend.cpp
+atlas_tag_play.exe	tag_subsystem	.rdata	ascii	0x12a1950	0x12a2b50	c:\mcc\qfe1\odst\source\tag_files\tag_dependency_index.cpp
+atlas_tag_play.exe	tag_subsystem	.rdata	ascii	0x12a2000	0x12a3200	c:\mcc\qfe1\odst\source\tag_files\tag_file_load_predictor_windows.cpp
+atlas_tag_play.exe	tag_subsystem	.rdata	ascii	0x12a3c50	0x12a4e50	c:\mcc\qfe1\odst\source\tag_files\tag_file_backend_resource_manager.cpp
+atlas_tag_play.exe	tag_subsystem	.rdata	ascii	0x12a5480	0x12a6680	c:\mcc\qfe1\odst\source\tag_files\tag_files_sync_host_target.cpp
+atlas_tag_play.exe	runtime_command	.rdata	ascii	0x12a5760	0x12a6960	game_start
+atlas_tag_play.exe	runtime_command	.rdata	ascii	0x12a5958	0x12a6b58	init.txt
+atlas_tag_play.exe	runtime_command	.rdata	ascii	0x12a5980	0x12a6b80	debug_menu_init.txt
+atlas_tag_play.exe	tag_subsystem	.rdata	ascii	0x12a7f80	0x12a9180	c:\mcc\qfe1\odst\source\cache\cache_file_codec_work.cpp
+atlas_tag_play.exe	tag_subsystem	.rdata	ascii	0x12aa9a0	0x12abba0	c:\mcc\qfe1\odst\source\cache\cache_file_trans_eslib_codec.cpp
+atlas_tag_play.exe	tag_subsystem	.rdata	ascii	0x12ab010	0x12ac210	c:\mcc\qfe1\odst\source\cache\cache_file_tag_resource_checksum.cpp
+atlas_tag_play.exe	tag_subsystem	.rdata	ascii	0x12abb10	0x12acd10	c:\mcc\qfe1\odst\source\cache\cache_file_builder_output_persist_streams.cpp
+atlas_tag_play.exe	tag_subsystem	.rdata	ascii	0x12abe80	0x12ad080	c:\mcc\qfe1\odst\source\cache\cache_file_codec_helpers.cpp
+atlas_tag_play.exe	tag_subsystem	.rdata	ascii	0x12b2cc0	0x12b3ec0	c:\mcc\qfe1\odst\source\cache\cache_file_tag_resource_location_table.cpp
+atlas_tag_play.exe	tag_subsystem	.rdata	ascii	0x12b3ac0	0x12b4cc0	c:\mcc\qfe1\odst\source\scenario\scenario_zone_state.cpp
+atlas_tag_play.exe	tag_subsystem	.rdata	ascii	0x12b6a78	0x12b7c78	c:\mcc\qfe1\odst\source\cache\cache_file_codec_transforms.h
+atlas_tag_play.exe	tag_subsystem	.rdata	ascii	0x12b6b98	0x12b7d98	c:\mcc\qfe1\odst\source\cache\cache_file_codec_transforms.cpp
+atlas_tag_play.exe	tag_subsystem	.rdata	ascii	0x13f66c0	0x13f78c0	c:\mcc\qfe1\odst\source\scenario\scenario_map_variant_utilities.cpp
+atlas_tag_play.exe	tag_subsystem	.rdata	ascii	0x13f6ca0	0x13f7ea0	c:\mcc\qfe1\odst\source\scenario\scenario_placement.cpp
+atlas_tag_play.exe	assertion_text	.rdata	ascii	0x13f8dd0	0x13f9fd0	assertion failed: ctx->cipher->block_size == 1 || ctx->cipher->block_size == 8 || ctx->cipher->block_size == 16
+atlas_tag_play.exe	assertion_text	.rdata	ascii	0x13f8e40	0x13fa040	assertion failed: EVP_CIPHER_CTX_iv_length(ctx) <= (int)sizeof(ctx->iv)
+atlas_tag_play.exe	assertion_text	.rdata	ascii	0x13f8e88	0x13fa088	assertion failed: bl <= (int)sizeof(ctx->buf)
+atlas_tag_play.exe	assertion_text	.rdata	ascii	0x13f8eb8	0x13fa0b8	assertion failed: b <= sizeof(ctx->buf)
+atlas_tag_play.exe	assertion_text	.rdata	ascii	0x13f8ee0	0x13fa0e0	assertion failed: b <= sizeof(ctx->final)
+atlas_tag_play.exe	assertion_text	.rdata	ascii	0x13f9d80	0x13faf80	assertion failed: l <= sizeof(c->iv)
+atlas_tag_play.exe	assertion_text	.rdata	ascii	0x13f9da8	0x13fafa8	assertion failed: j <= sizeof(c->iv)
+atlas_tag_play.exe	assertion_text	.rdata	ascii	0x1424e40	0x1426040	assertion failed: ctx->digest->md_size <= EVP_MAX_MD_SIZE
+atlas_tag_play.exe	assertion_text	.rdata	ascii	0x1425518	0x1426718	assertion failed: keylen <= sizeof(key)
+atlas_tag_play.exe	assertion_text	.rdata	ascii	0x1431c30	0x1432e30	assertion failed: EVP_CIPHER_key_length(cipher) <= (int)sizeof(md_tmp)
+atlas_tag_play.exe	assertion_text	.rdata	ascii	0x1431c78	0x1432e78	assertion failed: EVP_CIPHER_iv_length(cipher) <= 16
+atlas_tag_play.exe	assertion_text	.rdata	ascii	0x1432df0	0x1433ff0	assertion failed: l <= sizeof(iv)
+atlas_tag_play.exe	assertion_text	.rdata	ascii	0x145e308	0x145f508	assertion failed: nkey <= EVP_MAX_KEY_LENGTH
+atlas_tag_play.exe	assertion_text	.rdata	ascii	0x145e338	0x145f538	assertion failed: niv <= EVP_MAX_IV_LENGTH
+atlas_tag_play.exe	assertion_text	.rdata	ascii	0x145e528	0x145f728	assertion failed: ctx->length <= (int)sizeof(ctx->enc_data)
+atlas_tag_play.exe	assertion_text	.rdata	ascii	0x145e758	0x145f958	assertion failed: ctx->buf_len >= ctx->buf_off
+atlas_tag_play.exe	assertion_text	.rdata	ascii	0x145e788	0x145f988	assertion failed: ctx->buf_off + i < (int)sizeof(ctx->buf)
+atlas_tag_play.exe	assertion_text	.rdata	ascii	0x145e7c8	0x145f9c8	assertion failed: ctx->buf_off < (int)sizeof(ctx->buf)
+atlas_tag_play.exe	assertion_text	.rdata	ascii	0x145e800	0x145fa00	assertion failed: ctx->buf_len <= (int)sizeof(ctx->buf)
+atlas_tag_play.exe	assertion_text	.rdata	ascii	0x145e838	0x145fa38	assertion failed: i <= n
+atlas_tag_play.exe	assertion_text	.rdata	ascii	0x145e858	0x145fa58	assertion failed: ctx->buf_off <= (int)sizeof(ctx->buf)
+atlas_tag_play.exe	assertion_text	.rdata	ascii	0x145e890	0x145fa90	assertion failed: ctx->tmp_len <= 3
+atlas_tag_test.exe	tag_subsystem	.rdata	ascii	0x1015590	0x1016990	c:\mcc\qfe1\odst\source\scenario\scenario_map_variant.h
+atlas_tag_test.exe	tag_subsystem	.rdata	ascii	0x1096a60	0x1097e60	c:\mcc\qfe1\odst\source\scenario\scenario.cpp
+atlas_tag_test.exe	tool_link	.rdata	ascii	0x1098980	0x1099d80	Assert hit in an untracked build of ManagedBlam:
+atlas_tag_test.exe	assertion_text	.rdata	ascii	0x1098a38	0x1099e38	### ASSERTION FAILED:
+atlas_tag_test.exe	tag_subsystem	.rdata	ascii	0x10a14d0	0x10a28d0	c:\mcc\qfe1\odst\source\tag_files\tag_files.cpp
+atlas_tag_test.exe	tag_subsystem	.rdata	ascii	0x10ae4e8	0x10af8e8	c:\mcc\qfe1\odst\source\tag_files\tag_groups.cpp
+atlas_tag_test.exe	runtime_command	.rdata	ascii	0x10b77a8	0x10b8ba8	game_variant
+atlas_tag_test.exe	runtime_command	.rdata	ascii	0x10c00c0	0x10c14c0	map_name
+atlas_tag_test.exe	runtime_command	.rdata	ascii	0x10dad70	0x10dc170	game_start
+atlas_tag_test.exe	tool_link	.rdata	ascii	0x110dcb0	0x110f0b0	\tool.exe
+atlas_tag_test.exe	tag_subsystem	.rdata	ascii	0x1114698	0x1115a98	c:\mcc\qfe1\odst\source\scenario\scenario_map_variant.cpp
+atlas_tag_test.exe	tag_subsystem	.rdata	ascii	0x1139000	0x113a400	c:\mcc\qfe1\odst\source\scenario\scenario_zone_resource_set.cpp
+atlas_tag_test.exe	tag_subsystem	.rdata	ascii	0x113a7d8	0x113bbd8	c:\mcc\qfe1\odst\source\scenario\scenario_definitions.cpp
+atlas_tag_test.exe	tag_subsystem	.rdata	ascii	0x1140ce0	0x11420e0	c:\mcc\qfe1\odst\source\scenario\scenario_resource_definitions.cpp
+atlas_tag_test.exe	tag_subsystem	.rdata	ascii	0x1143b90	0x1144f90	c:\mcc\qfe1\odst\source\scenario\scenario_load_parameters.cpp
+atlas_tag_test.exe	tag_subsystem	.rdata	ascii	0x1143f90	0x1145390	c:\mcc\qfe1\odst\source\scenario\scenario_pvs.cpp
+atlas_tag_test.exe	tag_subsystem	.rdata	ascii	0x1144798	0x1145b98	c:\mcc\qfe1\odst\source\scenario\scenario_pvs_builder.cpp
+atlas_tag_test.exe	tag_subsystem	.rdata	ascii	0x114e308	0x114f708	c:\mcc\qfe1\odst\source\scenario\scenario_trigger_volumes.cpp
+atlas_tag_test.exe	tag_subsystem	.rdata	ascii	0x114e758	0x114fb58	c:\mcc\qfe1\odst\source\scenario\scenario_zone_resources.cpp
+atlas_tag_test.exe	tag_subsystem	.rdata	ascii	0x114f5d0	0x11509d0	c:\mcc\qfe1\odst\source\scenario\scenario_audibility_builder.cpp
+atlas_tag_test.exe	tag_subsystem	.rdata	ascii	0x1150790	0x1151b90	c:\mcc\qfe1\odst\source\scenario\scenario_mostly_guaranteed_allocator.cpp
+atlas_tag_test.exe	tag_subsystem	.rdata	ascii	0x11583d0	0x11597d0	c:\mcc\qfe1\odst\source\tag_files\tag_groups_sync.cpp
+atlas_tag_test.exe	tag_subsystem	.rdata	ascii	0x1181bf0	0x1182ff0	c:\mcc\qfe1\odst\source\scenario\scenario_lightmap_definitions.cpp
+atlas_tag_test.exe	tag_subsystem	.rdata	ascii	0x1183140	0x1184540	c:\mcc\qfe1\odst\source\scenario\scenario_faux_data_definitions.cpp
+atlas_tag_test.exe	tag_subsystem	.rdata	ascii	0x1183b00	0x1184f00	c:\mcc\qfe1\odst\source\scenario\scenario_pda_definitions.cpp
+atlas_tag_test.exe	tag_subsystem	.rdata	ascii	0x1197ca0	0x11990a0	c:\mcc\qfe1\odst\source\cache\cache_file_builder_tag_resource_manager.cpp
+atlas_tag_test.exe	tag_subsystem	.rdata	ascii	0x119c9c8	0x119ddc8	c:\mcc\qfe1\odst\source\cache\cache_file_builder.h
+atlas_tag_test.exe	tag_subsystem	.rdata	ascii	0x119d540	0x119e940	c:\mcc\qfe1\odst\source\cache\cache_file_builder_sharing_optimizer.cpp
+atlas_tag_test.exe	tag_subsystem	.rdata	ascii	0x119ea10	0x119fe10	c:\mcc\qfe1\odst\source\cache\cache_file_builder_layout_optimizer.h
+atlas_tag_test.exe	tag_subsystem	.rdata	ascii	0x11a4150	0x11a5550	c:\mcc\qfe1\odst\source\tag_files\tag_dependency_definitions.cpp
+atlas_tag_test.exe	tag_subsystem	.rdata	ascii	0x11a9ea8	0x11ab2a8	c:\mcc\qfe1\odst\source\cache\cache_file_builder.cpp
+atlas_tag_test.exe	tag_subsystem	.rdata	ascii	0x11b7ed8	0x11b92d8	c:\mcc\qfe1\odst\source\scenario\scenario_soft_ceilings.cpp
+atlas_tag_test.exe	tag_subsystem	.rdata	ascii	0x11ba068	0x11bb468	c:\mcc\qfe1\odst\source\scenario\scenario_interpolators.cpp
+atlas_tag_test.exe	tag_subsystem	.rdata	ascii	0x11ba280	0x11bb680	c:\mcc\qfe1\odst\source\scenario\scenario_kill_trigger_volumes.cpp
+atlas_tag_test.exe	tag_subsystem	.rdata	ascii	0x11babf0	0x11bbff0	c:\mcc\qfe1\odst\source\scenario\scenario_sky.cpp
+atlas_tag_test.exe	tag_subsystem	.rdata	ascii	0x11c04f8	0x11c18f8	c:\mcc\qfe1\odst\source\cache\cache_files_windows.cpp
+atlas_tag_test.exe	tag_subsystem	.rdata	ascii	0x11c8db0	0x11ca1b0	c:\mcc\qfe1\odst\source\cache\cache_files.cpp
+atlas_tag_test.exe	tag_subsystem	.rdata	ascii	0x1213f98	0x1215398	c:\mcc\qfe1\odst\source\cache\cache_file_tag_api_interop.cpp
+atlas_tag_test.exe	tag_subsystem	.rdata	ascii	0x1214310	0x1215710	c:\mcc\qfe1\odst\source\scenario\scenario_decorator_definitions.cpp
+atlas_tag_test.exe	tag_subsystem	.rdata	ascii	0x1215650	0x1216a50	c:\mcc\qfe1\odst\source\scenario\scenario_designer_zones_definitions.cpp
+atlas_tag_test.exe	tag_subsystem	.rdata	ascii	0x1216320	0x1217720	c:\mcc\qfe1\odst\source\scenario\scenario_zone_debugger_definitions.cpp
+atlas_tag_test.exe	tag_subsystem	.rdata	ascii	0x12163d0	0x12177d0	c:\mcc\qfe1\odst\source\scenario\scenario_cubemap_definitions.cpp
+atlas_tag_test.exe	tag_subsystem	.rdata	ascii	0x121d3e0	0x121e7e0	c:\mcc\qfe1\odst\source\scenario\scenario_object_definitions.cpp
+atlas_tag_test.exe	tag_subsystem	.rdata	ascii	0x121fa70	0x1220e70	c:\mcc\qfe1\odst\source\tag_files\tag_groups_tool.cpp
+atlas_tag_test.exe	tag_subsystem	.rdata	ascii	0x122b7b0	0x122cbb0	c:\mcc\qfe1\odst\source\scenario\scenario_zone_resource_attachment.cpp
+atlas_tag_test.exe	tag_subsystem	.rdata	ascii	0x122b850	0x122cc50	c:\mcc\qfe1\odst\source\scenario\scenario_zone_set_multi_bsp.cpp
+atlas_tag_test.exe	tag_subsystem	.rdata	ascii	0x122ce80	0x122e280	c:\mcc\qfe1\odst\source\tag_files\tag_file_interface.cpp
+atlas_tag_test.exe	tool_command	.rdata	ascii	0x122f740	0x1230b40	tag_build_cache
+atlas_tag_test.exe	tag_subsystem	.rdata	ascii	0x12335b8	0x12349b8	c:\mcc\qfe1\odst\source\cache\cache_file_bulk_reader.cpp
+atlas_tag_test.exe	tag_subsystem	.rdata	ascii	0x1237008	0x1238408	c:\mcc\qfe1\odst\source\tag_files\tag_files_sync_pc.cpp
+atlas_tag_test.exe	tag_subsystem	.rdata	ascii	0x123d1a0	0x123e5a0	c:\mcc\qfe1\odst\source\scenario\scenario_lightmap_matching.cpp
+atlas_tag_test.exe	tag_subsystem	.rdata	ascii	0x123d4b0	0x123e8b0	c:\mcc\qfe1\odst\source\cache\cache_file_builder_memory_override.cpp
+atlas_tag_test.exe	tag_subsystem	.rdata	ascii	0x123d5e0	0x123e9e0	c:\mcc\qfe1\odst\source\cache\cache_file_builder_windows.cpp
+atlas_tag_test.exe	tag_subsystem	.rdata	ascii	0x123da00	0x123ee00	c:\mcc\qfe1\odst\source\cache\cache_file_builder_budgeting.cpp
+atlas_tag_test.exe	tag_subsystem	.rdata	ascii	0x123db80	0x123ef80	c:\mcc\qfe1\odst\source\cache\cache_file_builder_game_resource_registrar.cpp
+atlas_tag_test.exe	tag_subsystem	.rdata	ascii	0x123e6b8	0x123fab8	c:\mcc\qfe1\odst\source\cache\cache_file_builder_reports.cpp
+atlas_tag_test.exe	tag_subsystem	.rdata	ascii	0x123f060	0x1240460	c:\mcc\qfe1\odst\source\tag_files\tag_file_index.cpp
+atlas_tag_test.exe	tag_subsystem	.rdata	ascii	0x123f9e0	0x1240de0	c:\mcc\qfe1\odst\source\tag_files\tag_file_index_builders.cpp
+atlas_tag_test.exe	tag_subsystem	.rdata	ascii	0x1240e40	0x1242240	c:\mcc\qfe1\odst\source\cache\cache_file_builder_tag_resource_redirectors.cpp
+atlas_tag_test.exe	tag_subsystem	.rdata	ascii	0x12413a0	0x12427a0	c:\mcc\qfe1\odst\source\cache\cache_file_builder_sectioned.cpp
+atlas_tag_test.exe	tag_subsystem	.rdata	ascii	0x1243490	0x1244890	c:\mcc\qfe1\odst\source\cache\cache_file_builder_layout_optimizer.cpp
+atlas_tag_test.exe	tag_subsystem	.rdata	ascii	0x1244f60	0x1246360	c:\mcc\qfe1\odst\source\cache\cache_file_builder_resource_layout_optimizer.cpp
+atlas_tag_test.exe	tag_subsystem	.rdata	ascii	0x12453b0	0x12467b0	c:\mcc\qfe1\odst\source\cache\cache_file_builder_map_usage_key.cpp
+atlas_tag_test.exe	tag_subsystem	.rdata	ascii	0x1245518	0x1246918	c:\mcc\qfe1\odst\source\cache\cache_file_eslib_codec.cpp
+atlas_tag_test.exe	tag_subsystem	.rdata	ascii	0x12457e8	0x1246be8	c:\mcc\qfe1\odst\source\cache\cache_file_codec_helpers.h
+atlas_tag_test.exe	tag_subsystem	.rdata	ascii	0x1249f28	0x124b328	c:\mcc\qfe1\odst\source\cache\cache_file_builder_stream.cpp
+atlas_tag_test.exe	tag_subsystem	.rdata	ascii	0x124b650	0x124ca50	c:\mcc\qfe1\odst\source\cache\cache_file_builder_resource_library.cpp
+atlas_tag_test.exe	tag_subsystem	.rdata	ascii	0x124c810	0x124dc10	c:\mcc\qfe1\odst\source\cache\cache_file_builder_tracer.cpp
+atlas_tag_test.exe	tag_subsystem	.rdata	ascii	0x124ceb0	0x124e2b0	c:\mcc\qfe1\odst\source\cache\cache_file_builder_global_tag_registry.cpp
+atlas_tag_test.exe	tag_subsystem	.rdata	ascii	0x124cfd0	0x124e3d0	c:\mcc\qfe1\odst\source\cache\cache_file_builder_allocator.cpp
+atlas_tag_test.exe	tag_subsystem	.rdata	ascii	0x124dc08	0x124f008	c:\mcc\qfe1\odst\source\cache\cache_file_builder_output.cpp
+atlas_tag_test.exe	tag_subsystem	.rdata	ascii	0x124e798	0x124fb98	c:\mcc\qfe1\odst\source\cache\cache_file_builder_security.cpp
+atlas_tag_test.exe	tool_command	.rdata	ascii	0x1277008	0x1278408	ai_verify_tags
+atlas_tag_test.exe	tool_command	.rdata	ascii	0x129a2a0	0x129b6a0	net_build_map_variant
+atlas_tag_test.exe	tag_subsystem	.rdata	ascii	0x12ac960	0x12add60	c:\mcc\qfe1\odst\source\cache\cache_file_tag_resource_runtime.cpp
+atlas_tag_test.exe	tag_subsystem	.rdata	ascii	0x12aef88	0x12b0388	c:\mcc\qfe1\odst\source\cache\cache_file_io_failure.cpp
+atlas_tag_test.exe	tag_subsystem	.rdata	ascii	0x12b4270	0x12b5670	c:\mcc\qfe1\odst\source\tag_files\tag_file_remote_backend.cpp
+atlas_tag_test.exe	tag_subsystem	.rdata	ascii	0x12b50a0	0x12b64a0	c:\mcc\qfe1\odst\source\tag_files\tag_dependency_index.cpp
+atlas_tag_test.exe	tag_subsystem	.rdata	ascii	0x12b5d40	0x12b7140	c:\mcc\qfe1\odst\source\tag_files\tag_file_load_predictor_windows.cpp
+atlas_tag_test.exe	tag_subsystem	.rdata	ascii	0x12b7990	0x12b8d90	c:\mcc\qfe1\odst\source\tag_files\tag_file_backend_resource_manager.cpp
+atlas_tag_test.exe	tag_subsystem	.rdata	ascii	0x12b91d0	0x12ba5d0	c:\mcc\qfe1\odst\source\tag_files\tag_files_sync_host_target.cpp
+atlas_tag_test.exe	runtime_command	.rdata	ascii	0x12b94b0	0x12ba8b0	game_start
+atlas_tag_test.exe	runtime_command	.rdata	ascii	0x12b96a8	0x12baaa8	init.txt
+atlas_tag_test.exe	runtime_command	.rdata	ascii	0x12b96d0	0x12baad0	debug_menu_init.txt
+atlas_tag_test.exe	tag_subsystem	.rdata	ascii	0x12bbcd0	0x12bd0d0	c:\mcc\qfe1\odst\source\cache\cache_file_codec_work.cpp
+atlas_tag_test.exe	tag_subsystem	.rdata	ascii	0x12be738	0x12bfb38	c:\mcc\qfe1\odst\source\cache\cache_file_trans_eslib_codec.cpp
+atlas_tag_test.exe	tag_subsystem	.rdata	ascii	0x12bed60	0x12c0160	c:\mcc\qfe1\odst\source\cache\cache_file_tag_resource_checksum.cpp
+atlas_tag_test.exe	tag_subsystem	.rdata	ascii	0x12bf850	0x12c0c50	c:\mcc\qfe1\odst\source\cache\cache_file_builder_output_persist_streams.cpp
+atlas_tag_test.exe	tag_subsystem	.rdata	ascii	0x12bfbc0	0x12c0fc0	c:\mcc\qfe1\odst\source\cache\cache_file_codec_helpers.cpp
+atlas_tag_test.exe	tag_subsystem	.rdata	ascii	0x12c1f28	0x12c3328	c:\mcc\qfe1\odst\source\scenario\scenario_scripting.cpp
+atlas_tag_test.exe	tag_subsystem	.rdata	ascii	0x12c6e00	0x12c8200	c:\mcc\qfe1\odst\source\cache\cache_file_tag_resource_location_table.cpp
+atlas_tag_test.exe	tag_subsystem	.rdata	ascii	0x12c7c00	0x12c9000	c:\mcc\qfe1\odst\source\scenario\scenario_zone_state.cpp
+atlas_tag_test.exe	tag_subsystem	.rdata	ascii	0x12cabf8	0x12cbff8	c:\mcc\qfe1\odst\source\cache\cache_file_codec_transforms.h
+atlas_tag_test.exe	tag_subsystem	.rdata	ascii	0x12cad18	0x12cc118	c:\mcc\qfe1\odst\source\cache\cache_file_codec_transforms.cpp
+atlas_tag_test.exe	tag_subsystem	.rdata	ascii	0x1418020	0x1419420	c:\mcc\qfe1\odst\source\scenario\scenario_map_variant_utilities.cpp
+atlas_tag_test.exe	tag_subsystem	.rdata	ascii	0x1418610	0x1419a10	c:\mcc\qfe1\odst\source\scenario\scenario_placement.cpp
+atlas_tag_test.exe	assertion_text	.rdata	ascii	0x141a740	0x141bb40	assertion failed: ctx->cipher->block_size == 1 || ctx->cipher->block_size == 8 || ctx->cipher->block_size == 16
+atlas_tag_test.exe	assertion_text	.rdata	ascii	0x141a7b0	0x141bbb0	assertion failed: EVP_CIPHER_CTX_iv_length(ctx) <= (int)sizeof(ctx->iv)
+atlas_tag_test.exe	assertion_text	.rdata	ascii	0x141a7f8	0x141bbf8	assertion failed: bl <= (int)sizeof(ctx->buf)
+atlas_tag_test.exe	assertion_text	.rdata	ascii	0x141a828	0x141bc28	assertion failed: b <= sizeof(ctx->buf)
+atlas_tag_test.exe	assertion_text	.rdata	ascii	0x141a850	0x141bc50	assertion failed: b <= sizeof(ctx->final)
+atlas_tag_test.exe	assertion_text	.rdata	ascii	0x141b6f0	0x141caf0	assertion failed: l <= sizeof(c->iv)
+atlas_tag_test.exe	assertion_text	.rdata	ascii	0x141b718	0x141cb18	assertion failed: j <= sizeof(c->iv)
+atlas_tag_test.exe	assertion_text	.rdata	ascii	0x14467a0	0x1447ba0	assertion failed: ctx->digest->md_size <= EVP_MAX_MD_SIZE
+atlas_tag_test.exe	assertion_text	.rdata	ascii	0x1446e78	0x1448278	assertion failed: keylen <= sizeof(key)
+atlas_tag_test.exe	assertion_text	.rdata	ascii	0x1453580	0x1454980	assertion failed: EVP_CIPHER_key_length(cipher) <= (int)sizeof(md_tmp)
+atlas_tag_test.exe	assertion_text	.rdata	ascii	0x14535c8	0x14549c8	assertion failed: EVP_CIPHER_iv_length(cipher) <= 16
+atlas_tag_test.exe	assertion_text	.rdata	ascii	0x1454740	0x1455b40	assertion failed: l <= sizeof(iv)
+atlas_tag_test.exe	assertion_text	.rdata	ascii	0x147fc58	0x1481058	assertion failed: nkey <= EVP_MAX_KEY_LENGTH
+atlas_tag_test.exe	assertion_text	.rdata	ascii	0x147fc88	0x1481088	assertion failed: niv <= EVP_MAX_IV_LENGTH
+atlas_tag_test.exe	assertion_text	.rdata	ascii	0x147fe78	0x1481278	assertion failed: ctx->length <= (int)sizeof(ctx->enc_data)
+atlas_tag_test.exe	assertion_text	.rdata	ascii	0x14800a8	0x14814a8	assertion failed: ctx->buf_len >= ctx->buf_off
+atlas_tag_test.exe	assertion_text	.rdata	ascii	0x14800d8	0x14814d8	assertion failed: ctx->buf_off + i < (int)sizeof(ctx->buf)
+atlas_tag_test.exe	assertion_text	.rdata	ascii	0x1480118	0x1481518	assertion failed: ctx->buf_off < (int)sizeof(ctx->buf)
+atlas_tag_test.exe	assertion_text	.rdata	ascii	0x1480150	0x1481550	assertion failed: ctx->buf_len <= (int)sizeof(ctx->buf)
+atlas_tag_test.exe	assertion_text	.rdata	ascii	0x1480188	0x1481588	assertion failed: i <= n
+atlas_tag_test.exe	assertion_text	.rdata	ascii	0x14801a8	0x14815a8	assertion failed: ctx->buf_off <= (int)sizeof(ctx->buf)
+atlas_tag_test.exe	assertion_text	.rdata	ascii	0x14801e0	0x14815e0	assertion failed: ctx->tmp_len <= 3
+guerilla.exe	tag_subsystem	.rdata	ascii	0xc87360	0xc88760	c:\mcc\qfe1\odst\source\guerilla\scenario_and_zone_set_dialog.cpp
+guerilla.exe	tool_command	.rdata	ascii	0xc9dec8	0xc9f2c8	bulk-import-model-folder
+guerilla.exe	tool_link	.rdata	ascii	0xc9e680	0xc9fa80	tool.exe
+guerilla.exe	tool_link	.rdata	ascii	0xc9e690	0xc9fa90	tool_fast.exe
+guerilla.exe	tag_subsystem	.rdata	ascii	0xcca110	0xccb510	c:\mcc\qfe1\odst\source\scenario\scenario_map_variant.h
+guerilla.exe	tool_link	.rdata	ascii	0xd3ef50	0xd40350	Assert hit in an untracked build of ManagedBlam:
+guerilla.exe	assertion_text	.rdata	ascii	0xd3f008	0xd40408	### ASSERTION FAILED:
+guerilla.exe	tag_subsystem	.rdata	ascii	0xd43cb0	0xd450b0	c:\mcc\qfe1\odst\source\tag_files\tag_groups.cpp
+guerilla.exe	tag_subsystem	.rdata	ascii	0xd4a298	0xd4b698	c:\mcc\qfe1\odst\source\tag_files\tag_file_index.cpp
+guerilla.exe	tag_subsystem	.rdata	ascii	0xd4cb10	0xd4df10	c:\mcc\qfe1\odst\source\tag_files\tag_files.cpp
+guerilla.exe	tag_subsystem	.rdata	ascii	0xd52598	0xd53998	c:\mcc\qfe1\odst\source\tag_files\tag_files_sync_pc.cpp
+guerilla.exe	runtime_command	.rdata	ascii	0xd64940	0xd65d40	game_variant
+guerilla.exe	runtime_command	.rdata	ascii	0xd6d228	0xd6e628	map_name
+guerilla.exe	runtime_command	.rdata	ascii	0xd87ed0	0xd892d0	game_start
+guerilla.exe	tag_subsystem	.rdata	ascii	0xd9df10	0xd9f310	c:\mcc\qfe1\odst\source\tag_files\tag_dependency_definitions.cpp
+guerilla.exe	tag_subsystem	.rdata	ascii	0xd9e5f8	0xd9f9f8	c:\mcc\qfe1\odst\source\scenario\scenario.cpp
+guerilla.exe	tag_subsystem	.rdata	ascii	0xda4a40	0xda5e40	c:\mcc\qfe1\odst\source\scenario\scenario_object_definitions.cpp
+guerilla.exe	tool_link	.rdata	ascii	0xdce878	0xdcfc78	\tool.exe
+guerilla.exe	tag_subsystem	.rdata	ascii	0xdd4078	0xdd5478	c:\mcc\qfe1\odst\source\scenario\scenario_map_variant.cpp
+guerilla.exe	tag_subsystem	.rdata	ascii	0xe097a0	0xe0aba0	c:\mcc\qfe1\odst\source\scenario\scenario_lightmap_definitions.cpp
+guerilla.exe	tag_subsystem	.rdata	ascii	0xe0ab80	0xe0bf80	c:\mcc\qfe1\odst\source\scenario\scenario_faux_data_definitions.cpp
+guerilla.exe	tag_subsystem	.rdata	ascii	0xe0b728	0xe0cb28	c:\mcc\qfe1\odst\source\scenario\scenario_definitions.cpp
+guerilla.exe	tag_subsystem	.rdata	ascii	0xe10e00	0xe12200	c:\mcc\qfe1\odst\source\scenario\scenario_pda_definitions.cpp
+guerilla.exe	tag_subsystem	.rdata	ascii	0xe18000	0xe19400	c:\mcc\qfe1\odst\source\scenario\scenario_resource_definitions.cpp
+guerilla.exe	tag_subsystem	.rdata	ascii	0xe25a30	0xe26e30	c:\mcc\qfe1\odst\source\cache\cache_file_builder_tag_resource_manager.cpp
+guerilla.exe	tag_subsystem	.rdata	ascii	0xe28b40	0xe29f40	c:\mcc\qfe1\odst\source\cache\cache_file_builder_sharing_optimizer.cpp
+guerilla.exe	tag_subsystem	.rdata	ascii	0xe2cd30	0xe2e130	c:\mcc\qfe1\odst\source\tag_files\tag_groups_sync.cpp
+guerilla.exe	tag_subsystem	.rdata	ascii	0xe2d568	0xe2e968	c:\mcc\qfe1\odst\source\cache\cache_file_builder.cpp
+guerilla.exe	tag_subsystem	.rdata	ascii	0xe2e468	0xe2f868	c:\mcc\qfe1\odst\source\scenario\scenario_soft_ceilings.cpp
+guerilla.exe	tag_subsystem	.rdata	ascii	0xe30458	0xe31858	c:\mcc\qfe1\odst\source\scenario\scenario_interpolators.cpp
+guerilla.exe	tag_subsystem	.rdata	ascii	0xe30670	0xe31a70	c:\mcc\qfe1\odst\source\scenario\scenario_kill_trigger_volumes.cpp
+guerilla.exe	tag_subsystem	.rdata	ascii	0xe34700	0xe35b00	c:\mcc\qfe1\odst\source\scenario\scenario_sky.cpp
+guerilla.exe	tag_subsystem	.rdata	ascii	0xe3a2b8	0xe3b6b8	c:\mcc\qfe1\odst\source\scenario\scenario_pvs.cpp
+guerilla.exe	tag_subsystem	.rdata	ascii	0xe3b190	0xe3c590	c:\mcc\qfe1\odst\source\cache\cache_files_windows.cpp
+guerilla.exe	runtime_command	.rdata	ascii	0xe3e520	0xe3f920	debug_menu_init.txt
+guerilla.exe	tag_subsystem	.rdata	ascii	0xe458a0	0xe46ca0	c:\mcc\qfe1\odst\source\tag_files\tag_file_interface.cpp
+guerilla.exe	tag_subsystem	.rdata	ascii	0xe46218	0xe47618	c:\mcc\qfe1\odst\source\tag_files\tag_groups_tool.cpp
+guerilla.exe	tag_subsystem	.rdata	ascii	0xe47c58	0xe49058	c:\mcc\qfe1\odst\source\cache\cache_file_bulk_reader.cpp
+guerilla.exe	tool_command	.rdata	ascii	0xe4adc0	0xe4c1c0	tag_build_cache
+guerilla.exe	tag_subsystem	.rdata	ascii	0xe4de50	0xe4f250	c:\mcc\qfe1\odst\source\scenario\scenario_zone_resource_set.cpp
+guerilla.exe	tag_subsystem	.rdata	ascii	0xe4e9a0	0xe4fda0	c:\mcc\qfe1\odst\source\scenario\scenario_load_parameters.cpp
+guerilla.exe	tag_subsystem	.rdata	ascii	0xe4ed10	0xe50110	c:\mcc\qfe1\odst\source\scenario\scenario_pvs_builder.cpp
+guerilla.exe	tag_subsystem	.rdata	ascii	0xe502d0	0xe516d0	c:\mcc\qfe1\odst\source\scenario\scenario_trigger_volumes.cpp
+guerilla.exe	tag_subsystem	.rdata	ascii	0xe505c0	0xe519c0	c:\mcc\qfe1\odst\source\scenario\scenario_zone_resources.cpp
+guerilla.exe	tag_subsystem	.rdata	ascii	0xe511c0	0xe525c0	c:\mcc\qfe1\odst\source\scenario\scenario_audibility_builder.cpp
+guerilla.exe	tag_subsystem	.rdata	ascii	0xe51a20	0xe52e20	c:\mcc\qfe1\odst\source\scenario\scenario_mostly_guaranteed_allocator.cpp
+guerilla.exe	tag_subsystem	.rdata	ascii	0xe61308	0xe62708	c:\mcc\qfe1\odst\source\cache\cache_files.cpp
+guerilla.exe	tag_subsystem	.rdata	ascii	0xea62d0	0xea76d0	c:\mcc\qfe1\odst\source\scenario\scenario_cubemap_definitions.cpp
+guerilla.exe	tag_subsystem	.rdata	ascii	0xea7d70	0xea9170	c:\mcc\qfe1\odst\source\scenario\scenario_decorator_definitions.cpp
+guerilla.exe	tag_subsystem	.rdata	ascii	0xea9700	0xeaab00	c:\mcc\qfe1\odst\source\scenario\scenario_lightmap_matching.cpp
+guerilla.exe	tag_subsystem	.rdata	ascii	0xea9a70	0xeaae70	c:\mcc\qfe1\odst\source\scenario\scenario_designer_zones_definitions.cpp
+guerilla.exe	tag_subsystem	.rdata	ascii	0xeaa640	0xeaba40	c:\mcc\qfe1\odst\source\scenario\scenario_zone_debugger_definitions.cpp
+guerilla.exe	tag_subsystem	.rdata	ascii	0xeabc68	0xead068	c:\mcc\qfe1\odst\source\cache\cache_file_builder_reports.cpp
+guerilla.exe	tag_subsystem	.rdata	ascii	0xeabf38	0xead338	c:\mcc\qfe1\odst\source\cache\cache_file_tag_api_interop.cpp
+guerilla.exe	tag_subsystem	.rdata	ascii	0xeac090	0xead490	c:\mcc\qfe1\odst\source\tag_files\tag_file_index_builders.cpp
+guerilla.exe	tag_subsystem	.rdata	ascii	0xead510	0xeae910	c:\mcc\qfe1\odst\source\cache\cache_file_eslib_codec.cpp
+guerilla.exe	tag_subsystem	.rdata	ascii	0xead758	0xeaeb58	c:\mcc\qfe1\odst\source\cache\cache_file_codec_helpers.h
+guerilla.exe	tag_subsystem	.rdata	ascii	0xeadb28	0xeaef28	c:\mcc\qfe1\odst\source\cache\cache_file_builder_stream.cpp
+guerilla.exe	tool_command	.rdata	ascii	0xed67f8	0xed7bf8	ai_verify_tags
+guerilla.exe	tool_command	.rdata	ascii	0xef9870	0xefac70	net_build_map_variant
+guerilla.exe	tag_subsystem	.rdata	ascii	0xeff510	0xf00910	c:\mcc\qfe1\odst\source\tag_files\tag_file_remote_backend.cpp
+guerilla.exe	tag_subsystem	.rdata	ascii	0xf02620	0xf03a20	c:\mcc\qfe1\odst\source\cache\cache_file_codec_work.cpp
+guerilla.exe	tag_subsystem	.rdata	ascii	0xf03280	0xf04680	c:\mcc\qfe1\odst\source\tag_files\tag_dependency_index.cpp
+guerilla.exe	tag_subsystem	.rdata	ascii	0xf036e0	0xf04ae0	c:\mcc\qfe1\odst\source\tag_files\tag_file_load_predictor_windows.cpp
+guerilla.exe	tag_subsystem	.rdata	ascii	0xf04710	0xf05b10	c:\mcc\qfe1\odst\source\tag_files\tag_file_backend_resource_manager.cpp
+guerilla.exe	tag_subsystem	.rdata	ascii	0xf07360	0xf08760	c:\mcc\qfe1\odst\source\scenario\scenario_zone_resource_attachment.cpp
+guerilla.exe	tag_subsystem	.rdata	ascii	0xf07400	0xf08800	c:\mcc\qfe1\odst\source\scenario\scenario_zone_set_multi_bsp.cpp
+guerilla.exe	tag_subsystem	.rdata	ascii	0xf13aa0	0xf14ea0	c:\mcc\qfe1\odst\source\cache\cache_file_io_failure.cpp
+guerilla.exe	tag_subsystem	.rdata	ascii	0xf15498	0xf16898	c:\mcc\qfe1\odst\source\cache\cache_file_trans_eslib_codec.cpp
+guerilla.exe	tag_subsystem	.rdata	ascii	0xf159c0	0xf16dc0	c:\mcc\qfe1\odst\source\cache\cache_file_tag_resource_checksum.cpp
+guerilla.exe	tag_subsystem	.rdata	ascii	0xf15e10	0xf17210	c:\mcc\qfe1\odst\source\cache\cache_file_codec_helpers.cpp
+guerilla.exe	tag_subsystem	.rdata	ascii	0xf16408	0xf17808	c:\mcc\qfe1\odst\source\scenario\scenario_scripting.cpp
+guerilla.exe	tag_subsystem	.rdata	ascii	0xf1a860	0xf1bc60	c:\mcc\qfe1\odst\source\cache\cache_file_codec_transforms.h
+guerilla.exe	tag_subsystem	.rdata	ascii	0xf1a980	0xf1bd80	c:\mcc\qfe1\odst\source\cache\cache_file_codec_transforms.cpp
+guerilla.exe	tag_subsystem	.rdata	ascii	0x10471d8	0x10485d8	c:\mcc\qfe1\odst\source\scenario\scenario_placement.cpp
+guerilla.exe	assertion_text	.rdata	ascii	0x104a280	0x104b680	assertion failed: ctx->cipher->block_size == 1 || ctx->cipher->block_size == 8 || ctx->cipher->block_size == 16
+guerilla.exe	assertion_text	.rdata	ascii	0x104a2f0	0x104b6f0	assertion failed: EVP_CIPHER_CTX_iv_length(ctx) <= (int)sizeof(ctx->iv)
+guerilla.exe	assertion_text	.rdata	ascii	0x104a338	0x104b738	assertion failed: bl <= (int)sizeof(ctx->buf)
+guerilla.exe	assertion_text	.rdata	ascii	0x104a368	0x104b768	assertion failed: b <= sizeof(ctx->buf)
+guerilla.exe	assertion_text	.rdata	ascii	0x104a390	0x104b790	assertion failed: b <= sizeof(ctx->final)
+guerilla.exe	assertion_text	.rdata	ascii	0x104b230	0x104c630	assertion failed: l <= sizeof(c->iv)
+guerilla.exe	assertion_text	.rdata	ascii	0x104b258	0x104c658	assertion failed: j <= sizeof(c->iv)
+guerilla.exe	assertion_text	.rdata	ascii	0x1075f08	0x1077308	assertion failed: ctx->digest->md_size <= EVP_MAX_MD_SIZE
+guerilla.exe	assertion_text	.rdata	ascii	0x1076580	0x1077980	assertion failed: keylen <= sizeof(key)
+guerilla.exe	assertion_text	.rdata	ascii	0x10828f0	0x1083cf0	assertion failed: EVP_CIPHER_key_length(cipher) <= (int)sizeof(md_tmp)
+guerilla.exe	assertion_text	.rdata	ascii	0x1082938	0x1083d38	assertion failed: EVP_CIPHER_iv_length(cipher) <= 16
+guerilla.exe	assertion_text	.rdata	ascii	0x1083a90	0x1084e90	assertion failed: l <= sizeof(iv)
+guerilla.exe	assertion_text	.rdata	ascii	0x10ae768	0x10afb68	assertion failed: nkey <= EVP_MAX_KEY_LENGTH
+guerilla.exe	assertion_text	.rdata	ascii	0x10ae798	0x10afb98	assertion failed: niv <= EVP_MAX_IV_LENGTH
+guerilla.exe	assertion_text	.rdata	ascii	0x10ae988	0x10afd88	assertion failed: ctx->length <= (int)sizeof(ctx->enc_data)
+guerilla.exe	assertion_text	.rdata	ascii	0x10aeb38	0x10aff38	assertion failed: ctx->buf_len >= ctx->buf_off
+guerilla.exe	assertion_text	.rdata	ascii	0x10aeb68	0x10aff68	assertion failed: ctx->buf_off + i < (int)sizeof(ctx->buf)
+guerilla.exe	assertion_text	.rdata	ascii	0x10aeba8	0x10affa8	assertion failed: ctx->buf_off < (int)sizeof(ctx->buf)
+guerilla.exe	assertion_text	.rdata	ascii	0x10aebe0	0x10affe0	assertion failed: ctx->buf_len <= (int)sizeof(ctx->buf)
+guerilla.exe	assertion_text	.rdata	ascii	0x10aec18	0x10b0018	assertion failed: i <= n
+guerilla.exe	assertion_text	.rdata	ascii	0x10aec38	0x10b0038	assertion failed: ctx->buf_off <= (int)sizeof(ctx->buf)
+guerilla.exe	assertion_text	.rdata	ascii	0x10aec70	0x10b0070	assertion failed: ctx->tmp_len <= 3
+guerilla.exe	tool_link	.rsrc	utf16le	0x1691998	0x4092f98	Guerilla.exe
+guerilla_play.exe	tag_subsystem	.rdata	ascii	0xc88230	0xc89430	c:\mcc\qfe1\odst\source\guerilla\scenario_and_zone_set_dialog.cpp
+guerilla_play.exe	tool_command	.rdata	ascii	0xc9ecf8	0xc9fef8	bulk-import-model-folder
+guerilla_play.exe	tool_link	.rdata	ascii	0xc9f4b0	0xca06b0	tool.exe
+guerilla_play.exe	tool_link	.rdata	ascii	0xc9f4c0	0xca06c0	tool_fast.exe
+guerilla_play.exe	tag_subsystem	.rdata	ascii	0xcc9da0	0xccafa0	c:\mcc\qfe1\odst\source\scenario\scenario_map_variant.h
+guerilla_play.exe	tool_link	.rdata	ascii	0xd39a60	0xd3ac60	Assert hit in an untracked build of ManagedBlam:
+guerilla_play.exe	assertion_text	.rdata	ascii	0xd39b18	0xd3ad18	### ASSERTION FAILED:
+guerilla_play.exe	tag_subsystem	.rdata	ascii	0xd3ca28	0xd3dc28	c:\mcc\qfe1\odst\source\tag_files\tag_groups.cpp
+guerilla_play.exe	tag_subsystem	.rdata	ascii	0xd41810	0xd42a10	c:\mcc\qfe1\odst\source\tag_files\tag_file_index.cpp
+guerilla_play.exe	tag_subsystem	.rdata	ascii	0xd43f40	0xd45140	c:\mcc\qfe1\odst\source\tag_files\tag_files.cpp
+guerilla_play.exe	tag_subsystem	.rdata	ascii	0xd49950	0xd4ab50	c:\mcc\qfe1\odst\source\tag_files\tag_files_sync_pc.cpp
+guerilla_play.exe	runtime_command	.rdata	ascii	0xd5c060	0xd5d260	game_variant
+guerilla_play.exe	runtime_command	.rdata	ascii	0xd64968	0xd65b68	map_name
+guerilla_play.exe	runtime_command	.rdata	ascii	0xd7f610	0xd80810	game_start
+guerilla_play.exe	tag_subsystem	.rdata	ascii	0xd94fd0	0xd961d0	c:\mcc\qfe1\odst\source\tag_files\tag_dependency_definitions.cpp
+guerilla_play.exe	tag_subsystem	.rdata	ascii	0xd95268	0xd96468	c:\mcc\qfe1\odst\source\scenario\scenario.cpp
+guerilla_play.exe	tag_subsystem	.rdata	ascii	0xd9b110	0xd9c310	c:\mcc\qfe1\odst\source\scenario\scenario_object_definitions.cpp
+guerilla_play.exe	tool_link	.rdata	ascii	0xdc2710	0xdc3910	\tool.exe
+guerilla_play.exe	tag_subsystem	.rdata	ascii	0xdc7aa8	0xdc8ca8	c:\mcc\qfe1\odst\source\scenario\scenario_map_variant.cpp
+guerilla_play.exe	tag_subsystem	.rdata	ascii	0xdfa2b0	0xdfb4b0	c:\mcc\qfe1\odst\source\scenario\scenario_lightmap_definitions.cpp
+guerilla_play.exe	tag_subsystem	.rdata	ascii	0xdfc028	0xdfd228	c:\mcc\qfe1\odst\source\scenario\scenario_definitions.cpp
+guerilla_play.exe	tag_subsystem	.rdata	ascii	0xe09850	0xe0aa50	c:\mcc\qfe1\odst\source\scenario\scenario_resource_definitions.cpp
+guerilla_play.exe	tag_subsystem	.rdata	ascii	0xe18d50	0xe19f50	c:\mcc\qfe1\odst\source\cache\cache_file_builder_tag_resource_manager.cpp
+guerilla_play.exe	tag_subsystem	.rdata	ascii	0xe197a0	0xe1a9a0	c:\mcc\qfe1\odst\source\cache\cache_file_builder_sharing_optimizer.cpp
+guerilla_play.exe	tag_subsystem	.rdata	ascii	0xe1d228	0xe1e428	c:\mcc\qfe1\odst\source\tag_files\tag_groups_sync.cpp
+guerilla_play.exe	tag_subsystem	.rdata	ascii	0xe1dbc0	0xe1edc0	c:\mcc\qfe1\odst\source\cache\cache_file_builder.cpp
+guerilla_play.exe	tag_subsystem	.rdata	ascii	0xe1e160	0xe1f360	c:\mcc\qfe1\odst\source\scenario\scenario_soft_ceilings.cpp
+guerilla_play.exe	tag_subsystem	.rdata	ascii	0xe200d8	0xe212d8	c:\mcc\qfe1\odst\source\scenario\scenario_interpolators.cpp
+guerilla_play.exe	tag_subsystem	.rdata	ascii	0xe20640	0xe21840	c:\mcc\qfe1\odst\source\scenario\scenario_kill_trigger_volumes.cpp
+guerilla_play.exe	tag_subsystem	.rdata	ascii	0xe24120	0xe25320	c:\mcc\qfe1\odst\source\scenario\scenario_sky.cpp
+guerilla_play.exe	tag_subsystem	.rdata	ascii	0xe29dd8	0xe2afd8	c:\mcc\qfe1\odst\source\scenario\scenario_pvs.cpp
+guerilla_play.exe	tag_subsystem	.rdata	ascii	0xe2ac40	0xe2be40	c:\mcc\qfe1\odst\source\cache\cache_files_windows.cpp
+guerilla_play.exe	runtime_command	.rdata	ascii	0xe2dbf0	0xe2edf0	debug_menu_init.txt
+guerilla_play.exe	tag_subsystem	.rdata	ascii	0xe34c40	0xe35e40	c:\mcc\qfe1\odst\source\tag_files\tag_file_interface.cpp
+guerilla_play.exe	tag_subsystem	.rdata	ascii	0xe35598	0xe36798	c:\mcc\qfe1\odst\source\tag_files\tag_groups_tool.cpp
+guerilla_play.exe	tag_subsystem	.rdata	ascii	0xe36b68	0xe37d68	c:\mcc\qfe1\odst\source\cache\cache_file_bulk_reader.cpp
+guerilla_play.exe	tool_command	.rdata	ascii	0xe39c30	0xe3ae30	tag_build_cache
+guerilla_play.exe	tag_subsystem	.rdata	ascii	0xe3cc50	0xe3de50	c:\mcc\qfe1\odst\source\scenario\scenario_zone_resource_set.cpp
+guerilla_play.exe	tag_subsystem	.rdata	ascii	0xe3d8d0	0xe3ead0	c:\mcc\qfe1\odst\source\scenario\scenario_load_parameters.cpp
+guerilla_play.exe	tag_subsystem	.rdata	ascii	0xe3db10	0xe3ed10	c:\mcc\qfe1\odst\source\scenario\scenario_pvs_builder.cpp
+guerilla_play.exe	tag_subsystem	.rdata	ascii	0xe3ef70	0xe40170	c:\mcc\qfe1\odst\source\scenario\scenario_trigger_volumes.cpp
+guerilla_play.exe	tag_subsystem	.rdata	ascii	0xe3f260	0xe40460	c:\mcc\qfe1\odst\source\scenario\scenario_zone_resources.cpp
+guerilla_play.exe	tag_subsystem	.rdata	ascii	0xe3fe60	0xe41060	c:\mcc\qfe1\odst\source\scenario\scenario_audibility_builder.cpp
+guerilla_play.exe	tag_subsystem	.rdata	ascii	0xe40750	0xe41950	c:\mcc\qfe1\odst\source\scenario\scenario_mostly_guaranteed_allocator.cpp
+guerilla_play.exe	tag_subsystem	.rdata	ascii	0xe4f4d8	0xe506d8	c:\mcc\qfe1\odst\source\cache\cache_files.cpp
+guerilla_play.exe	tool_command	.rdata	ascii	0xeab380	0xeac580	net_build_map_variant
+guerilla_play.exe	tool_command	.rdata	ascii	0xeb45e8	0xeb57e8	ai_verify_tags
+guerilla_play.exe	tag_subsystem	.rdata	ascii	0xedbf50	0xedd150	c:\mcc\qfe1\odst\source\scenario\scenario_cubemap_definitions.cpp
+guerilla_play.exe	tag_subsystem	.rdata	ascii	0xede2d0	0xedf4d0	c:\mcc\qfe1\odst\source\scenario\scenario_decorator_definitions.cpp
+guerilla_play.exe	tag_subsystem	.rdata	ascii	0xedfd80	0xee0f80	c:\mcc\qfe1\odst\source\scenario\scenario_designer_zones_definitions.cpp
+guerilla_play.exe	tag_subsystem	.rdata	ascii	0xee1568	0xee2768	c:\mcc\qfe1\odst\source\cache\cache_file_builder_reports.cpp
+guerilla_play.exe	tag_subsystem	.rdata	ascii	0xee1838	0xee2a38	c:\mcc\qfe1\odst\source\cache\cache_file_tag_api_interop.cpp
+guerilla_play.exe	tag_subsystem	.rdata	ascii	0xee1990	0xee2b90	c:\mcc\qfe1\odst\source\tag_files\tag_file_index_builders.cpp
+guerilla_play.exe	tag_subsystem	.rdata	ascii	0xee2ea0	0xee40a0	c:\mcc\qfe1\odst\source\cache\cache_file_eslib_codec.cpp
+guerilla_play.exe	tag_subsystem	.rdata	ascii	0xee30e8	0xee42e8	c:\mcc\qfe1\odst\source\cache\cache_file_codec_helpers.h
+guerilla_play.exe	tag_subsystem	.rdata	ascii	0xee34b8	0xee46b8	c:\mcc\qfe1\odst\source\cache\cache_file_builder_stream.cpp
+guerilla_play.exe	tag_subsystem	.rdata	ascii	0xeebf38	0xeed138	c:\mcc\qfe1\odst\source\tag_files\tag_file_remote_backend.cpp
+guerilla_play.exe	tag_subsystem	.rdata	ascii	0xeef030	0xef0230	c:\mcc\qfe1\odst\source\cache\cache_file_codec_work.cpp
+guerilla_play.exe	tag_subsystem	.rdata	ascii	0xeefe58	0xef1058	c:\mcc\qfe1\odst\source\tag_files\tag_dependency_index.cpp
+guerilla_play.exe	tag_subsystem	.rdata	ascii	0xef00f0	0xef12f0	c:\mcc\qfe1\odst\source\tag_files\tag_file_load_predictor_windows.cpp
+guerilla_play.exe	tag_subsystem	.rdata	ascii	0xef10b0	0xef22b0	c:\mcc\qfe1\odst\source\tag_files\tag_file_backend_resource_manager.cpp
+guerilla_play.exe	tag_subsystem	.rdata	ascii	0xef3d00	0xef4f00	c:\mcc\qfe1\odst\source\scenario\scenario_zone_resource_attachment.cpp
+guerilla_play.exe	tag_subsystem	.rdata	ascii	0xef3da0	0xef4fa0	c:\mcc\qfe1\odst\source\scenario\scenario_zone_set_multi_bsp.cpp
+guerilla_play.exe	tag_subsystem	.rdata	ascii	0xefca18	0xefdc18	c:\mcc\qfe1\odst\source\scenario\scenario_scripting.cpp
+guerilla_play.exe	tag_subsystem	.rdata	ascii	0xeff5b8	0xf007b8	c:\mcc\qfe1\odst\source\cache\cache_file_io_failure.cpp
+guerilla_play.exe	tag_subsystem	.rdata	ascii	0xf01a70	0xf02c70	c:\mcc\qfe1\odst\source\cache\cache_file_trans_eslib_codec.cpp
+guerilla_play.exe	tag_subsystem	.rdata	ascii	0xf01fe0	0xf031e0	c:\mcc\qfe1\odst\source\cache\cache_file_tag_resource_checksum.cpp
+guerilla_play.exe	tag_subsystem	.rdata	ascii	0xf02430	0xf03630	c:\mcc\qfe1\odst\source\cache\cache_file_codec_helpers.cpp
+guerilla_play.exe	tag_subsystem	.rdata	ascii	0xf06a18	0xf07c18	c:\mcc\qfe1\odst\source\cache\cache_file_codec_transforms.h
+guerilla_play.exe	tag_subsystem	.rdata	ascii	0xf06b38	0xf07d38	c:\mcc\qfe1\odst\source\cache\cache_file_codec_transforms.cpp
+guerilla_play.exe	tag_subsystem	.rdata	ascii	0x1026318	0x1027518	c:\mcc\qfe1\odst\source\scenario\scenario_placement.cpp
+guerilla_play.exe	assertion_text	.rdata	ascii	0x10293a0	0x102a5a0	assertion failed: ctx->cipher->block_size == 1 || ctx->cipher->block_size == 8 || ctx->cipher->block_size == 16
+guerilla_play.exe	assertion_text	.rdata	ascii	0x1029410	0x102a610	assertion failed: EVP_CIPHER_CTX_iv_length(ctx) <= (int)sizeof(ctx->iv)
+guerilla_play.exe	assertion_text	.rdata	ascii	0x1029458	0x102a658	assertion failed: bl <= (int)sizeof(ctx->buf)
+guerilla_play.exe	assertion_text	.rdata	ascii	0x1029488	0x102a688	assertion failed: b <= sizeof(ctx->buf)
+guerilla_play.exe	assertion_text	.rdata	ascii	0x10294b0	0x102a6b0	assertion failed: b <= sizeof(ctx->final)
+guerilla_play.exe	assertion_text	.rdata	ascii	0x102a350	0x102b550	assertion failed: l <= sizeof(c->iv)
+guerilla_play.exe	assertion_text	.rdata	ascii	0x102a378	0x102b578	assertion failed: j <= sizeof(c->iv)
+guerilla_play.exe	assertion_text	.rdata	ascii	0x1055038	0x1056238	assertion failed: ctx->digest->md_size <= EVP_MAX_MD_SIZE
+guerilla_play.exe	assertion_text	.rdata	ascii	0x10556b0	0x10568b0	assertion failed: keylen <= sizeof(key)
+guerilla_play.exe	assertion_text	.rdata	ascii	0x1061a20	0x1062c20	assertion failed: EVP_CIPHER_key_length(cipher) <= (int)sizeof(md_tmp)
+guerilla_play.exe	assertion_text	.rdata	ascii	0x1061a68	0x1062c68	assertion failed: EVP_CIPHER_iv_length(cipher) <= 16
+guerilla_play.exe	assertion_text	.rdata	ascii	0x1062bc0	0x1063dc0	assertion failed: l <= sizeof(iv)
+guerilla_play.exe	assertion_text	.rdata	ascii	0x108d898	0x108ea98	assertion failed: nkey <= EVP_MAX_KEY_LENGTH
+guerilla_play.exe	assertion_text	.rdata	ascii	0x108d8c8	0x108eac8	assertion failed: niv <= EVP_MAX_IV_LENGTH
+guerilla_play.exe	assertion_text	.rdata	ascii	0x108dab8	0x108ecb8	assertion failed: ctx->length <= (int)sizeof(ctx->enc_data)
+guerilla_play.exe	assertion_text	.rdata	ascii	0x108dc68	0x108ee68	assertion failed: ctx->buf_len >= ctx->buf_off
+guerilla_play.exe	assertion_text	.rdata	ascii	0x108dc98	0x108ee98	assertion failed: ctx->buf_off + i < (int)sizeof(ctx->buf)
+guerilla_play.exe	assertion_text	.rdata	ascii	0x108dcd8	0x108eed8	assertion failed: ctx->buf_off < (int)sizeof(ctx->buf)
+guerilla_play.exe	assertion_text	.rdata	ascii	0x108dd10	0x108ef10	assertion failed: ctx->buf_len <= (int)sizeof(ctx->buf)
+guerilla_play.exe	assertion_text	.rdata	ascii	0x108dd48	0x108ef48	assertion failed: i <= n
+guerilla_play.exe	assertion_text	.rdata	ascii	0x108dd68	0x108ef68	assertion failed: ctx->buf_off <= (int)sizeof(ctx->buf)
+guerilla_play.exe	assertion_text	.rdata	ascii	0x108dda0	0x108efa0	assertion failed: ctx->tmp_len <= 3
+guerilla_play.exe	tool_link	.rsrc	utf16le	0x1652798	0x3f30f98	Guerilla.exe
+sapien.exe	tag_subsystem	.rdata	ascii	0xdf9180	0xdfa580	c:\mcc\qfe1\odst\source\sapien\scenario_object_placement_picker.cpp
+sapien.exe	tag_subsystem	.rdata	ascii	0xe035f0	0xe049f0	c:\mcc\qfe1\odst\source\sapien\scenario_nonobject_block_field_extractor.h
+sapien.exe	tag_subsystem	.rdata	ascii	0xe041c0	0xe055c0	c:\mcc\qfe1\odst\source\sapien\scenario_object_node_information_factory.cpp
+sapien.exe	tag_subsystem	.rdata	ascii	0xe05f80	0xe07380	c:\mcc\qfe1\odst\source\sapien\scenario_block_field_extractor.cpp
+sapien.exe	tag_subsystem	.rdata	ascii	0xe066f8	0xe07af8	c:\mcc\qfe1\odst\source\sapien\scenario_object_collection.cpp
+sapien.exe	tag_subsystem	.rdata	ascii	0xe0b9d0	0xe0cdd0	c:\mcc\qfe1\odst\source\sapien\scenario_resource_layer_hierarchy_view_message_handler.cpp
+sapien.exe	tag_subsystem	.rdata	ascii	0xe0ced0	0xe0e2d0	c:\mcc\qfe1\odst\source\sapien\scenario_object_node_helper.cpp
+sapien.exe	tag_subsystem	.rdata	ascii	0xe0e1d0	0xe0f5d0	c:\mcc\qfe1\odst\source\sapien\scenario_type_list_dlg.cpp
+sapien.exe	tag_subsystem	.rdata	ascii	0xe50f80	0xe52380	c:\mcc\qfe1\odst\source\scenario\scenario_map_variant.h
+sapien.exe	tool_link	.rdata	ascii	0xef5450	0xef6850	Assert hit in an untracked build of ManagedBlam:
+sapien.exe	assertion_text	.rdata	ascii	0xef5508	0xef6908	### ASSERTION FAILED:
+sapien.exe	tag_subsystem	.rdata	ascii	0xefa260	0xefb660	c:\mcc\qfe1\odst\source\tag_files\tag_groups.cpp
+sapien.exe	tag_subsystem	.rdata	ascii	0xf03a38	0xf04e38	c:\mcc\qfe1\odst\source\tag_files\tag_files.cpp
+sapien.exe	tag_subsystem	.rdata	ascii	0xf10b40	0xf11f40	c:\mcc\qfe1\odst\source\scenario\scenario.cpp
+sapien.exe	tag_subsystem	.rdata	ascii	0xf13850	0xf14c50	c:\mcc\qfe1\odst\source\scenario\scenario_object_definitions.cpp
+sapien.exe	runtime_command	.rdata	ascii	0xf1c948	0xf1dd48	game_variant
+sapien.exe	runtime_command	.rdata	ascii	0xf24f58	0xf26358	map_name
+sapien.exe	runtime_command	.rdata	ascii	0xf3fbf0	0xf40ff0	game_start
+sapien.exe	tag_subsystem	.rdata	ascii	0xf43398	0xf44798	c:\mcc\qfe1\odst\source\scenario\scenario_definitions.cpp
+sapien.exe	tag_subsystem	.rdata	ascii	0xf4ecb0	0xf500b0	c:\mcc\qfe1\odst\source\scenario\scenario_trigger_volumes.cpp
+sapien.exe	tag_subsystem	.rdata	ascii	0xf58400	0xf59800	c:\mcc\qfe1\odst\source\scenario\scenario_resource_definitions.cpp
+sapien.exe	tag_subsystem	.rdata	ascii	0xf5b1e0	0xf5c5e0	c:\mcc\qfe1\odst\source\scenario\scenario_decorator_definitions.cpp
+sapien.exe	tag_subsystem	.rdata	ascii	0xf60d18	0xf62118	c:\mcc\qfe1\odst\source\scenario\scenario_scripting.cpp
+sapien.exe	tag_subsystem	.rdata	ascii	0xf64740	0xf65b40	c:\mcc\qfe1\odst\source\scenario\scenario_designer_zones_definitions.cpp
+sapien.exe	tag_subsystem	.rdata	ascii	0xf7f8e0	0xf80ce0	c:\mcc\qfe1\odst\source\scenario\scenario_pvs_builder.cpp
+sapien.exe	tag_subsystem	.rdata	ascii	0xfb2428	0xfb3828	c:\mcc\qfe1\odst\source\scenario\scenario_map_variant.cpp
+sapien.exe	tool_link	.rdata	ascii	0xfbbde0	0xfbd1e0	\tool.exe
+sapien.exe	tag_subsystem	.rdata	ascii	0xfdbf10	0xfdd310	c:\mcc\qfe1\odst\source\scenario\scenario_lightmap_definitions.cpp
+sapien.exe	tag_subsystem	.rdata	ascii	0xfdd230	0xfde630	c:\mcc\qfe1\odst\source\scenario\scenario_faux_data_definitions.cpp
+sapien.exe	tag_subsystem	.rdata	ascii	0xfddbc8	0xfdefc8	c:\mcc\qfe1\odst\source\scenario\scenario_pda_definitions.cpp
+sapien.exe	tag_subsystem	.rdata	ascii	0xfeff40	0xff1340	c:\mcc\qfe1\odst\source\cache\cache_file_builder_tag_resource_manager.cpp
+sapien.exe	tag_subsystem	.rdata	ascii	0xff3070	0xff4470	c:\mcc\qfe1\odst\source\cache\cache_file_builder_sharing_optimizer.cpp
+sapien.exe	tag_subsystem	.rdata	ascii	0xff4820	0xff5c20	c:\mcc\qfe1\odst\source\tag_files\tag_dependency_definitions.cpp
+sapien.exe	tag_subsystem	.rdata	ascii	0xff7df8	0xff91f8	c:\mcc\qfe1\odst\source\tag_files\tag_groups_sync.cpp
+sapien.exe	tag_subsystem	.rdata	ascii	0xff8738	0xff9b38	c:\mcc\qfe1\odst\source\cache\cache_file_builder.cpp
+sapien.exe	tag_subsystem	.rdata	ascii	0x1007340	0x1008740	c:\mcc\qfe1\odst\source\scenario\scenario_zone_resource_set.cpp
+sapien.exe	tag_subsystem	.rdata	ascii	0x1007e38	0x1009238	c:\mcc\qfe1\odst\source\scenario\scenario_load_parameters.cpp
+sapien.exe	tag_subsystem	.rdata	ascii	0x1008240	0x1009640	c:\mcc\qfe1\odst\source\scenario\scenario_pvs.cpp
+sapien.exe	tag_subsystem	.rdata	ascii	0x1009d68	0x100b168	c:\mcc\qfe1\odst\source\scenario\scenario_zone_resources.cpp
+sapien.exe	tag_subsystem	.rdata	ascii	0x100a940	0x100bd40	c:\mcc\qfe1\odst\source\scenario\scenario_audibility_builder.cpp
+sapien.exe	tag_subsystem	.rdata	ascii	0x100b1a0	0x100c5a0	c:\mcc\qfe1\odst\source\scenario\scenario_mostly_guaranteed_allocator.cpp
+sapien.exe	tag_subsystem	.rdata	ascii	0x100bed8	0x100d2d8	c:\mcc\qfe1\odst\source\scenario\scenario_soft_ceilings.cpp
+sapien.exe	tag_subsystem	.rdata	ascii	0x100dc38	0x100f038	c:\mcc\qfe1\odst\source\scenario\scenario_interpolators.cpp
+sapien.exe	tag_subsystem	.rdata	ascii	0x100de50	0x100f250	c:\mcc\qfe1\odst\source\scenario\scenario_kill_trigger_volumes.cpp
+sapien.exe	tag_subsystem	.rdata	ascii	0x100f610	0x1010a10	c:\mcc\qfe1\odst\source\scenario\scenario_sky.cpp
+sapien.exe	tag_subsystem	.rdata	ascii	0x1011ca0	0x10130a0	c:\mcc\qfe1\odst\source\cache\cache_files_windows.cpp
+sapien.exe	tool_command	.rdata	ascii	0x1037fc8	0x10393c8	ai_verify_tags
+sapien.exe	tool_command	.rdata	ascii	0x105b240	0x105c640	net_build_map_variant
+sapien.exe	tag_subsystem	.rdata	ascii	0x106a3c0	0x106b7c0	c:\mcc\qfe1\odst\source\scenario\scenario_zone_debugger_definitions.cpp
+sapien.exe	tag_subsystem	.rdata	ascii	0x106a470	0x106b870	c:\mcc\qfe1\odst\source\scenario\scenario_cubemap_definitions.cpp
+sapien.exe	tag_subsystem	.rdata	ascii	0x106ea08	0x106fe08	c:\mcc\qfe1\odst\source\cache\cache_files.cpp
+sapien.exe	tag_subsystem	.rdata	ascii	0x106eab8	0x106feb8	c:\mcc\qfe1\odst\source\tag_files\tag_groups_tool.cpp
+sapien.exe	tag_subsystem	.rdata	ascii	0x107d270	0x107e670	c:\mcc\qfe1\odst\source\tag_files\tag_files_sync_pc.cpp
+sapien.exe	tag_subsystem	.rdata	ascii	0x1080a78	0x1081e78	c:\mcc\qfe1\odst\source\cache\cache_file_builder_stream.cpp
+sapien.exe	tag_subsystem	.rdata	ascii	0x1091088	0x1092488	c:\mcc\qfe1\odst\source\cache\cache_file_tag_api_interop.cpp
+sapien.exe	tag_subsystem	.rdata	ascii	0x109bea0	0x109d2a0	c:\mcc\qfe1\odst\source\tag_files\tag_file_interface.cpp
+sapien.exe	tag_subsystem	.rdata	ascii	0x10b4880	0x10b5c80	c:\mcc\qfe1\odst\source\scenario\scenario_lightmap_matching.cpp
+sapien.exe	tag_subsystem	.rdata	ascii	0x10b4f08	0x10b6308	c:\mcc\qfe1\odst\source\cache\cache_file_builder_reports.cpp
+sapien.exe	tag_subsystem	.rdata	ascii	0x10b51b8	0x10b65b8	c:\mcc\qfe1\odst\source\tag_files\tag_file_index.cpp
+sapien.exe	tag_subsystem	.rdata	ascii	0x10b59c0	0x10b6dc0	c:\mcc\qfe1\odst\source\tag_files\tag_file_index_builders.cpp
+sapien.exe	tag_subsystem	.rdata	ascii	0x10b6e50	0x10b8250	c:\mcc\qfe1\odst\source\cache\cache_file_eslib_codec.cpp
+sapien.exe	tag_subsystem	.rdata	ascii	0x10b7098	0x10b8498	c:\mcc\qfe1\odst\source\cache\cache_file_codec_helpers.h
+sapien.exe	tool_command	.rdata	ascii	0x10bbe70	0x10bd270	tag_build_cache
+sapien.exe	tag_subsystem	.rdata	ascii	0x10bd228	0x10be628	c:\mcc\qfe1\odst\source\cache\cache_file_bulk_reader.cpp
+sapien.exe	tag_subsystem	.rdata	ascii	0x10bfd00	0x10c1100	c:\mcc\qfe1\odst\source\scenario\scenario_zone_resource_attachment.cpp
+sapien.exe	tag_subsystem	.rdata	ascii	0x10bfda0	0x10c11a0	c:\mcc\qfe1\odst\source\scenario\scenario_zone_set_multi_bsp.cpp
+sapien.exe	tag_subsystem	.rdata	ascii	0x10c51f8	0x10c65f8	c:\mcc\qfe1\odst\source\cache\cache_file_io_failure.cpp
+sapien.exe	runtime_command	.rdata	ascii	0x10cabe0	0x10cbfe0	debug_menu_init.txt
+sapien.exe	tag_subsystem	.rdata	ascii	0x10cfdb8	0x10d11b8	c:\mcc\qfe1\odst\source\cache\cache_file_trans_eslib_codec.cpp
+sapien.exe	tag_subsystem	.rdata	ascii	0x10d02e0	0x10d16e0	c:\mcc\qfe1\odst\source\cache\cache_file_tag_resource_checksum.cpp
+sapien.exe	tag_subsystem	.rdata	ascii	0x10d0730	0x10d1b30	c:\mcc\qfe1\odst\source\cache\cache_file_codec_helpers.cpp
+sapien.exe	tag_subsystem	.rdata	ascii	0x10d1d78	0x10d3178	c:\mcc\qfe1\odst\source\tag_files\tag_file_remote_backend.cpp
+sapien.exe	tag_subsystem	.rdata	ascii	0x10d26c0	0x10d3ac0	c:\mcc\qfe1\odst\source\tag_files\tag_dependency_index.cpp
+sapien.exe	tag_subsystem	.rdata	ascii	0x10d2b20	0x10d3f20	c:\mcc\qfe1\odst\source\tag_files\tag_file_load_predictor_windows.cpp
+sapien.exe	tag_subsystem	.rdata	ascii	0x10d3700	0x10d4b00	c:\mcc\qfe1\odst\source\tag_files\tag_file_backend_resource_manager.cpp
+sapien.exe	tag_subsystem	.rdata	ascii	0x10d65f0	0x10d79f0	c:\mcc\qfe1\odst\source\cache\cache_file_codec_work.cpp
+sapien.exe	tag_subsystem	.rdata	ascii	0x10da0c0	0x10db4c0	c:\mcc\qfe1\odst\source\cache\cache_file_codec_transforms.h
+sapien.exe	tag_subsystem	.rdata	ascii	0x10da1e0	0x10db5e0	c:\mcc\qfe1\odst\source\cache\cache_file_codec_transforms.cpp
+sapien.exe	tag_subsystem	.rdata	ascii	0x11f5ab0	0x11f6eb0	c:\mcc\qfe1\odst\source\scenario\scenario_map_variant_utilities.cpp
+sapien.exe	tag_subsystem	.rdata	ascii	0x11f5fd0	0x11f73d0	c:\mcc\qfe1\odst\source\scenario\scenario_placement.cpp
+sapien.exe	assertion_text	.rdata	ascii	0x11f8480	0x11f9880	assertion failed: ctx->cipher->block_size == 1 || ctx->cipher->block_size == 8 || ctx->cipher->block_size == 16
+sapien.exe	assertion_text	.rdata	ascii	0x11f84f0	0x11f98f0	assertion failed: EVP_CIPHER_CTX_iv_length(ctx) <= (int)sizeof(ctx->iv)
+sapien.exe	assertion_text	.rdata	ascii	0x11f8538	0x11f9938	assertion failed: bl <= (int)sizeof(ctx->buf)
+sapien.exe	assertion_text	.rdata	ascii	0x11f8568	0x11f9968	assertion failed: b <= sizeof(ctx->buf)
+sapien.exe	assertion_text	.rdata	ascii	0x11f8590	0x11f9990	assertion failed: b <= sizeof(ctx->final)
+sapien.exe	assertion_text	.rdata	ascii	0x11f9430	0x11fa830	assertion failed: l <= sizeof(c->iv)
+sapien.exe	assertion_text	.rdata	ascii	0x11f9458	0x11fa858	assertion failed: j <= sizeof(c->iv)
+sapien.exe	assertion_text	.rdata	ascii	0x1224118	0x1225518	assertion failed: ctx->digest->md_size <= EVP_MAX_MD_SIZE
+sapien.exe	assertion_text	.rdata	ascii	0x1224790	0x1225b90	assertion failed: keylen <= sizeof(key)
+sapien.exe	assertion_text	.rdata	ascii	0x1230b00	0x1231f00	assertion failed: EVP_CIPHER_key_length(cipher) <= (int)sizeof(md_tmp)
+sapien.exe	assertion_text	.rdata	ascii	0x1230b48	0x1231f48	assertion failed: EVP_CIPHER_iv_length(cipher) <= 16
+sapien.exe	assertion_text	.rdata	ascii	0x1231ca0	0x12330a0	assertion failed: l <= sizeof(iv)
+sapien.exe	assertion_text	.rdata	ascii	0x125c978	0x125dd78	assertion failed: nkey <= EVP_MAX_KEY_LENGTH
+sapien.exe	assertion_text	.rdata	ascii	0x125c9a8	0x125dda8	assertion failed: niv <= EVP_MAX_IV_LENGTH
+sapien.exe	assertion_text	.rdata	ascii	0x125cb98	0x125df98	assertion failed: ctx->length <= (int)sizeof(ctx->enc_data)
+sapien.exe	assertion_text	.rdata	ascii	0x125cd48	0x125e148	assertion failed: ctx->buf_len >= ctx->buf_off
+sapien.exe	assertion_text	.rdata	ascii	0x125cd78	0x125e178	assertion failed: ctx->buf_off + i < (int)sizeof(ctx->buf)
+sapien.exe	assertion_text	.rdata	ascii	0x125cdb8	0x125e1b8	assertion failed: ctx->buf_off < (int)sizeof(ctx->buf)
+sapien.exe	assertion_text	.rdata	ascii	0x125cdf0	0x125e1f0	assertion failed: ctx->buf_len <= (int)sizeof(ctx->buf)
+sapien.exe	assertion_text	.rdata	ascii	0x125ce28	0x125e228	assertion failed: i <= n
+sapien.exe	assertion_text	.rdata	ascii	0x125ce48	0x125e248	assertion failed: ctx->buf_off <= (int)sizeof(ctx->buf)
+sapien.exe	assertion_text	.rdata	ascii	0x125ce80	0x125e280	assertion failed: ctx->tmp_len <= 3
+sapien.exe	tool_link	.rsrc	utf16le	0x188def0	0x4353cf0	sapien.exe
+sapien_play.exe	tag_subsystem	.rdata	ascii	0xdfb7d0	0xdfcfd0	c:\mcc\qfe1\odst\source\sapien\scenario_object_placement_picker.cpp
+sapien_play.exe	tag_subsystem	.rdata	ascii	0xe05c40	0xe07440	c:\mcc\qfe1\odst\source\sapien\scenario_nonobject_block_field_extractor.h
+sapien_play.exe	tag_subsystem	.rdata	ascii	0xe06810	0xe08010	c:\mcc\qfe1\odst\source\sapien\scenario_object_node_information_factory.cpp
+sapien_play.exe	tag_subsystem	.rdata	ascii	0xe085d0	0xe09dd0	c:\mcc\qfe1\odst\source\sapien\scenario_block_field_extractor.cpp
+sapien_play.exe	tag_subsystem	.rdata	ascii	0xe08d48	0xe0a548	c:\mcc\qfe1\odst\source\sapien\scenario_object_collection.cpp
+sapien_play.exe	tag_subsystem	.rdata	ascii	0xe0e000	0xe0f800	c:\mcc\qfe1\odst\source\sapien\scenario_resource_layer_hierarchy_view_message_handler.cpp
+sapien_play.exe	tag_subsystem	.rdata	ascii	0xe0f510	0xe10d10	c:\mcc\qfe1\odst\source\sapien\scenario_object_node_helper.cpp
+sapien_play.exe	tag_subsystem	.rdata	ascii	0xe107f0	0xe11ff0	c:\mcc\qfe1\odst\source\sapien\scenario_type_list_dlg.cpp
+sapien_play.exe	tag_subsystem	.rdata	ascii	0xe4cd30	0xe4e530	c:\mcc\qfe1\odst\source\scenario\scenario_map_variant.h
+sapien_play.exe	tool_link	.rdata	ascii	0xeeae70	0xeec670	Assert hit in an untracked build of ManagedBlam:
+sapien_play.exe	assertion_text	.rdata	ascii	0xeeaf28	0xeec728	### ASSERTION FAILED:
+sapien_play.exe	tag_subsystem	.rdata	ascii	0xeedf98	0xeef798	c:\mcc\qfe1\odst\source\tag_files\tag_groups.cpp
+sapien_play.exe	tag_subsystem	.rdata	ascii	0xef5ee8	0xef76e8	c:\mcc\qfe1\odst\source\tag_files\tag_files.cpp
+sapien_play.exe	tag_subsystem	.rdata	ascii	0xf028e0	0xf040e0	c:\mcc\qfe1\odst\source\scenario\scenario.cpp
+sapien_play.exe	tag_subsystem	.rdata	ascii	0xf050a0	0xf068a0	c:\mcc\qfe1\odst\source\scenario\scenario_object_definitions.cpp
+sapien_play.exe	runtime_command	.rdata	ascii	0xf0e2f8	0xf0faf8	game_variant
+sapien_play.exe	runtime_command	.rdata	ascii	0xf16950	0xf18150	map_name
+sapien_play.exe	runtime_command	.rdata	ascii	0xf31600	0xf32e00	game_start
+sapien_play.exe	tag_subsystem	.rdata	ascii	0xf34888	0xf36088	c:\mcc\qfe1\odst\source\scenario\scenario_definitions.cpp
+sapien_play.exe	tag_subsystem	.rdata	ascii	0xf3fd10	0xf41510	c:\mcc\qfe1\odst\source\scenario\scenario_trigger_volumes.cpp
+sapien_play.exe	tag_subsystem	.rdata	ascii	0xf4a2f0	0xf4baf0	c:\mcc\qfe1\odst\source\scenario\scenario_resource_definitions.cpp
+sapien_play.exe	tag_subsystem	.rdata	ascii	0xf4cad0	0xf4e2d0	c:\mcc\qfe1\odst\source\scenario\scenario_decorator_definitions.cpp
+sapien_play.exe	tag_subsystem	.rdata	ascii	0xf51ad8	0xf532d8	c:\mcc\qfe1\odst\source\scenario\scenario_scripting.cpp
+sapien_play.exe	tag_subsystem	.rdata	ascii	0xf55980	0xf57180	c:\mcc\qfe1\odst\source\scenario\scenario_designer_zones_definitions.cpp
+sapien_play.exe	tag_subsystem	.rdata	ascii	0xf6c580	0xf6dd80	c:\mcc\qfe1\odst\source\scenario\scenario_pvs_builder.cpp
+sapien_play.exe	tag_subsystem	.rdata	ascii	0xf9e3f0	0xf9fbf0	c:\mcc\qfe1\odst\source\scenario\scenario_map_variant.cpp
+sapien_play.exe	tool_link	.rdata	ascii	0xfa5420	0xfa6c20	\tool.exe
+sapien_play.exe	tag_subsystem	.rdata	ascii	0xfc4250	0xfc5a50	c:\mcc\qfe1\odst\source\scenario\scenario_lightmap_definitions.cpp
+sapien_play.exe	tag_subsystem	.rdata	ascii	0xfdaa60	0xfdc260	c:\mcc\qfe1\odst\source\cache\cache_file_builder_tag_resource_manager.cpp
+sapien_play.exe	tag_subsystem	.rdata	ascii	0xfdb4c0	0xfdccc0	c:\mcc\qfe1\odst\source\cache\cache_file_builder_sharing_optimizer.cpp
+sapien_play.exe	tag_subsystem	.rdata	ascii	0xfdc9e0	0xfde1e0	c:\mcc\qfe1\odst\source\tag_files\tag_dependency_definitions.cpp
+sapien_play.exe	tag_subsystem	.rdata	ascii	0xfdfae8	0xfe12e8	c:\mcc\qfe1\odst\source\tag_files\tag_groups_sync.cpp
+sapien_play.exe	tag_subsystem	.rdata	ascii	0xfe0580	0xfe1d80	c:\mcc\qfe1\odst\source\cache\cache_file_builder.cpp
+sapien_play.exe	tag_subsystem	.rdata	ascii	0xfee9c0	0xff01c0	c:\mcc\qfe1\odst\source\scenario\scenario_zone_resource_set.cpp
+sapien_play.exe	tag_subsystem	.rdata	ascii	0xfef618	0xff0e18	c:\mcc\qfe1\odst\source\scenario\scenario_load_parameters.cpp
+sapien_play.exe	tag_subsystem	.rdata	ascii	0xfef8c0	0xff10c0	c:\mcc\qfe1\odst\source\scenario\scenario_pvs.cpp
+sapien_play.exe	tag_subsystem	.rdata	ascii	0xff1288	0xff2a88	c:\mcc\qfe1\odst\source\scenario\scenario_zone_resources.cpp
+sapien_play.exe	tag_subsystem	.rdata	ascii	0xff1e60	0xff3660	c:\mcc\qfe1\odst\source\scenario\scenario_audibility_builder.cpp
+sapien_play.exe	tag_subsystem	.rdata	ascii	0xff2750	0xff3f50	c:\mcc\qfe1\odst\source\scenario\scenario_mostly_guaranteed_allocator.cpp
+sapien_play.exe	tag_subsystem	.rdata	ascii	0xff31b0	0xff49b0	c:\mcc\qfe1\odst\source\scenario\scenario_soft_ceilings.cpp
+sapien_play.exe	tag_subsystem	.rdata	ascii	0xff4e88	0xff6688	c:\mcc\qfe1\odst\source\scenario\scenario_interpolators.cpp
+sapien_play.exe	tag_subsystem	.rdata	ascii	0xff50a0	0xff68a0	c:\mcc\qfe1\odst\source\scenario\scenario_kill_trigger_volumes.cpp
+sapien_play.exe	tag_subsystem	.rdata	ascii	0xff6850	0xff8050	c:\mcc\qfe1\odst\source\scenario\scenario_sky.cpp
+sapien_play.exe	tag_subsystem	.rdata	ascii	0xff90f8	0xffa8f8	c:\mcc\qfe1\odst\source\cache\cache_files_windows.cpp
+sapien_play.exe	tool_command	.rdata	ascii	0x1037ee0	0x10396e0	net_build_map_variant
+sapien_play.exe	tool_command	.rdata	ascii	0x10411e8	0x10429e8	ai_verify_tags
+sapien_play.exe	tag_subsystem	.rdata	ascii	0x1051100	0x1052900	c:\mcc\qfe1\odst\source\scenario\scenario_cubemap_definitions.cpp
+sapien_play.exe	tag_subsystem	.rdata	ascii	0x10552c0	0x1056ac0	c:\mcc\qfe1\odst\source\cache\cache_files.cpp
+sapien_play.exe	tag_subsystem	.rdata	ascii	0x1055368	0x1056b68	c:\mcc\qfe1\odst\source\tag_files\tag_groups_tool.cpp
+sapien_play.exe	tag_subsystem	.rdata	ascii	0x1062f20	0x1064720	c:\mcc\qfe1\odst\source\tag_files\tag_files_sync_pc.cpp
+sapien_play.exe	tag_subsystem	.rdata	ascii	0x1065848	0x1067048	c:\mcc\qfe1\odst\source\cache\cache_file_builder_stream.cpp
+sapien_play.exe	tag_subsystem	.rdata	ascii	0x10765a8	0x1077da8	c:\mcc\qfe1\odst\source\cache\cache_file_tag_api_interop.cpp
+sapien_play.exe	tag_subsystem	.rdata	ascii	0x1081000	0x1082800	c:\mcc\qfe1\odst\source\tag_files\tag_file_interface.cpp
+sapien_play.exe	tag_subsystem	.rdata	ascii	0x1099b98	0x109b398	c:\mcc\qfe1\odst\source\cache\cache_file_builder_reports.cpp
+sapien_play.exe	tag_subsystem	.rdata	ascii	0x1099ec8	0x109b6c8	c:\mcc\qfe1\odst\source\tag_files\tag_file_index.cpp
+sapien_play.exe	tag_subsystem	.rdata	ascii	0x109a630	0x109be30	c:\mcc\qfe1\odst\source\tag_files\tag_file_index_builders.cpp
+sapien_play.exe	tag_subsystem	.rdata	ascii	0x109bb50	0x109d350	c:\mcc\qfe1\odst\source\cache\cache_file_eslib_codec.cpp
+sapien_play.exe	tag_subsystem	.rdata	ascii	0x109bd98	0x109d598	c:\mcc\qfe1\odst\source\cache\cache_file_codec_helpers.h
+sapien_play.exe	tool_command	.rdata	ascii	0x10a0b80	0x10a2380	tag_build_cache
+sapien_play.exe	tag_subsystem	.rdata	ascii	0x10a1ee8	0x10a36e8	c:\mcc\qfe1\odst\source\cache\cache_file_bulk_reader.cpp
+sapien_play.exe	tag_subsystem	.rdata	ascii	0x10a48e0	0x10a60e0	c:\mcc\qfe1\odst\source\scenario\scenario_zone_resource_attachment.cpp
+sapien_play.exe	tag_subsystem	.rdata	ascii	0x10a4980	0x10a6180	c:\mcc\qfe1\odst\source\scenario\scenario_zone_set_multi_bsp.cpp
+sapien_play.exe	tag_subsystem	.rdata	ascii	0x10a99f8	0x10ab1f8	c:\mcc\qfe1\odst\source\cache\cache_file_io_failure.cpp
+sapien_play.exe	runtime_command	.rdata	ascii	0x10af3f0	0x10b0bf0	debug_menu_init.txt
+sapien_play.exe	tag_subsystem	.rdata	ascii	0x10b43f0	0x10b5bf0	c:\mcc\qfe1\odst\source\cache\cache_file_trans_eslib_codec.cpp
+sapien_play.exe	tag_subsystem	.rdata	ascii	0x10b4960	0x10b6160	c:\mcc\qfe1\odst\source\cache\cache_file_tag_resource_checksum.cpp
+sapien_play.exe	tag_subsystem	.rdata	ascii	0x10b4db0	0x10b65b0	c:\mcc\qfe1\odst\source\cache\cache_file_codec_helpers.cpp
+sapien_play.exe	tag_subsystem	.rdata	ascii	0x10b6408	0x10b7c08	c:\mcc\qfe1\odst\source\tag_files\tag_file_remote_backend.cpp
+sapien_play.exe	tag_subsystem	.rdata	ascii	0x10b6f08	0x10b8708	c:\mcc\qfe1\odst\source\tag_files\tag_dependency_index.cpp
+sapien_play.exe	tag_subsystem	.rdata	ascii	0x10b71a0	0x10b89a0	c:\mcc\qfe1\odst\source\tag_files\tag_file_load_predictor_windows.cpp
+sapien_play.exe	tag_subsystem	.rdata	ascii	0x10b7d80	0x10b9580	c:\mcc\qfe1\odst\source\tag_files\tag_file_backend_resource_manager.cpp
+sapien_play.exe	tag_subsystem	.rdata	ascii	0x10babf0	0x10bc3f0	c:\mcc\qfe1\odst\source\cache\cache_file_codec_work.cpp
+sapien_play.exe	tag_subsystem	.rdata	ascii	0x10be668	0x10bfe68	c:\mcc\qfe1\odst\source\cache\cache_file_codec_transforms.h
+sapien_play.exe	tag_subsystem	.rdata	ascii	0x10be788	0x10bff88	c:\mcc\qfe1\odst\source\cache\cache_file_codec_transforms.cpp
+sapien_play.exe	tag_subsystem	.rdata	ascii	0x11d2a00	0x11d4200	c:\mcc\qfe1\odst\source\scenario\scenario_map_variant_utilities.cpp
+sapien_play.exe	tag_subsystem	.rdata	ascii	0x11d2f10	0x11d4710	c:\mcc\qfe1\odst\source\scenario\scenario_placement.cpp
+sapien_play.exe	assertion_text	.rdata	ascii	0x11d5370	0x11d6b70	assertion failed: ctx->cipher->block_size == 1 || ctx->cipher->block_size == 8 || ctx->cipher->block_size == 16
+sapien_play.exe	assertion_text	.rdata	ascii	0x11d53e0	0x11d6be0	assertion failed: EVP_CIPHER_CTX_iv_length(ctx) <= (int)sizeof(ctx->iv)
+sapien_play.exe	assertion_text	.rdata	ascii	0x11d5428	0x11d6c28	assertion failed: bl <= (int)sizeof(ctx->buf)
+sapien_play.exe	assertion_text	.rdata	ascii	0x11d5458	0x11d6c58	assertion failed: b <= sizeof(ctx->buf)
+sapien_play.exe	assertion_text	.rdata	ascii	0x11d5480	0x11d6c80	assertion failed: b <= sizeof(ctx->final)
+sapien_play.exe	assertion_text	.rdata	ascii	0x11d6320	0x11d7b20	assertion failed: l <= sizeof(c->iv)
+sapien_play.exe	assertion_text	.rdata	ascii	0x11d6348	0x11d7b48	assertion failed: j <= sizeof(c->iv)
+sapien_play.exe	assertion_text	.rdata	ascii	0x1201018	0x1202818	assertion failed: ctx->digest->md_size <= EVP_MAX_MD_SIZE
+sapien_play.exe	assertion_text	.rdata	ascii	0x1201690	0x1202e90	assertion failed: keylen <= sizeof(key)
+sapien_play.exe	assertion_text	.rdata	ascii	0x120da00	0x120f200	assertion failed: EVP_CIPHER_key_length(cipher) <= (int)sizeof(md_tmp)
+sapien_play.exe	assertion_text	.rdata	ascii	0x120da48	0x120f248	assertion failed: EVP_CIPHER_iv_length(cipher) <= 16
+sapien_play.exe	assertion_text	.rdata	ascii	0x120eba0	0x12103a0	assertion failed: l <= sizeof(iv)
+sapien_play.exe	assertion_text	.rdata	ascii	0x1239878	0x123b078	assertion failed: nkey <= EVP_MAX_KEY_LENGTH
+sapien_play.exe	assertion_text	.rdata	ascii	0x12398a8	0x123b0a8	assertion failed: niv <= EVP_MAX_IV_LENGTH
+sapien_play.exe	assertion_text	.rdata	ascii	0x1239a98	0x123b298	assertion failed: ctx->length <= (int)sizeof(ctx->enc_data)
+sapien_play.exe	assertion_text	.rdata	ascii	0x1239c48	0x123b448	assertion failed: ctx->buf_len >= ctx->buf_off
+sapien_play.exe	assertion_text	.rdata	ascii	0x1239c78	0x123b478	assertion failed: ctx->buf_off + i < (int)sizeof(ctx->buf)
+sapien_play.exe	assertion_text	.rdata	ascii	0x1239cb8	0x123b4b8	assertion failed: ctx->buf_off < (int)sizeof(ctx->buf)
+sapien_play.exe	assertion_text	.rdata	ascii	0x1239cf0	0x123b4f0	assertion failed: ctx->buf_len <= (int)sizeof(ctx->buf)
+sapien_play.exe	assertion_text	.rdata	ascii	0x1239d28	0x123b528	assertion failed: i <= n
+sapien_play.exe	assertion_text	.rdata	ascii	0x1239d48	0x123b548	assertion failed: ctx->buf_off <= (int)sizeof(ctx->buf)
+sapien_play.exe	assertion_text	.rdata	ascii	0x1239d80	0x123b580	assertion failed: ctx->tmp_len <= 3
+sapien_play.exe	tool_link	.rsrc	utf16le	0x184b4f0	0x41efcf0	sapien.exe
+tool.exe	tool_command	.rdata	ascii	0x1012818	0x1013e18	count-import-bitmaps
+tool.exe	tag_subsystem	.rdata	ascii	0x10228d0	0x1023ed0	c:\mcc\qfe1\odst\source\tool\scenario_analyzer.cpp
+tool.exe	tag_subsystem	.rdata	ascii	0x10276b0	0x1028cb0	c:\mcc\qfe1\odst\source\tool\tag_file_index_analyze.cpp
+tool.exe	tool_link	.rdata	ascii	0x10822d0	0x10838d0	tool.exe
+tool.exe	tag_subsystem	.rdata	ascii	0x1146230	0x1147830	c:\mcc\qfe1\odst\source\scenario\scenario_map_variant.h
+tool.exe	tool_link	.rdata	ascii	0x11dd540	0x11deb40	Assert hit in an untracked build of ManagedBlam:
+tool.exe	assertion_text	.rdata	ascii	0x11dd5f8	0x11debf8	### ASSERTION FAILED:
+tool.exe	tag_subsystem	.rdata	ascii	0x11dfdf0	0x11e13f0	c:\mcc\qfe1\odst\source\tag_files\tag_file_index.cpp
+tool.exe	tag_subsystem	.rdata	ascii	0x11e0728	0x11e1d28	c:\mcc\qfe1\odst\source\tag_files\tag_file_index_builders.cpp
+tool.exe	tag_subsystem	.rdata	ascii	0x11e1538	0x11e2b38	c:\mcc\qfe1\odst\source\tag_files\tag_groups.cpp
+tool.exe	tag_subsystem	.rdata	ascii	0x11e7be0	0x11e91e0	c:\mcc\qfe1\odst\source\tag_files\tag_files.cpp
+tool.exe	runtime_command	.rdata	ascii	0x11f5730	0x11f6d30	game_variant
+tool.exe	runtime_command	.rdata	ascii	0x11fdd08	0x11ff308	map_name
+tool.exe	runtime_command	.rdata	ascii	0x1218960	0x1219f60	game_start
+tool.exe	tag_subsystem	.rdata	ascii	0x1230b68	0x1232168	c:\mcc\qfe1\odst\source\scenario\scenario_placement.cpp
+tool.exe	tag_subsystem	.rdata	ascii	0x1230fd0	0x12325d0	c:\mcc\qfe1\odst\source\scenario\scenario_resource_definitions.cpp
+tool.exe	tag_subsystem	.rdata	ascii	0x12339c0	0x1234fc0	c:\mcc\qfe1\odst\source\scenario\scenario_lightmap_definitions.cpp
+tool.exe	tag_subsystem	.rdata	ascii	0x1235758	0x1236d58	c:\mcc\qfe1\odst\source\cache\cache_file_builder_reports.cpp
+tool.exe	tool_link	.rdata	ascii	0x123c6d8	0x123dcd8	\tool.exe
+tool.exe	tag_subsystem	.rdata	ascii	0x123dbd0	0x123f1d0	c:\mcc\qfe1\odst\source\tag_files\tag_files_sync_host_target.cpp
+tool.exe	runtime_command	.rdata	ascii	0x123e0e8	0x123f6e8	init.txt
+tool.exe	runtime_command	.rdata	ascii	0x123e120	0x123f720	debug_menu_init.txt
+tool.exe	tag_subsystem	.rdata	ascii	0x1245760	0x1246d60	c:\mcc\qfe1\odst\source\cache\cache_files.cpp
+tool.exe	tag_subsystem	.rdata	ascii	0x124bec8	0x124d4c8	c:\mcc\qfe1\odst\source\scenario\scenario_map_variant.cpp
+tool.exe	tag_subsystem	.rdata	ascii	0x1252170	0x1253770	c:\mcc\qfe1\odst\source\scenario\scenario.cpp
+tool.exe	tag_subsystem	.rdata	ascii	0x12592e0	0x125a8e0	c:\mcc\qfe1\odst\source\scenario\scenario_audibility_builder.cpp
+tool.exe	tag_subsystem	.rdata	ascii	0x125ae70	0x125c470	c:\mcc\qfe1\odst\source\scenario\scenario_object_definitions.cpp
+tool.exe	tag_subsystem	.rdata	ascii	0x126ce38	0x126e438	c:\mcc\qfe1\odst\source\tag_files\tag_file_interface.cpp
+tool.exe	tag_subsystem	.rdata	ascii	0x126f038	0x1270638	c:\mcc\qfe1\odst\source\cache\cache_file_builder.cpp
+tool.exe	tag_subsystem	.rdata	ascii	0x12730c0	0x12746c0	c:\mcc\qfe1\odst\source\cache\cache_file_builder.h
+tool.exe	tag_subsystem	.rdata	ascii	0x1273958	0x1274f58	c:\mcc\qfe1\odst\source\cache\cache_file_builder_sectioned.cpp
+tool.exe	tag_subsystem	.rdata	ascii	0x1275ed0	0x12774d0	c:\mcc\qfe1\odst\source\cache\cache_file_builder_tag_resource_manager.cpp
+tool.exe	tag_subsystem	.rdata	ascii	0x127af00	0x127c500	c:\mcc\qfe1\odst\source\cache\cache_file_builder_sharing_optimizer.cpp
+tool.exe	tag_subsystem	.rdata	ascii	0x127bf40	0x127d540	c:\mcc\qfe1\odst\source\cache\cache_file_builder_layout_optimizer.h
+tool.exe	tag_subsystem	.rdata	ascii	0x1281940	0x1282f40	c:\mcc\qfe1\odst\source\cache\cache_file_trans_eslib_codec.cpp
+tool.exe	tag_subsystem	.rdata	ascii	0x1281c38	0x1283238	c:\mcc\qfe1\odst\source\cache\cache_file_codec_helpers.h
+tool.exe	tag_subsystem	.rdata	ascii	0x1282630	0x1283c30	c:\mcc\qfe1\odst\source\tag_files\tag_groups_tool.cpp
+tool.exe	tag_subsystem	.rdata	ascii	0x128a880	0x128be80	c:\mcc\qfe1\odst\source\scenario\scenario_definitions.cpp
+tool.exe	tag_subsystem	.rdata	ascii	0x1290470	0x1291a70	c:\mcc\qfe1\odst\source\scenario\scenario_trigger_volumes.cpp
+tool.exe	tag_subsystem	.rdata	ascii	0x12ac380	0x12ad980	c:\mcc\qfe1\odst\source\scenario\scenario_faux_data_definitions.cpp
+tool.exe	tag_subsystem	.rdata	ascii	0x12acd30	0x12ae330	c:\mcc\qfe1\odst\source\scenario\scenario_pvs.cpp
+tool.exe	tag_subsystem	.rdata	ascii	0x12ad520	0x12aeb20	c:\mcc\qfe1\odst\source\scenario\scenario_pvs_builder.cpp
+tool.exe	tag_subsystem	.rdata	ascii	0x12c5c50	0x12c7250	c:\mcc\qfe1\odst\source\scenario\scenario_designer_zones_definitions.cpp
+tool.exe	tag_subsystem	.rdata	ascii	0x12f17d0	0x12f2dd0	c:\mcc\qfe1\odst\source\scenario\scenario_pda_definitions.cpp
+tool.exe	tag_subsystem	.rdata	ascii	0x12fe5d0	0x12ffbd0	c:\mcc\qfe1\odst\source\tag_files\tag_dependency_definitions.cpp
+tool.exe	tag_subsystem	.rdata	ascii	0x1300808	0x1301e08	c:\mcc\qfe1\odst\source\tag_files\tag_groups_sync.cpp
+tool.exe	tag_subsystem	.rdata	ascii	0x13023e8	0x13039e8	c:\mcc\qfe1\odst\source\tag_files\tag_files_sync_pc.cpp
+tool.exe	tag_subsystem	.rdata	ascii	0x13079c8	0x1308fc8	c:\mcc\qfe1\odst\source\cache\cache_file_tag_api_interop.cpp
+tool.exe	tag_subsystem	.rdata	ascii	0x130a040	0x130b640	c:\mcc\qfe1\odst\source\scenario\scenario_load_parameters.cpp
+tool.exe	tag_subsystem	.rdata	ascii	0x130c730	0x130dd30	c:\mcc\qfe1\odst\source\scenario\scenario_cubemap_definitions.cpp
+tool.exe	tag_subsystem	.rdata	ascii	0x130cfb0	0x130e5b0	c:\mcc\qfe1\odst\source\scenario\scenario_decorator_definitions.cpp
+tool.exe	tag_subsystem	.rdata	ascii	0x130e648	0x130fc48	c:\mcc\qfe1\odst\source\scenario\scenario_zone_resources.cpp
+tool.exe	tag_subsystem	.rdata	ascii	0x13102f0	0x13118f0	c:\mcc\qfe1\odst\source\tag_files\tag_file_remote_backend.cpp
+tool.exe	tag_subsystem	.rdata	ascii	0x13110a0	0x13126a0	c:\mcc\qfe1\odst\source\cache\cache_files_windows.cpp
+tool.exe	tag_subsystem	.rdata	ascii	0x13126b8	0x1313cb8	c:\mcc\qfe1\odst\source\scenario\scenario_soft_ceilings.cpp
+tool.exe	tag_subsystem	.rdata	ascii	0x13142e8	0x13158e8	c:\mcc\qfe1\odst\source\scenario\scenario_interpolators.cpp
+tool.exe	tag_subsystem	.rdata	ascii	0x1314500	0x1315b00	c:\mcc\qfe1\odst\source\scenario\scenario_kill_trigger_volumes.cpp
+tool.exe	tag_subsystem	.rdata	ascii	0x1316290	0x1317890	c:\mcc\qfe1\odst\source\scenario\scenario_sky.cpp
+tool.exe	tag_subsystem	.rdata	ascii	0x1320e80	0x1322480	c:\mcc\qfe1\odst\source\scenario\scenario_zone_resource_set.cpp
+tool.exe	tag_subsystem	.rdata	ascii	0x1321960	0x1322f60	c:\mcc\qfe1\odst\source\scenario\scenario_mostly_guaranteed_allocator.cpp
+tool.exe	tag_subsystem	.rdata	ascii	0x1322130	0x1323730	c:\mcc\qfe1\odst\source\scenario\scenario_zone_set_multi_bsp.cpp
+tool.exe	tag_subsystem	.rdata	ascii	0x1324a98	0x1326098	c:\mcc\qfe1\odst\source\cache\cache_file_bulk_reader.cpp
+tool.exe	tool_command	.rdata	ascii	0x13287c0	0x1329dc0	tag_build_cache
+tool.exe	tag_subsystem	.rdata	ascii	0x132c5b0	0x132dbb0	c:\mcc\qfe1\odst\source\cache\cache_file_builder_stream.cpp
+tool.exe	tag_subsystem	.rdata	ascii	0x132d4b8	0x132eab8	c:\mcc\qfe1\odst\source\cache\cache_file_builder_windows.cpp
+tool.exe	tag_subsystem	.rdata	ascii	0x132d990	0x132ef90	c:\mcc\qfe1\odst\source\cache\cache_file_builder_resource_library.cpp
+tool.exe	tag_subsystem	.rdata	ascii	0x132df88	0x132f588	c:\mcc\qfe1\odst\source\cache\cache_file_builder_tracer.cpp
+tool.exe	tag_subsystem	.rdata	ascii	0x132e610	0x132fc10	c:\mcc\qfe1\odst\source\cache\cache_file_builder_global_tag_registry.cpp
+tool.exe	tag_subsystem	.rdata	ascii	0x132e718	0x132fd18	c:\mcc\qfe1\odst\source\cache\cache_file_builder_allocator.cpp
+tool.exe	tag_subsystem	.rdata	ascii	0x132ef00	0x1330500	c:\mcc\qfe1\odst\source\cache\cache_file_builder_memory_override.cpp
+tool.exe	tag_subsystem	.rdata	ascii	0x132f060	0x1330660	c:\mcc\qfe1\odst\source\cache\cache_file_builder_output.cpp
+tool.exe	tag_subsystem	.rdata	ascii	0x132fa50	0x1331050	c:\mcc\qfe1\odst\source\cache\cache_file_builder_game_resource_registrar.cpp
+tool.exe	tag_subsystem	.rdata	ascii	0x132fc00	0x1331200	c:\mcc\qfe1\odst\source\cache\cache_file_builder_security.cpp
+tool.exe	tag_subsystem	.rdata	ascii	0x1331a60	0x1333060	c:\mcc\qfe1\odst\source\cache\cache_file_builder_layout_optimizer.cpp
+tool.exe	tag_subsystem	.rdata	ascii	0x13333c0	0x13349c0	c:\mcc\qfe1\odst\source\cache\cache_file_builder_resource_layout_optimizer.cpp
+tool.exe	tag_subsystem	.rdata	ascii	0x1333fb0	0x13355b0	c:\mcc\qfe1\odst\source\tag_files\tag_file_backend_resource_manager.cpp
+tool.exe	tag_subsystem	.rdata	ascii	0x1336458	0x1337a58	c:\mcc\qfe1\odst\source\cache\cache_file_builder_budgeting.cpp
+tool.exe	tag_subsystem	.rdata	ascii	0x1337220	0x1338820	c:\mcc\qfe1\odst\source\cache\cache_file_builder_tag_resource_redirectors.cpp
+tool.exe	tag_subsystem	.rdata	ascii	0x1337340	0x1338940	c:\mcc\qfe1\odst\source\cache\cache_file_builder_map_usage_key.cpp
+tool.exe	tag_subsystem	.rdata	ascii	0x13373f0	0x13389f0	c:\mcc\qfe1\odst\source\cache\cache_file_eslib_codec.cpp
+tool.exe	tool_command	.rdata	ascii	0x135bc78	0x135d278	ai_verify_tags
+tool.exe	tool_command	.rdata	ascii	0x137ef00	0x1380500	net_build_map_variant
+tool.exe	tag_subsystem	.rdata	ascii	0x138db88	0x138f188	c:\mcc\qfe1\odst\source\cache\cache_file_codec_helpers.cpp
+tool.exe	tag_subsystem	.rdata	ascii	0x138e080	0x138f680	c:\mcc\qfe1\odst\source\cache\cache_file_codec_transforms.h
+tool.exe	tag_subsystem	.rdata	ascii	0x138e1a0	0x138f7a0	c:\mcc\qfe1\odst\source\cache\cache_file_codec_transforms.cpp
+tool.exe	tag_subsystem	.rdata	ascii	0x1391ea0	0x13934a0	c:\mcc\qfe1\odst\source\scenario\scenario_zone_debugger_definitions.cpp
+tool.exe	tag_subsystem	.rdata	ascii	0x13a7f00	0x13a9500	c:\mcc\qfe1\odst\source\scenario\scenario_lightmap_matching.cpp
+tool.exe	tag_subsystem	.rdata	ascii	0x13bc5f0	0x13bdbf0	c:\mcc\qfe1\odst\source\scenario\scenario_zone_resource_attachment.cpp
+tool.exe	tag_subsystem	.rdata	ascii	0x13c8570	0x13c9b70	c:\mcc\qfe1\odst\source\cache\cache_file_codec_work.cpp
+tool.exe	tag_subsystem	.rdata	ascii	0x13c8d80	0x13ca380	c:\mcc\qfe1\odst\source\tag_files\tag_dependency_index.cpp
+tool.exe	tag_subsystem	.rdata	ascii	0x13c9690	0x13cac90	c:\mcc\qfe1\odst\source\tag_files\tag_file_load_predictor_windows.cpp
+tool.exe	tag_subsystem	.rdata	ascii	0x13cb5c0	0x13ccbc0	c:\mcc\qfe1\odst\source\cache\cache_file_builder_output_persist_streams.cpp
+tool.exe	tag_subsystem	.rdata	ascii	0x13cc2d0	0x13cd8d0	c:\mcc\qfe1\odst\source\cache\cache_file_tag_resource_checksum.cpp
+tool.exe	tag_subsystem	.rdata	ascii	0x13cd830	0x13cee30	c:\mcc\qfe1\odst\source\cache\cache_file_io_failure.cpp
+tool.exe	tag_subsystem	.rdata	ascii	0x13d0828	0x13d1e28	c:\mcc\qfe1\odst\source\scenario\scenario_scripting.cpp
+tool.exe	assertion_text	.rdata	ascii	0x1477b50	0x1479150	assertion failed: ctx->cipher->block_size == 1 || ctx->cipher->block_size == 8 || ctx->cipher->block_size == 16
+tool.exe	assertion_text	.rdata	ascii	0x1477bc0	0x14791c0	assertion failed: EVP_CIPHER_CTX_iv_length(ctx) <= (int)sizeof(ctx->iv)
+tool.exe	assertion_text	.rdata	ascii	0x1477c08	0x1479208	assertion failed: bl <= (int)sizeof(ctx->buf)
+tool.exe	assertion_text	.rdata	ascii	0x1477c38	0x1479238	assertion failed: b <= sizeof(ctx->buf)
+tool.exe	assertion_text	.rdata	ascii	0x1477c60	0x1479260	assertion failed: b <= sizeof(ctx->final)
+tool.exe	assertion_text	.rdata	ascii	0x1478b00	0x147a100	assertion failed: l <= sizeof(c->iv)
+tool.exe	assertion_text	.rdata	ascii	0x1478b28	0x147a128	assertion failed: j <= sizeof(c->iv)
+tool.exe	assertion_text	.rdata	ascii	0x14a37d8	0x14a4dd8	assertion failed: ctx->digest->md_size <= EVP_MAX_MD_SIZE
+tool.exe	assertion_text	.rdata	ascii	0x14a3e50	0x14a5450	assertion failed: keylen <= sizeof(key)
+tool.exe	assertion_text	.rdata	ascii	0x14b01b0	0x14b17b0	assertion failed: EVP_CIPHER_key_length(cipher) <= (int)sizeof(md_tmp)
+tool.exe	assertion_text	.rdata	ascii	0x14b01f8	0x14b17f8	assertion failed: EVP_CIPHER_iv_length(cipher) <= 16
+tool.exe	assertion_text	.rdata	ascii	0x14b1350	0x14b2950	assertion failed: l <= sizeof(iv)
+tool.exe	assertion_text	.rdata	ascii	0x14dc028	0x14dd628	assertion failed: nkey <= EVP_MAX_KEY_LENGTH
+tool.exe	assertion_text	.rdata	ascii	0x14dc058	0x14dd658	assertion failed: niv <= EVP_MAX_IV_LENGTH
+tool.exe	assertion_text	.rdata	ascii	0x14dc248	0x14dd848	assertion failed: ctx->length <= (int)sizeof(ctx->enc_data)
+tool.exe	assertion_text	.rdata	ascii	0x14dc3f8	0x14dd9f8	assertion failed: ctx->buf_len >= ctx->buf_off
+tool.exe	assertion_text	.rdata	ascii	0x14dc428	0x14dda28	assertion failed: ctx->buf_off + i < (int)sizeof(ctx->buf)
+tool.exe	assertion_text	.rdata	ascii	0x14dc468	0x14dda68	assertion failed: ctx->buf_off < (int)sizeof(ctx->buf)
+tool.exe	assertion_text	.rdata	ascii	0x14dc4a0	0x14ddaa0	assertion failed: ctx->buf_len <= (int)sizeof(ctx->buf)
+tool.exe	assertion_text	.rdata	ascii	0x14dc4d8	0x14ddad8	assertion failed: i <= n
+tool.exe	assertion_text	.rdata	ascii	0x14dc4f8	0x14ddaf8	assertion failed: ctx->buf_off <= (int)sizeof(ctx->buf)
+tool.exe	assertion_text	.rdata	ascii	0x14dc530	0x14ddb30	assertion failed: ctx->tmp_len <= 3
+tool.exe	tool_link	.rsrc	utf16le	0x1b4c828	0x1940ca28	tool.exe
+tool_fast.exe	tag_subsystem	.rdata	ascii	0x10ba1e0	0x10bb1e0	c:\mcc\qfe1\odst\source\scenario\scenario_map_variant.h
+tool_fast.exe	tool_link	.rdata	ascii	0x114c5b0	0x114d5b0	Assert hit in an untracked build of ManagedBlam:
+tool_fast.exe	assertion_text	.rdata	ascii	0x114c668	0x114d668	### ASSERTION FAILED:
+tool_fast.exe	tag_subsystem	.rdata	ascii	0x114f1d8	0x11501d8	c:\mcc\qfe1\odst\source\tag_files\tag_groups.cpp
+tool_fast.exe	tag_subsystem	.rdata	ascii	0x1153b78	0x1154b78	c:\mcc\qfe1\odst\source\tag_files\tag_file_index.cpp
+tool_fast.exe	tag_subsystem	.rdata	ascii	0x1154ca0	0x1155ca0	c:\mcc\qfe1\odst\source\tag_files\tag_files.cpp
+tool_fast.exe	tag_subsystem	.rdata	ascii	0x1155330	0x1156330	c:\mcc\qfe1\odst\source\tag_files\tag_file_index_builders.cpp
+tool_fast.exe	runtime_command	.rdata	ascii	0x1160728	0x1161728	game_variant
+tool_fast.exe	runtime_command	.rdata	ascii	0x1168d48	0x1169d48	map_name
+tool_fast.exe	runtime_command	.rdata	ascii	0x11839b0	0x11849b0	game_start
+tool_fast.exe	tag_subsystem	.rdata	ascii	0x118eb38	0x118fb38	c:\mcc\qfe1\odst\source\cache\cache_file_builder_reports.cpp
+tool_fast.exe	tag_subsystem	.rdata	ascii	0x118f7f0	0x11907f0	c:\mcc\qfe1\odst\source\scenario\scenario_placement.cpp
+tool_fast.exe	tag_subsystem	.rdata	ascii	0x11908a0	0x11918a0	c:\mcc\qfe1\odst\source\scenario\scenario_lightmap_definitions.cpp
+tool_fast.exe	tag_subsystem	.rdata	ascii	0x1196680	0x1197680	c:\mcc\qfe1\odst\source\scenario\scenario_resource_definitions.cpp
+tool_fast.exe	tool_link	.rdata	ascii	0x11a73d0	0x11a83d0	\tool.exe
+tool_fast.exe	tag_subsystem	.rdata	ascii	0x11a88a0	0x11a98a0	c:\mcc\qfe1\odst\source\tag_files\tag_files_sync_host_target.cpp
+tool_fast.exe	runtime_command	.rdata	ascii	0x11a8db8	0x11a9db8	init.txt
+tool_fast.exe	runtime_command	.rdata	ascii	0x11a8df0	0x11a9df0	debug_menu_init.txt
+tool_fast.exe	tag_subsystem	.rdata	ascii	0x11af038	0x11b0038	c:\mcc\qfe1\odst\source\cache\cache_files.cpp
+tool_fast.exe	tag_subsystem	.rdata	ascii	0x11b14d0	0x11b24d0	c:\mcc\qfe1\odst\source\scenario\scenario.cpp
+tool_fast.exe	tag_subsystem	.rdata	ascii	0x11be440	0x11bf440	c:\mcc\qfe1\odst\source\scenario\scenario_audibility_builder.cpp
+tool_fast.exe	tag_subsystem	.rdata	ascii	0x11bfdc0	0x11c0dc0	c:\mcc\qfe1\odst\source\scenario\scenario_object_definitions.cpp
+tool_fast.exe	tag_subsystem	.rdata	ascii	0x11c2960	0x11c3960	c:\mcc\qfe1\odst\source\scenario\scenario_map_variant.cpp
+tool_fast.exe	tag_subsystem	.rdata	ascii	0x11d5630	0x11d6630	c:\mcc\qfe1\odst\source\tag_files\tag_file_interface.cpp
+tool_fast.exe	tool_command	.rdata	ascii	0x11d6750	0x11d7750	tag_build_cache
+tool_fast.exe	tag_subsystem	.rdata	ascii	0x11d91e0	0x11da1e0	c:\mcc\qfe1\odst\source\cache\cache_file_builder.cpp
+tool_fast.exe	tag_subsystem	.rdata	ascii	0x11dcf10	0x11ddf10	c:\mcc\qfe1\odst\source\cache\cache_file_builder.h
+tool_fast.exe	tag_subsystem	.rdata	ascii	0x11de7a8	0x11df7a8	c:\mcc\qfe1\odst\source\cache\cache_file_builder_sectioned.cpp
+tool_fast.exe	tag_subsystem	.rdata	ascii	0x11e0470	0x11e1470	c:\mcc\qfe1\odst\source\cache\cache_file_builder_sharing_optimizer.cpp
+tool_fast.exe	tag_subsystem	.rdata	ascii	0x11e0f70	0x11e1f70	c:\mcc\qfe1\odst\source\cache\cache_file_builder_layout_optimizer.h
+tool_fast.exe	tag_subsystem	.rdata	ascii	0x11e7a20	0x11e8a20	c:\mcc\qfe1\odst\source\cache\cache_file_builder_tag_resource_manager.cpp
+tool_fast.exe	tag_subsystem	.rdata	ascii	0x11eac60	0x11ebc60	c:\mcc\qfe1\odst\source\cache\cache_file_trans_eslib_codec.cpp
+tool_fast.exe	tag_subsystem	.rdata	ascii	0x11eaf58	0x11ebf58	c:\mcc\qfe1\odst\source\cache\cache_file_codec_helpers.h
+tool_fast.exe	tag_subsystem	.rdata	ascii	0x11ecd60	0x11edd60	c:\mcc\qfe1\odst\source\tag_files\tag_groups_tool.cpp
+tool_fast.exe	tag_subsystem	.rdata	ascii	0x11f3c28	0x11f4c28	c:\mcc\qfe1\odst\source\scenario\scenario_trigger_volumes.cpp
+tool_fast.exe	tag_subsystem	.rdata	ascii	0x11f47d0	0x11f57d0	c:\mcc\qfe1\odst\source\scenario\scenario_definitions.cpp
+tool_fast.exe	tag_subsystem	.rdata	ascii	0x1216418	0x1217418	c:\mcc\qfe1\odst\source\scenario\scenario_pvs.cpp
+tool_fast.exe	tag_subsystem	.rdata	ascii	0x1216c10	0x1217c10	c:\mcc\qfe1\odst\source\scenario\scenario_pvs_builder.cpp
+tool_fast.exe	tag_subsystem	.rdata	ascii	0x1238990	0x1239990	c:\mcc\qfe1\odst\source\scenario\scenario_designer_zones_definitions.cpp
+tool_fast.exe	tag_subsystem	.rdata	ascii	0x124e7a8	0x124f7a8	c:\mcc\qfe1\odst\source\tag_files\tag_files_sync_pc.cpp
+tool_fast.exe	tag_subsystem	.rdata	ascii	0x12647c0	0x12657c0	c:\mcc\qfe1\odst\source\tag_files\tag_dependency_definitions.cpp
+tool_fast.exe	tag_subsystem	.rdata	ascii	0x1266688	0x1267688	c:\mcc\qfe1\odst\source\tag_files\tag_groups_sync.cpp
+tool_fast.exe	tag_subsystem	.rdata	ascii	0x126b2e8	0x126c2e8	c:\mcc\qfe1\odst\source\scenario\scenario_zone_resources.cpp
+tool_fast.exe	tag_subsystem	.rdata	ascii	0x126ec98	0x126fc98	c:\mcc\qfe1\odst\source\scenario\scenario_load_parameters.cpp
+tool_fast.exe	tag_subsystem	.rdata	ascii	0x126f070	0x1270070	c:\mcc\qfe1\odst\source\scenario\scenario_cubemap_definitions.cpp
+tool_fast.exe	tag_subsystem	.rdata	ascii	0x1270200	0x1271200	c:\mcc\qfe1\odst\source\scenario\scenario_decorator_definitions.cpp
+tool_fast.exe	tag_subsystem	.rdata	ascii	0x12704e8	0x12714e8	c:\mcc\qfe1\odst\source\cache\cache_file_tag_api_interop.cpp
+tool_fast.exe	tag_subsystem	.rdata	ascii	0x1273ae0	0x1274ae0	c:\mcc\qfe1\odst\source\tag_files\tag_file_remote_backend.cpp
+tool_fast.exe	tag_subsystem	.rdata	ascii	0x12744e0	0x12754e0	c:\mcc\qfe1\odst\source\cache\cache_files_windows.cpp
+tool_fast.exe	tag_subsystem	.rdata	ascii	0x1278960	0x1279960	c:\mcc\qfe1\odst\source\scenario\scenario_zone_resource_set.cpp
+tool_fast.exe	tag_subsystem	.rdata	ascii	0x12798b0	0x127a8b0	c:\mcc\qfe1\odst\source\scenario\scenario_mostly_guaranteed_allocator.cpp
+tool_fast.exe	tag_subsystem	.rdata	ascii	0x127b150	0x127c150	c:\mcc\qfe1\odst\source\scenario\scenario_soft_ceilings.cpp
+tool_fast.exe	tag_subsystem	.rdata	ascii	0x127ccf8	0x127dcf8	c:\mcc\qfe1\odst\source\scenario\scenario_interpolators.cpp
+tool_fast.exe	tag_subsystem	.rdata	ascii	0x127cf10	0x127df10	c:\mcc\qfe1\odst\source\scenario\scenario_kill_trigger_volumes.cpp
+tool_fast.exe	tag_subsystem	.rdata	ascii	0x127e7f0	0x127f7f0	c:\mcc\qfe1\odst\source\scenario\scenario_sky.cpp
+tool_fast.exe	tag_subsystem	.rdata	ascii	0x1284d60	0x1285d60	c:\mcc\qfe1\odst\source\scenario\scenario_zone_set_multi_bsp.cpp
+tool_fast.exe	tag_subsystem	.rdata	ascii	0x12865d8	0x12875d8	c:\mcc\qfe1\odst\source\cache\cache_file_bulk_reader.cpp
+tool_fast.exe	tag_subsystem	.rdata	ascii	0x128b7d8	0x128c7d8	c:\mcc\qfe1\odst\source\tag_files\tag_dependency_index.cpp
+tool_fast.exe	tag_subsystem	.rdata	ascii	0x128bce0	0x128cce0	c:\mcc\qfe1\odst\source\tag_files\tag_file_load_predictor_windows.cpp
+tool_fast.exe	tag_subsystem	.rdata	ascii	0x128d4f0	0x128e4f0	c:\mcc\qfe1\odst\source\tag_files\tag_file_backend_resource_manager.cpp
+tool_fast.exe	tag_subsystem	.rdata	ascii	0x128faa8	0x1290aa8	c:\mcc\qfe1\odst\source\cache\cache_file_builder_stream.cpp
+tool_fast.exe	tag_subsystem	.rdata	ascii	0x12909a8	0x12919a8	c:\mcc\qfe1\odst\source\cache\cache_file_builder_windows.cpp
+tool_fast.exe	tag_subsystem	.rdata	ascii	0x1290fe0	0x1291fe0	c:\mcc\qfe1\odst\source\cache\cache_file_builder_resource_library.cpp
+tool_fast.exe	tag_subsystem	.rdata	ascii	0x12914e0	0x12924e0	c:\mcc\qfe1\odst\source\cache\cache_file_builder_tracer.cpp
+tool_fast.exe	tag_subsystem	.rdata	ascii	0x1291b80	0x1292b80	c:\mcc\qfe1\odst\source\cache\cache_file_builder_global_tag_registry.cpp
+tool_fast.exe	tag_subsystem	.rdata	ascii	0x1291c88	0x1292c88	c:\mcc\qfe1\odst\source\cache\cache_file_builder_allocator.cpp
+tool_fast.exe	tag_subsystem	.rdata	ascii	0x1292470	0x1293470	c:\mcc\qfe1\odst\source\cache\cache_file_builder_memory_override.cpp
+tool_fast.exe	tag_subsystem	.rdata	ascii	0x12925d0	0x12935d0	c:\mcc\qfe1\odst\source\cache\cache_file_builder_output.cpp
+tool_fast.exe	tag_subsystem	.rdata	ascii	0x1292f20	0x1293f20	c:\mcc\qfe1\odst\source\cache\cache_file_builder_game_resource_registrar.cpp
+tool_fast.exe	tag_subsystem	.rdata	ascii	0x12930d0	0x12940d0	c:\mcc\qfe1\odst\source\cache\cache_file_builder_security.cpp
+tool_fast.exe	tag_subsystem	.rdata	ascii	0x1296ef0	0x1297ef0	c:\mcc\qfe1\odst\source\cache\cache_file_builder_layout_optimizer.cpp
+tool_fast.exe	tag_subsystem	.rdata	ascii	0x1298720	0x1299720	c:\mcc\qfe1\odst\source\cache\cache_file_builder_resource_layout_optimizer.cpp
+tool_fast.exe	tag_subsystem	.rdata	ascii	0x1298b50	0x1299b50	c:\mcc\qfe1\odst\source\cache\cache_file_builder_map_usage_key.cpp
+tool_fast.exe	tag_subsystem	.rdata	ascii	0x1298c00	0x1299c00	c:\mcc\qfe1\odst\source\cache\cache_file_eslib_codec.cpp
+tool_fast.exe	tool_command	.rdata	ascii	0x12d6230	0x12d7230	net_build_map_variant
+tool_fast.exe	tool_command	.rdata	ascii	0x12df538	0x12e0538	ai_verify_tags
+tool_fast.exe	tag_subsystem	.rdata	ascii	0x12ee338	0x12ef338	c:\mcc\qfe1\odst\source\cache\cache_file_builder_budgeting.cpp
+tool_fast.exe	tag_subsystem	.rdata	ascii	0x12ef190	0x12f0190	c:\mcc\qfe1\odst\source\cache\cache_file_builder_tag_resource_redirectors.cpp
+tool_fast.exe	tag_subsystem	.rdata	ascii	0x12ef388	0x12f0388	c:\mcc\qfe1\odst\source\cache\cache_file_codec_helpers.cpp
+tool_fast.exe	tag_subsystem	.rdata	ascii	0x12ef8a8	0x12f08a8	c:\mcc\qfe1\odst\source\cache\cache_file_codec_transforms.h
+tool_fast.exe	tag_subsystem	.rdata	ascii	0x12ef9c8	0x12f09c8	c:\mcc\qfe1\odst\source\cache\cache_file_codec_transforms.cpp
+tool_fast.exe	tag_subsystem	.rdata	ascii	0x131dbf0	0x131ebf0	c:\mcc\qfe1\odst\source\scenario\scenario_zone_resource_attachment.cpp
+tool_fast.exe	tag_subsystem	.rdata	ascii	0x13288e0	0x13298e0	c:\mcc\qfe1\odst\source\cache\cache_file_codec_work.cpp
+tool_fast.exe	tag_subsystem	.rdata	ascii	0x132a848	0x132b848	c:\mcc\qfe1\odst\source\cache\cache_file_io_failure.cpp
+tool_fast.exe	tag_subsystem	.rdata	ascii	0x132b080	0x132c080	c:\mcc\qfe1\odst\source\cache\cache_file_builder_output_persist_streams.cpp
+tool_fast.exe	tag_subsystem	.rdata	ascii	0x132e080	0x132f080	c:\mcc\qfe1\odst\source\cache\cache_file_tag_resource_checksum.cpp
+tool_fast.exe	tag_subsystem	.rdata	ascii	0x132ead8	0x132fad8	c:\mcc\qfe1\odst\source\scenario\scenario_scripting.cpp
+tool_fast.exe	assertion_text	.rdata	ascii	0x13cea90	0x13cfa90	assertion failed: ctx->cipher->block_size == 1 || ctx->cipher->block_size == 8 || ctx->cipher->block_size == 16
+tool_fast.exe	assertion_text	.rdata	ascii	0x13ceb00	0x13cfb00	assertion failed: EVP_CIPHER_CTX_iv_length(ctx) <= (int)sizeof(ctx->iv)
+tool_fast.exe	assertion_text	.rdata	ascii	0x13ceb48	0x13cfb48	assertion failed: bl <= (int)sizeof(ctx->buf)
+tool_fast.exe	assertion_text	.rdata	ascii	0x13ceb78	0x13cfb78	assertion failed: b <= sizeof(ctx->buf)
+tool_fast.exe	assertion_text	.rdata	ascii	0x13ceba0	0x13cfba0	assertion failed: b <= sizeof(ctx->final)
+tool_fast.exe	assertion_text	.rdata	ascii	0x13cfa40	0x13d0a40	assertion failed: l <= sizeof(c->iv)
+tool_fast.exe	assertion_text	.rdata	ascii	0x13cfa68	0x13d0a68	assertion failed: j <= sizeof(c->iv)
+tool_fast.exe	assertion_text	.rdata	ascii	0x13fa728	0x13fb728	assertion failed: ctx->digest->md_size <= EVP_MAX_MD_SIZE
+tool_fast.exe	assertion_text	.rdata	ascii	0x13fada0	0x13fbda0	assertion failed: keylen <= sizeof(key)
+tool_fast.exe	assertion_text	.rdata	ascii	0x1407100	0x1408100	assertion failed: EVP_CIPHER_key_length(cipher) <= (int)sizeof(md_tmp)
+tool_fast.exe	assertion_text	.rdata	ascii	0x1407148	0x1408148	assertion failed: EVP_CIPHER_iv_length(cipher) <= 16
+tool_fast.exe	assertion_text	.rdata	ascii	0x14082a0	0x14092a0	assertion failed: l <= sizeof(iv)
+tool_fast.exe	assertion_text	.rdata	ascii	0x1432f78	0x1433f78	assertion failed: nkey <= EVP_MAX_KEY_LENGTH
+tool_fast.exe	assertion_text	.rdata	ascii	0x1432fa8	0x1433fa8	assertion failed: niv <= EVP_MAX_IV_LENGTH
+tool_fast.exe	assertion_text	.rdata	ascii	0x1433198	0x1434198	assertion failed: ctx->length <= (int)sizeof(ctx->enc_data)
+tool_fast.exe	assertion_text	.rdata	ascii	0x1433348	0x1434348	assertion failed: ctx->buf_len >= ctx->buf_off
+tool_fast.exe	assertion_text	.rdata	ascii	0x1433378	0x1434378	assertion failed: ctx->buf_off + i < (int)sizeof(ctx->buf)
+tool_fast.exe	assertion_text	.rdata	ascii	0x14333b8	0x14343b8	assertion failed: ctx->buf_off < (int)sizeof(ctx->buf)
+tool_fast.exe	assertion_text	.rdata	ascii	0x14333f0	0x14343f0	assertion failed: ctx->buf_len <= (int)sizeof(ctx->buf)
+tool_fast.exe	assertion_text	.rdata	ascii	0x1433428	0x1434428	assertion failed: i <= n
+tool_fast.exe	assertion_text	.rdata	ascii	0x1433448	0x1434448	assertion failed: ctx->buf_off <= (int)sizeof(ctx->buf)
+tool_fast.exe	assertion_text	.rdata	ascii	0x1433480	0x1434480	assertion failed: ctx->tmp_len <= 3
+tool_fast.exe	tool_command	.rdata	ascii	0x143bf98	0x143cf98	count-import-bitmaps
+tool_fast.exe	tag_subsystem	.rdata	ascii	0x1447af8	0x1448af8	c:\mcc\qfe1\odst\source\tool\scenario_analyzer.cpp
+tool_fast.exe	tool_link	.rdata	ascii	0x14937c8	0x14947c8	tool.exe
+tool_fast.exe	tool_link	.rsrc	utf16le	0x1af1028	0x1928fa28	tool.exe

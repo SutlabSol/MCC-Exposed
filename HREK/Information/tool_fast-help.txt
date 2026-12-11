@@ -1,0 +1,7 @@
+tool_fast.exe --help in isolated directory
+Unknown global command line switch.
+Valid switches are:
+  -structured -- uses the structured output handler
+  -wait-for-debugger -- waits for a debugger to be attached and manually set to continue
+
+Exit status 0x0

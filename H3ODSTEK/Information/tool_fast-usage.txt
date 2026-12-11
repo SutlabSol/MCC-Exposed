@@ -1,0 +1,261 @@
+tool_fast.exe in isolated directory
+usage: tool_fast.exe verb <options..>
+
+command  : analyze-cache-file-sharing <starting-cache-file> <ending-cache-file>
+command  : analyze-dvd-cache-files <tag-list>
+command  : analyze-font <font-file>
+command  : analyze-font-table <font-table-to-analyze>
+command  : analyze-fonts
+command  : analyze-implicit-sharing <tag-list>
+command  : analyze-shaders
+command  : bitmap_single <image-file>
+command  : bitmaps <source-directory>
+command  : bitmaps-debug <source-directory>
+command  : bitmaps-with-type <source-directory> <type>
+command  : build-animation-database
+command  : build-cache-file <scenario> <platform> <audio-configuration> <target-language> <dedicated-server-(optional)> <compress_more|compress_most-(optional)> <use-fmod-data-(optional)>
+command  : build-cache-file-cache-campaign-second <platform> <target-language> <minor-version-number> <optimizable> <dedicated-server-(optional)> <use-fmod-data-(optional)>
+command  : build-cache-file-cache-custom <shared-manifest-list> <campaign-manifest-list> <platform>
+command  : build-cache-file-cache-shared-first <platform> <target-language> <minor-version-number> <sound-config> <optimizable> <dedicated-server-(optional)> <use-fmod-data-(optional)>
+command  : build-cache-file-cache-sounds <platform> <target-language> <minor-version-number> <dedicated-server-(optional)> <use-fmod-data-(optional)>
+command  : build-cache-file-cache-sounds-index <scenario> <append> <sound-configuration> <platform>
+command  : build-cache-file-for-cubemaps <scenario> <platform>
+command  : build-cache-file-generate-new-layout <map-name> <platform> <dedicated-server-(optional)> <use-fmod-data-(optional)>
+command  : build-cache-file-language-version-optimizable-use-sharing <target-language> <minor-version-number> <scenario> <platform> <sound-config> <dedicated-server-(optional)> <use-fmod-data-(optional)>
+command  : build-cache-file-link <scenario> <platform> <dedicated-server-(optional)> <use-fmod-data-(optional)>
+command  : build-cache-file-optimize <map-name> <platform>
+command  : build-cache-file-optimize-post-link <map-name> <platform>
+command  : build-cache-file-use-sharing <scenario> <platform> <target-language> <minor-version-number> <sound-config> <dedicated-server-(optional)> <use-fmod-data-(optional)>
+command  : bulk-collision <jmi-file>
+command  : bulk-import-crates <jmi-file>
+command  : bulk-import-crates-draft <jmi-file>
+command  : bulk-import-crates-folder <source-directory>
+command  : bulk-import-crates-folder-draft <source-directory>
+command  : bulk-import-model-folder <source-directory>
+command  : bulk-import-model-folder-draft <source-directory>
+command  : bulk-import-models <jmi-file>
+command  : bulk-import-models-draft <jmi-file>
+command  : bulk-import-scenery <jmi-file>
+command  : bulk-import-scenery-draft <jmi-file>
+command  : bulk-import-scenery-folder <source-directory>
+command  : bulk-import-scenery-folder-draft <source-directory>
+command  : bulk-physics <jmi-file>
+command  : bulk-render <jmi-file>
+command  : bulk-render-final <jmi-file>
+command  : cache-asset-depot-thumbnails <tag-file>
+command  : cache-asset-depot-thumbnails-from-directory <tag-directory>
+command  : cache-asset-depot-thumbnails-list <tag-list>
+command  : camera-track <source-file>
+command  : check-all-tags
+command  : collision <source-directory>
+command  : compile-shader <render-method> <platform>
+command  : convert-pc-bitmap <tag-name> <flags-(optional:-fromxenon)>
+command  : convert-pc-bitmaps
+command  : convert-tag-files-explicit-pilot <source-backend> <dest-backend> <optional:-tag-list>
+command  : convert-tag-files-pilot <optional:-tag-list>
+command  : convert-tiled-tiff <input-tiff-file> <output-tiff-file>
+command  : count-all-class-sounds <root-path>
+command  : count-class-sounds <sound-class>
+command  : count-sound-tags <root-path>
+command  : crash <crash-type>
+command  : cubemap-farm-new <scenario> <branch>
+command  : cubemaps <scenario> <input-folder>
+command  : data_access_unit_tests
+command  : decorator-set-link-render-model <decorator-set> <render-model>
+command  : dialogue-globals-import
+command  : dialogue-import <root-directory>
+command  : dump-binary <binary-file> <output-file>
+command  : dump-cache-resource-gestalt <cache-resource-gestalt>
+command  : dump-cache-resource-gestalt-file-locations <cache-resource-gestalt>
+command  : dump-gestalt-links <cache-resource-gestalt> <tag/resource-substring> <tag-type>
+command  : dump-gestalt-links-from-file <cache-resource-gestalt> <file-of-tag/resource-substrings-(one-per-line)> <tag-type>
+command  : dump-render-method-options
+command  : dump-tag-file-index <index-file>
+command  : dump-tiff-to-header <quantization-factor> <tiff-file> <constant-prefix-string> <output-file>
+command  : estimate-overdraw-threshold <effect>
+command  : export-bitmap-dds <bitmap-tag> <output-path-prefix>
+command  : export-bitmap-pfm <bitmap-tag> <output-path-prefix>
+command  : export-bitmap-tga <bitmap-tag> <output-path-prefix>
+command  : export-dxt5-array-from-bitmap-array <bitmap-tag> <output-path-prefix>
+command  : export-fmod-banks <csv-file.> <platform> <bank-type> <-bank:suffix-where-suffix-is-a-fmod-bank-suffix-(optional)>
+command  : export-game-variant-settings <tag-file>
+command  : export-render-model-mesh <render-model> <output-mesh-file>
+command  : export-shipping-game-variants
+command  : export-structure-mesh <structure-bsp> <output-mesh-file> <hierarchical-or-flat>
+command  : export-structure-mesh-obj <scenario>
+command  : export-tag-to-xml <tag-file> <output-file>
+command  : export-windows-font <output-directory> <font-file-(optional)> <typeface-name> <point-size>
+command  : export-xenon-bitmap-pfm <bitmap-tag> <output-path-prefix>
+command  : extract-import-info <tag-file>
+command  : extract-lpc-data <sound-file>
+command  : extract-render-data <render-model>
+command  : extract-unicode-strings <multilingual_unicode_string_list>
+command  : faux-build-linear-textures-with-intensity-from-quadratic <scenario> <bsp-name>
+command  : faux-compress-scenario-bitmaps-dxt5 <scenario> <bsp-name>
+command  : faux-farm-compression-merge <scenario> <bsp-name>
+command  : faux-test-build-pervertex-lightmaps-from-last-run <scenario> <bsp-name>
+command  : faux-unit-tests
+command  : faux_checkerboard <scenario> <bsp-name>
+command  : faux_data_sync <scenario> <bsp-name>
+command  : faux_data_sync_per_vertex_all <scenario> <bsp-name>
+command  : faux_farm_begin <scenario> <bsp-name> <light-group-name> <quality-setting> <job-id>
+command  : faux_farm_begin_per_vertex_all <scenario> <bsp-name> <light-group-name> <quality-setting> <job-id>
+command  : faux_farm_dillum <blob-path> <client-index> <client-count>
+command  : faux_farm_dillum_merge <blob-path> <client-count>
+command  : faux_farm_extillum <blob-path> <client-index> <client-count>
+command  : faux_farm_extillum_merge <blob-path> <client-count>
+command  : faux_farm_fgather <blob-path> <client-index> <client-count>
+command  : faux_farm_fgather_merge <blob-path> <client-count>
+command  : faux_farm_finish <blob-path>
+command  : faux_farm_pcast <blob-path> <client-index> <client-count>
+command  : faux_farm_pcast_merge <blob-path> <client-count>
+command  : faux_farm_radest <blob-path> <client-index> <client-count>
+command  : faux_farm_radest_extillum <blob-path> <client-index> <client-count>
+command  : faux_farm_radest_extillum_merge <blob-path> <client-count>
+command  : faux_farm_radest_merge <blob-path> <client-count>
+command  : faux_farm_relightmap_begin <scenario> <bsp-name> <light-group-name> <quality-setting> <job-id>
+command  : faux_lightmap <scenario> <bsp-name> <light-group-name> <quality-setting>
+command  : faux_lightmap_from_blob <blob-name>
+command  : faux_match <scenario> <bsp-name>
+command  : faux_stats <scenario>
+command  : fbx-to-ass <fbx> <ass>
+command  : fbx-to-jma <fbx> <jma> <Start-frame> <Last-frame>
+command  : fbx-to-jmi <fbx> <jmi>
+command  : fbx-to-jms <render,collision,physics-or-all> <fbx> <jms>
+command  : fix-compressed-bitmap <-nomips-(optional)> <bitmap> <data-path-(used-when-floatmap-data-is-missing-in-tag)>
+command  : fix-compressed-bitmaps <data-path-(used-when-floatmap-data-is-missing-in-tag)>
+command  : fix-materials-for-d3d11
+command  : fix-single-tag-gamma-correction
+command  : fix-tags <action>
+command  : fix-tags-gamma-correction
+command  : fix-tags-with-list <action> <for-people-who-aren't-lazy>
+command  : fix_model_materials <root-directory> <material-name>
+command  : font-package <font-table-to-package>
+command  : fp-model-animations <source-directory> <character-directory> <weapon-directory>
+command  : fp-model-animations-reimport-all <source-directory> <character-directory> <weapon-directory>
+command  : fp-model-animations-reset <source-directory> <character-directory> <weapon-directory>
+command  : fp-model-animations-uncompressed <source-directory> <character-directory> <weapon-directory>
+command  : fp-model-animations-verbose <source-directory> <character-directory> <weapon-directory>
+command  : generate-explicit-shader <-debug-(optional)> <-pdb-path-(optional)> <platform> <shader>
+command  : generate-fallback-font <font-file>
+command  : generate-final-shared-layout <tag-list> <platform> <dedicated-server-(optional)>
+command  : generate-shared-shaders <-debug-(optional)> <-pdb-path-(optional)> <platform> <render-method-definition>
+command  : generate-specified-template <-debug-(optional)> <-pdb-path-(optional)> <platform> <render-method-definition> <template-name>
+command  : generate-templates <platform> <render-method-definition>
+command  : generate-templates-binary-from-text-file <render-method-definition-(tag)> <template-text-list-file>
+command  : generate-templates-farm <render-method-definition> <client-index> <total-client-count> <shader-symbols-path>
+command  : generate-templates-from-tag <tag-file>
+command  : generate-templates-from-tag-list <tag-list-file>
+command  : generate-templates-from-text-template-list <platform> <render-method-definition> <template-text-list-file>
+command  : generate-templates-partial <render-method-definition> <platform> <template-name>
+command  : generate-unit-sphere-dictionary
+command  : get-tag-field-value <tag-file-f.e-objects\characters\masterchief\shaders\mp_markv.shader> <field-path-f.e-shader_struct_definition[0].render_method[0].parameters[0].bitmap>
+command  : import-bink <bink-file>
+command  : import-bitmap-folder-as-single-tag <source_directory>
+command  : import-damage-table
+command  : import-particle-emitter-custom-points <custom-points> <source-data>
+command  : import-particle-model <jmi-file>
+command  : import-scene <ubercam-file>
+command  : import-xenon-bitmap-array-from-pfm <input-folder> <pfm-root-name> <number-of-pfms> <output-path-prefix>
+command  : inspect-shader <render-method>
+command  : lightmap-farm <scenario> <bsp-name> <light-group> <quality-setting> <relightmap> <subchart-optimization>
+command  : lightmap-farm-debug <scenario> <bsp-name> <light-group> <quality-setting> <relightmap> <subchart-optimization> <debug-file-copies>
+command  : lightmap-farm-per-vertex <scenario> <bsp-name> <light-group> <quality-setting>
+command  : mission-dialogue-import <root-directory>
+command  : model-animation-reset-compression <model-animation-graph>
+command  : model-animation-status <source-directory>
+command  : model-animations <source-directory>
+command  : model-animations-reimport-all <source-directory>
+command  : model-animations-reset <source-directory>
+command  : model-animations-uncompressed <source-directory>
+command  : model-animations-verbose <source-directory>
+command  : monitor-bitmaps
+command  : monitor-models
+command  : monitor-models-draft
+command  : monitor-strings
+command  : monitor-structures
+command  : muffin-link-render-model <muffin> <render-model>
+command  : network-blf-decompress-all-files-in-directory <directory>
+command  : old-physics <source-directory>
+command  : patch-tag-field <tag-file-f.e-objects\characters\masterchief\shaders\mp_markv.shader> <field-path-f.e-shader_struct_definition[0].render_method[0].parameters[0].bitmap> <field-value>
+command  : patch-tag-field-batched <path-to-file-with-batched-arguments>
+command  : physics <source-directory>
+command  : plate <source-directory>
+command  : plate-raw <source-directory>
+command  : print-tag-to-xml <tag-file>
+command  : process-final-shared-layout <sharing-layout> <final-sharing-layout>
+command  : process-sounds <source-directory> <path-spec> <command> <value>
+command  : process-sounds-bounds <source-directory> <path-spec> <command> <lower-bound> <upper-bound>
+command  : progress-quest
+command  : rebuild-structure-audibility <structure>
+command  : reimport-bitmaps-list <list>
+command  : reimport-bitmaps-single <bitmap>
+command  : reimport-model-animations
+command  : reimport-sounds <source-directory> <compressor> <downmix> <bank> <type>
+command  : reimport-sounds-for-senario <scenario> <compressor> <downmix> <type> <-bank:suffix-where-suffix-is-a-fmod-bank-suffix-(optional)>
+command  : reimport-sounds-single <source-file> <compressor> <downmix> <-bank:suffix-where-suffix-is-a-fmod-bank-suffix-(optional)> <type>
+command  : render <source-directory> <final-or-draft>
+command  : render-accurate <source-directory> <final-or-draft>
+command  : render-decorators <source-directory>
+command  : render-model-analyze <render-model>
+command  : render-overwrite <source-directory> <final-or-draft>
+command  : render-pda <source-directory>
+command  : render-sky <source-directory>
+command  : render-verbose <source-directory> <final-or-draft>
+command  : report-invalid-multilingual-sounds <source-directory,-tag,-senario-or-csv-file.> <append>
+command  : report-missing-sounds <source-directory,-tag,-senario-or-csv-file.> <append>
+command  : report-object-functions
+command  : report-sounds <source-directory,-tag,-senario-or-csv-file.> <append>
+command  : report-sounds-tags <source-directory,-tag,-senario-or-csv-file.> <append>
+command  : reprocess-tag-files <directory>
+command  : scenario-analyze <scenario> <inspection-type> <platform> <dedicated-server-(optional)>
+command  : scenario-empty <scenario>
+command  : scenario-empty-cinematics <scenario>
+command  : scenario-merge <scenario>
+command  : scenario-merge-and-empty <scenario>
+command  : scenario-set-link-lightmap <scenario-tag>
+command  : script-doc <function-or-global-name>
+command  : set-sound-class <source-directory> <path-spec> <new-sound-class>
+command  : shader <shader>
+command  : shaders <-debug-(optional)> <-pdb-path-(optional)> <platform>
+command  : shaders-farm <shader-symbols-path>
+command  : sound-export <sound-tag-name> <export-directory-root>
+command  : sound-looping <source-directory> <type> <bank>
+command  : sound-looping-scenery <source-directory> <type> <-bank:suffix-where-suffix-is-a-fmod-bank-suffix-(optional)>
+command  : sound-multi-layer <source-directory> <type> <-bank:suffix-where-suffix-is-a-fmod-bank-suffix-(optional)>
+command  : sound-single <source-file> <type> <-bank:suffix-where-suffix-is-a-fmod-bank-suffix-(optional)>
+command  : sound-test <sound-tag-root> <maximum-concurrent-sounds> <maximum-continuous-permutations>
+command  : sounds-music <source-directory> <type> <bank>
+command  : sounds-one-shot <source-directory> <type> <-bank:suffix-where-suffix-is-a-fmod-bank-suffix-(optional)>
+command  : sounds-single-layer <source-directory> <type> <-bank:suffix-where-suffix-is-a-fmod-bank-suffix-(optional)>
+command  : sounds-single-mixed <source-directory> <type> <-bank:suffix-where-suffix-is-a-fmod-bank-suffix-(optional)>
+command  : strings <source-directory>
+command  : strings-localized <source-directory>
+command  : strip-bitmaps-source
+command  : strip-single-tag-file <tag>
+command  : strip-tag-files
+command  : structure <ass-file>
+command  : structure-design <ass-file>
+command  : structure-plane-debug <ass-file>
+command  : structure-plane-debug-generate <ass-file>
+command  : structure-reparameterize <scenario-directory> <bsp-name>
+command  : structure-reparameterize-subchart <scenario-directory> <bsp-name> <regular-or-subchart>
+command  : structure-seams <scenario-directory>
+command  : structure-slam <scenario-directory> <bsp-name> <bitmap-prefix>
+command  : structure-verbose <ass-file>
+command  : structure-with-lightmap-matching <ass-file>
+command  : structures-from-scenario <scenario>
+command  : tag-file-report <tag-file>
+command  : test-tag-stuff
+command  : unicodedata <src-file> <dst-file>
+command  : upgrade-font-package <font-package-to-upgrade>
+command  : verify-tag-files
+command  : verify-tag-load <tag-file>
+command  : version
+command  : video-from-bitmaps <output-name> <source-directory> <frame-rate> <seconds>
+command  : windows-font <font-file> <icon-folder> <-ea:n-where-n-is-a-number-(optional)>
+command  : windows-font-from-settings <settings-file>
+command  : write-out-hlsl-include-files
+command  : zero-sounds-samples
+
+Exit status 0x0

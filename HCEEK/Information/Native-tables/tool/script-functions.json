@@ -1,0 +1,5272 @@
+[
+  {
+    "index": 0,
+    "name": "begin",
+    "return_type": 3,
+    "flags": 0,
+    "parse_va": "0x00529B60",
+    "eval_va": "0x00531000",
+    "help": "returns the last expression in a sequence after evaluating the sequence in order.",
+    "usage": "<expression(s)>"
+  },
+  {
+    "index": 1,
+    "name": "begin_random",
+    "return_type": 3,
+    "flags": 0,
+    "parse_va": "0x00529B60",
+    "eval_va": "0x00531110",
+    "help": "evaluates the sequence of expressions in random order and returns the last value evaluated.",
+    "usage": "<expression(s)>"
+  },
+  {
+    "index": 2,
+    "name": "if",
+    "return_type": 3,
+    "flags": 0,
+    "parse_va": "0x00529CE0",
+    "eval_va": "0x005313C0",
+    "help": "returns one of two values based on the value of a condition.",
+    "usage": "<boolean> <then> [<else>]"
+  },
+  {
+    "index": 3,
+    "name": "cond",
+    "return_type": 3,
+    "flags": 0,
+    "parse_va": "0x0052A0E0",
+    "eval_va": null,
+    "help": "returns the value associated with the first true condition.",
+    "usage": "(<boolean1> <result1>) [(<boolean2> <result2>) [...]]"
+  },
+  {
+    "index": 4,
+    "name": "set",
+    "return_type": 3,
+    "flags": 0,
+    "parse_va": "0x0052A160",
+    "eval_va": "0x005315B0",
+    "help": "set the value of a global variable.",
+    "usage": "<variable name> <expression>"
+  },
+  {
+    "index": 5,
+    "name": "and",
+    "return_type": 5,
+    "flags": 0,
+    "parse_va": "0x0052A360",
+    "eval_va": "0x00531910",
+    "help": "returns true if all specified expressions are true.",
+    "usage": "<boolean(s)>"
+  },
+  {
+    "index": 6,
+    "name": "or",
+    "return_type": 5,
+    "flags": 0,
+    "parse_va": "0x0052A360",
+    "eval_va": "0x00531910",
+    "help": "returns true if any specified expressions are true.",
+    "usage": "<boolean(s)>"
+  },
+  {
+    "index": 7,
+    "name": "+",
+    "return_type": 6,
+    "flags": 0,
+    "parse_va": "0x0052A4E0",
+    "eval_va": "0x00531A90",
+    "help": "returns the sum of all specified expressions.",
+    "usage": "<number(s)>"
+  },
+  {
+    "index": 8,
+    "name": "-",
+    "return_type": 6,
+    "flags": 0,
+    "parse_va": "0x0052A4E0",
+    "eval_va": "0x00531A90",
+    "help": "returns the difference of two expressions.",
+    "usage": "<number> <number>"
+  },
+  {
+    "index": 9,
+    "name": "*",
+    "return_type": 6,
+    "flags": 0,
+    "parse_va": "0x0052A4E0",
+    "eval_va": "0x00531A90",
+    "help": "returns the product of all specified expressions.",
+    "usage": "<number(s)>"
+  },
+  {
+    "index": 10,
+    "name": "/",
+    "return_type": 6,
+    "flags": 0,
+    "parse_va": "0x0052A4E0",
+    "eval_va": "0x00531A90",
+    "help": "returns the quotient of two expressions.",
+    "usage": "<number> <number>"
+  },
+  {
+    "index": 11,
+    "name": "min",
+    "return_type": 6,
+    "flags": 0,
+    "parse_va": "0x0052A4E0",
+    "eval_va": "0x00531A90",
+    "help": "returns the minimum of all specified expressions.",
+    "usage": "<number(s)>"
+  },
+  {
+    "index": 12,
+    "name": "max",
+    "return_type": 6,
+    "flags": 0,
+    "parse_va": "0x0052A4E0",
+    "eval_va": "0x00531A90",
+    "help": "returns the maximum of all specified expressions.",
+    "usage": "<number(s)>"
+  },
+  {
+    "index": 13,
+    "name": "=",
+    "return_type": 5,
+    "flags": 0,
+    "parse_va": "0x0052A740",
+    "eval_va": "0x00531D70",
+    "help": "returns true if two expressions are equal",
+    "usage": "<expression> <expression>"
+  },
+  {
+    "index": 14,
+    "name": "!=",
+    "return_type": 5,
+    "flags": 0,
+    "parse_va": "0x0052A740",
+    "eval_va": "0x00531D70",
+    "help": "returns true if two expressions are not equal",
+    "usage": "<expression> <expression>"
+  },
+  {
+    "index": 15,
+    "name": ">",
+    "return_type": 5,
+    "flags": 0,
+    "parse_va": "0x0052A8D0",
+    "eval_va": "0x00531ED0",
+    "help": "returns true if the first number is larger than the second.",
+    "usage": "<number> <number>"
+  },
+  {
+    "index": 16,
+    "name": "<",
+    "return_type": 5,
+    "flags": 0,
+    "parse_va": "0x0052A8D0",
+    "eval_va": "0x00531ED0",
+    "help": "returns true if the first number is smaller than the second.",
+    "usage": "<number> <number>"
+  },
+  {
+    "index": 17,
+    "name": ">=",
+    "return_type": 5,
+    "flags": 0,
+    "parse_va": "0x0052A8D0",
+    "eval_va": "0x00531ED0",
+    "help": "returns true if the first number is larger than or equal to the second.",
+    "usage": "<number> <number>"
+  },
+  {
+    "index": 18,
+    "name": "<=",
+    "return_type": 5,
+    "flags": 0,
+    "parse_va": "0x0052A8D0",
+    "eval_va": "0x00531ED0",
+    "help": "returns true if the first number is smaller than or equal to the second.",
+    "usage": "<number> <number>"
+  },
+  {
+    "index": 19,
+    "name": "sleep",
+    "return_type": 4,
+    "flags": 0,
+    "parse_va": "0x0052AC60",
+    "eval_va": "0x00532220",
+    "help": "pauses execution of this script (or, optionally, another script) for the specified number of ticks.",
+    "usage": "<short> [<script>]"
+  },
+  {
+    "index": 20,
+    "name": "sleep_forever",
+    "return_type": 4,
+    "flags": 0,
+    "parse_va": "0x0052ABA0",
+    "eval_va": "0x00532160",
+    "help": "pauses execution of this script (or, optionally, another script) forever.\r\nNETWORK SAFE: Yes",
+    "usage": "[<script>]"
+  },
+  {
+    "index": 21,
+    "name": "sleep_until",
+    "return_type": 4,
+    "flags": 0,
+    "parse_va": "0x0052ADB0",
+    "eval_va": "0x00532470",
+    "help": "pauses execution of this script until the specified condition is true, checking once per second unless a different number of ticks is specified.",
+    "usage": "<boolean> [<short>]"
+  },
+  {
+    "index": 22,
+    "name": "wake",
+    "return_type": 4,
+    "flags": 0,
+    "parse_va": "0x0052AF20",
+    "eval_va": "0x00532720",
+    "help": "wakes a sleeping script in the next update.",
+    "usage": "<script name>"
+  },
+  {
+    "index": 23,
+    "name": "inspect",
+    "return_type": 4,
+    "flags": 0,
+    "parse_va": "0x0052B080",
+    "eval_va": "0x00532E30",
+    "help": "prints the value of an expression to the screen for debugging purposes.",
+    "usage": "<expression>"
+  },
+  {
+    "index": 24,
+    "name": "unit",
+    "return_type": 38,
+    "flags": 0,
+    "parse_va": "0x0052B1C0",
+    "eval_va": "0x00532FA0",
+    "help": "converts an object to a unit.",
+    "usage": "<object>"
+  },
+  {
+    "index": 25,
+    "name": "ai_debug_communication_suppress",
+    "return_type": 4,
+    "flags": 0,
+    "parse_va": "0x0052B2C0",
+    "eval_va": "0x00533140",
+    "help": "suppresses (or stops suppressing) a set of AI communication types.",
+    "usage": "<string(s)>"
+  },
+  {
+    "index": 26,
+    "name": "ai_debug_communication_ignore",
+    "return_type": 4,
+    "flags": 0,
+    "parse_va": "0x0052B2C0",
+    "eval_va": "0x00533140",
+    "help": "ignores (or stops ignoring) a set of AI communication types when printing out communications.",
+    "usage": "<string(s)>"
+  },
+  {
+    "index": 27,
+    "name": "ai_debug_communication_focus",
+    "return_type": 4,
+    "flags": 0,
+    "parse_va": "0x0052B2C0",
+    "eval_va": "0x00533140",
+    "help": "focuses (or stops focusing) a set of unit vocalization types.",
+    "usage": "<string(s)>"
+  },
+  {
+    "index": 28,
+    "name": "not",
+    "return_type": 5,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x00479BA0",
+    "help": "returns the opposite of the expression.",
+    "usage": ""
+  },
+  {
+    "index": 29,
+    "name": "pin",
+    "return_type": 6,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x00479BE0",
+    "help": "returns the first value pinned between the second two",
+    "usage": ""
+  },
+  {
+    "index": 30,
+    "name": "debug_script_thread",
+    "return_type": 4,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x00479C50",
+    "help": "Verbose threads spew to log about script and function calls.\r\nNETWORK SAFE: Yes",
+    "usage": ""
+  },
+  {
+    "index": 31,
+    "name": "debug_scripting",
+    "return_type": 4,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x00479D50",
+    "help": "Turn on/off hs script debugging.\r\nNETWORK SAFE: Yes",
+    "usage": ""
+  },
+  {
+    "index": 32,
+    "name": "breakpoint",
+    "return_type": 4,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x00479D80",
+    "help": "If breakpoints are enabled, pause execution when this statement is hit (displaying the given message).\r\nNETWORK SAFE: Yes",
+    "usage": ""
+  },
+  {
+    "index": 33,
+    "name": "kill_active_scripts",
+    "return_type": 4,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x00479EE0",
+    "help": "Terminates all currently running threads.\r\nNETWORK SAFE: Unknown, assumed unsafe",
+    "usage": ""
+  },
+  {
+    "index": 34,
+    "name": "get_executing_running_thread",
+    "return_type": 8,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x00479F80",
+    "help": "Retrieves the current executing thread index\r\nNETWORK SAFE: Unknown, assumed unsafe",
+    "usage": ""
+  },
+  {
+    "index": 35,
+    "name": "kill_thread",
+    "return_type": 4,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x00479FA0",
+    "help": "Kill the specified thread\r\nNETWORK SAFE: Unknown, assumed unsafe",
+    "usage": ""
+  },
+  {
+    "index": 36,
+    "name": "script_started",
+    "return_type": 5,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x0047A000",
+    "help": "Returns true if the continuous, dormant or startup script was started.\r\nNETWORK SAFE: Yes",
+    "usage": ""
+  },
+  {
+    "index": 37,
+    "name": "script_finished",
+    "return_type": 5,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x0047A110",
+    "help": "Returns true if the continuous, dormant or startup script was finished.\r\nNETWORK SAFE: Yes",
+    "usage": ""
+  },
+  {
+    "index": 38,
+    "name": "abs_integer",
+    "return_type": 8,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x0047A200",
+    "help": "return the absolute (non-negative) value of an integer",
+    "usage": ""
+  },
+  {
+    "index": 39,
+    "name": "abs_real",
+    "return_type": 6,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x0047A230",
+    "help": "return the absolute (non-negative) value of a real",
+    "usage": ""
+  },
+  {
+    "index": 40,
+    "name": "bitwise_and",
+    "return_type": 8,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x0047A280",
+    "help": "<lhs> AND <rhs>",
+    "usage": ""
+  },
+  {
+    "index": 41,
+    "name": "bitwise_or",
+    "return_type": 8,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x0047A2B0",
+    "help": "<lhs> OR <rhs>",
+    "usage": ""
+  },
+  {
+    "index": 42,
+    "name": "bitwise_xor",
+    "return_type": 8,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x0047A2E0",
+    "help": "<lhs> XOR <rhs>",
+    "usage": ""
+  },
+  {
+    "index": 43,
+    "name": "bitwise_left_shift",
+    "return_type": 8,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x0047A310",
+    "help": "<value> LHS <bit_count>",
+    "usage": ""
+  },
+  {
+    "index": 44,
+    "name": "bitwise_right_shift",
+    "return_type": 8,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x0047A350",
+    "help": "<value> RHS <bit_count>",
+    "usage": ""
+  },
+  {
+    "index": 45,
+    "name": "bit_test",
+    "return_type": 8,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x0047A390",
+    "help": "<flags> <bit_index>",
+    "usage": ""
+  },
+  {
+    "index": 46,
+    "name": "bit_toggle",
+    "return_type": 8,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x0047A3E0",
+    "help": "<flags> <bit_index> <on_or_off>",
+    "usage": ""
+  },
+  {
+    "index": 47,
+    "name": "bitwise_flags_toggle",
+    "return_type": 8,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x0047A440",
+    "help": "<value> <flags> <on_or_off>",
+    "usage": ""
+  },
+  {
+    "index": 48,
+    "name": "print",
+    "return_type": 4,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x0047A490",
+    "help": "prints a string to the console.",
+    "usage": ""
+  },
+  {
+    "index": 49,
+    "name": "print_if",
+    "return_type": 4,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x0047A4F0",
+    "help": "prints a string to the console if the condition is true.",
+    "usage": ""
+  },
+  {
+    "index": 50,
+    "name": "log_print",
+    "return_type": 4,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x0047A570",
+    "help": "prints a string to the hs log file.",
+    "usage": ""
+  },
+  {
+    "index": 51,
+    "name": "local_players",
+    "return_type": 23,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x0047A5C0",
+    "help": "returns a list of the living player units on the local machine",
+    "usage": ""
+  },
+  {
+    "index": 52,
+    "name": "players",
+    "return_type": 23,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x0047A6D0",
+    "help": "returns a list of the players",
+    "usage": ""
+  },
+  {
+    "index": 53,
+    "name": "players_on_multiplayer_team",
+    "return_type": 23,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x0047A780",
+    "help": "returns a list of the living player units on the MP team",
+    "usage": ""
+  },
+  {
+    "index": 54,
+    "name": "volume_teleport_players_not_inside",
+    "return_type": 4,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x0047A910",
+    "help": "moves all players outside a specified trigger volume to a specified flag.",
+    "usage": ""
+  },
+  {
+    "index": 55,
+    "name": "volume_test_object",
+    "return_type": 5,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x0047A9B0",
+    "help": "returns true if the specified object is within the specified volume.",
+    "usage": ""
+  },
+  {
+    "index": 56,
+    "name": "volume_test_objects",
+    "return_type": 5,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x0047AA10",
+    "help": "returns true if any of the specified objects are within the specified volume.",
+    "usage": ""
+  },
+  {
+    "index": 57,
+    "name": "volume_test_objects_all",
+    "return_type": 5,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x0047AA60",
+    "help": "returns true if any of the specified objects are within the specified volume.",
+    "usage": ""
+  },
+  {
+    "index": 58,
+    "name": "object_teleport",
+    "return_type": 4,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x0047AE60",
+    "help": "moves the specified object to the specified flag.",
+    "usage": ""
+  },
+  {
+    "index": 59,
+    "name": "object_set_facing",
+    "return_type": 4,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x0047AEA0",
+    "help": "turns the specified object in the direction of the specified flag.",
+    "usage": ""
+  },
+  {
+    "index": 60,
+    "name": "object_set_shield",
+    "return_type": 4,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x0047AEE0",
+    "help": "sets the shield vitality of the specified object (between 0 and 1).",
+    "usage": ""
+  },
+  {
+    "index": 61,
+    "name": "object_set_permutation",
+    "return_type": 4,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x0047AF50",
+    "help": "sets the desired region (use \"\" for all regions) to the permutation with the given name, e.g. (object_set_permutation flood \"right arm\" ~damaged)",
+    "usage": ""
+  },
+  {
+    "index": 62,
+    "name": "object_create",
+    "return_type": 4,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x0047AAB0",
+    "help": "creates an object from the scenario.",
+    "usage": ""
+  },
+  {
+    "index": 63,
+    "name": "object_destroy",
+    "return_type": 4,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x0047AAF0",
+    "help": "destroys an object.",
+    "usage": ""
+  },
+  {
+    "index": 64,
+    "name": "object_create_anew",
+    "return_type": 4,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x0047AB60",
+    "help": "creates an object, destroying it first if it already exists.",
+    "usage": ""
+  },
+  {
+    "index": 65,
+    "name": "object_create_containing",
+    "return_type": 4,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x0047ABA0",
+    "help": "creates all objects from the scenario whose names contain the given substring.",
+    "usage": ""
+  },
+  {
+    "index": 66,
+    "name": "object_create_anew_containing",
+    "return_type": 4,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x0047ABF0",
+    "help": "creates anew all objects from the scenario whose names contain the given substring.",
+    "usage": ""
+  },
+  {
+    "index": 67,
+    "name": "object_destroy_containing",
+    "return_type": 4,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x0047AC40",
+    "help": "destroys all objects from the scenario whose names contain the given substring.",
+    "usage": ""
+  },
+  {
+    "index": 68,
+    "name": "object_destroy_all",
+    "return_type": 4,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x0047AC90",
+    "help": "destroys all non player objects.",
+    "usage": ""
+  },
+  {
+    "index": 69,
+    "name": "objects_delete_by_definition",
+    "return_type": 4,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x0047AD90",
+    "help": "deletes all objects of type <definition>",
+    "usage": ""
+  },
+  {
+    "index": 70,
+    "name": "list_get",
+    "return_type": 37,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x0047B080",
+    "help": "returns an item in an object list.",
+    "usage": ""
+  },
+  {
+    "index": 71,
+    "name": "list_count",
+    "return_type": 7,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x0047B120",
+    "help": "returns the number of objects in a list",
+    "usage": ""
+  },
+  {
+    "index": 72,
+    "name": "list_count_not_dead",
+    "return_type": 7,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x0047B180",
+    "help": "returns the number of objects in a list that aren't dead",
+    "usage": ""
+  },
+  {
+    "index": 73,
+    "name": "effect_new",
+    "return_type": 4,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x0047B240",
+    "help": "starts the specified effect at the specified flag.",
+    "usage": ""
+  },
+  {
+    "index": 74,
+    "name": "effect_new_on_object_marker",
+    "return_type": 4,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x0047B370",
+    "help": "starts the specified effect on the specified object at the specified marker.",
+    "usage": ""
+  },
+  {
+    "index": 75,
+    "name": "damage_new",
+    "return_type": 4,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x0047B420",
+    "help": "causes the specified damage at the specified flag.",
+    "usage": ""
+  },
+  {
+    "index": 76,
+    "name": "damage_object",
+    "return_type": 4,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x0047B550",
+    "help": "causes the specified damage at the specified object.",
+    "usage": ""
+  },
+  {
+    "index": 77,
+    "name": "objects_can_see_object",
+    "return_type": 5,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x0047B730",
+    "help": "returns true if any of the specified units are looking within the specified number of degrees of the object.",
+    "usage": ""
+  },
+  {
+    "index": 78,
+    "name": "objects_can_see_flag",
+    "return_type": 5,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x0047B8D0",
+    "help": "returns true if any of the specified units are looking within the specified number of degrees of the flag.",
+    "usage": ""
+  },
+  {
+    "index": 79,
+    "name": "objects_distance_to_object",
+    "return_type": 6,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x0047BA40",
+    "help": "returns minimum distance from any of the specified objects to the specified destination object. (returns -1 if there are no objects to check)",
+    "usage": ""
+  },
+  {
+    "index": 80,
+    "name": "objects_distance_to_flag",
+    "return_type": 6,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x0047BA80",
+    "help": "returns minimum distance from any of the specified objects to the specified flag. (returns -1 if there are no objects, or no flag, to check)",
+    "usage": ""
+  },
+  {
+    "index": 81,
+    "name": "objects_distance_to_position",
+    "return_type": 6,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x0047BAC0",
+    "help": "returns minimum distance from any of the specified objects to the specified position. (returns -1 if there are no objects to check)",
+    "usage": ""
+  },
+  {
+    "index": 82,
+    "name": "sound_set_gain",
+    "return_type": 4,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x0047BB30",
+    "help": "absolutely do not use this",
+    "usage": ""
+  },
+  {
+    "index": 83,
+    "name": "sound_get_gain",
+    "return_type": 6,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x0047BB90",
+    "help": "absolutely do not use this either",
+    "usage": ""
+  },
+  {
+    "index": 84,
+    "name": "script_recompile",
+    "return_type": 4,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x0047BC00",
+    "help": "recompiles scripts.",
+    "usage": ""
+  },
+  {
+    "index": 85,
+    "name": "script_doc",
+    "return_type": 4,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x0047BC20",
+    "help": "saves a file called hs_doc.txt with parameters for all script commands.",
+    "usage": ""
+  },
+  {
+    "index": 86,
+    "name": "help",
+    "return_type": 4,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x00485FE0",
+    "help": "prints a description of the named function.",
+    "usage": ""
+  },
+  {
+    "index": 87,
+    "name": "random_range",
+    "return_type": 7,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x0047BC30",
+    "help": "returns a random value in the range [lower bound, upper bound)",
+    "usage": ""
+  },
+  {
+    "index": 88,
+    "name": "real_random_range",
+    "return_type": 6,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x0047BCC0",
+    "help": "returns a random value in the range [lower bound, upper bound)",
+    "usage": ""
+  },
+  {
+    "index": 89,
+    "name": "physics_constants_reset",
+    "return_type": 4,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x0047BD80",
+    "help": "resets all physics constants to earthly values",
+    "usage": ""
+  },
+  {
+    "index": 90,
+    "name": "physics_set_gravity",
+    "return_type": 4,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x0047BDD0",
+    "help": "set global gravity acceleration relative to halo standard gravity",
+    "usage": ""
+  },
+  {
+    "index": 91,
+    "name": "physics_get_gravity",
+    "return_type": 6,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x0047BE50",
+    "help": "get the current global gravity acceleration relative to halo standard gravity",
+    "usage": ""
+  },
+  {
+    "index": 92,
+    "name": "numeric_countdown_timer_set",
+    "return_type": 4,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x0047BEB0",
+    "help": "<milliseconds>, <auto_start>",
+    "usage": ""
+  },
+  {
+    "index": 93,
+    "name": "numeric_countdown_timer_get",
+    "return_type": 7,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x0047BEE0",
+    "help": "<digit_index>",
+    "usage": ""
+  },
+  {
+    "index": 94,
+    "name": "numeric_countdown_timer_stop",
+    "return_type": 4,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x0047BF30",
+    "help": "",
+    "usage": ""
+  },
+  {
+    "index": 95,
+    "name": "numeric_countdown_timer_restart",
+    "return_type": 4,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x0047BF30",
+    "help": "",
+    "usage": ""
+  },
+  {
+    "index": 96,
+    "name": "breakable_surfaces_enable",
+    "return_type": 4,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x0047BF40",
+    "help": "enables or disables breakability of all breakable surfaces on level",
+    "usage": ""
+  },
+  {
+    "index": 97,
+    "name": "recording_play",
+    "return_type": 5,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x0047BFA0",
+    "help": "make the specified unit run the specified cutscene recording.",
+    "usage": ""
+  },
+  {
+    "index": 98,
+    "name": "recording_play_and_delete",
+    "return_type": 5,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x0047BFF0",
+    "help": "make the specified unit run the specified cutscene recording, deletes the unit when the animation finishes.",
+    "usage": ""
+  },
+  {
+    "index": 99,
+    "name": "recording_play_and_hover",
+    "return_type": 5,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x0047C040",
+    "help": "make the specified vehicle run the specified cutscene recording, hovers the vehicle when the animation finishes.",
+    "usage": ""
+  },
+  {
+    "index": 100,
+    "name": "recording_kill",
+    "return_type": 4,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x0047C090",
+    "help": "kill the specified unit's cutscene recording.",
+    "usage": ""
+  },
+  {
+    "index": 101,
+    "name": "recording_time",
+    "return_type": 7,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x0047C110",
+    "help": "return the time remaining in the specified unit's cutscene recording.",
+    "usage": ""
+  },
+  {
+    "index": 102,
+    "name": "object_set_ranged_attack_inhibited",
+    "return_type": 4,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x0047C1D0",
+    "help": "FALSE prevents object from using ranged attack",
+    "usage": ""
+  },
+  {
+    "index": 103,
+    "name": "object_set_melee_attack_inhibited",
+    "return_type": 4,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x0047C240",
+    "help": "FALSE prevents object from using melee attack",
+    "usage": ""
+  },
+  {
+    "index": 104,
+    "name": "objects_dump_memory",
+    "return_type": 4,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x0047C2B0",
+    "help": "debugs object memory usage",
+    "usage": ""
+  },
+  {
+    "index": 105,
+    "name": "object_set_collideable",
+    "return_type": 4,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x0047C2D0",
+    "help": "FALSE prevents any object from colliding with the given object",
+    "usage": ""
+  },
+  {
+    "index": 106,
+    "name": "object_set_scale",
+    "return_type": 4,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x0047C340",
+    "help": "sets the scale for a given object and interpolates over the given number of frames to achieve that scale",
+    "usage": ""
+  },
+  {
+    "index": 107,
+    "name": "objects_attach",
+    "return_type": 4,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x0047C3B0",
+    "help": "attaches the second object to the first; both strings can be empty",
+    "usage": ""
+  },
+  {
+    "index": 108,
+    "name": "objects_detach",
+    "return_type": 4,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x0047C440",
+    "help": "detaches from the given parent object the given child object",
+    "usage": ""
+  },
+  {
+    "index": 109,
+    "name": "garbage_collect_now",
+    "return_type": 4,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x0047C4A0",
+    "help": "causes all garbage objects except those visible to a player to be collected immediately",
+    "usage": ""
+  },
+  {
+    "index": 110,
+    "name": "object_cannot_take_damage",
+    "return_type": 4,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x0047C4C0",
+    "help": "prevents an object from taking damage",
+    "usage": ""
+  },
+  {
+    "index": 111,
+    "name": "object_can_take_damage",
+    "return_type": 4,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x0047C580",
+    "help": "allows an object to take damage again",
+    "usage": ""
+  },
+  {
+    "index": 112,
+    "name": "object_beautify",
+    "return_type": 4,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x0047C640",
+    "help": "makes an object pretty for the remainder of the levels' cutscenes.",
+    "usage": ""
+  },
+  {
+    "index": 113,
+    "name": "objects_predict",
+    "return_type": 4,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x0047C6B0",
+    "help": "loads textures necessary to draw a objects that are about to come on-screen.",
+    "usage": ""
+  },
+  {
+    "index": 114,
+    "name": "object_type_predict",
+    "return_type": 4,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x0047C750",
+    "help": "loads textures necessary to draw an object that's about to come on-screen.",
+    "usage": ""
+  },
+  {
+    "index": 115,
+    "name": "object_pvs_activate",
+    "return_type": 4,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x0047C780",
+    "help": "just another (old) name for object_pvs_set_object.",
+    "usage": ""
+  },
+  {
+    "index": 116,
+    "name": "object_pvs_set_object",
+    "return_type": 4,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x0047C780",
+    "help": "sets the specified object as the special place that activates everything it sees.",
+    "usage": ""
+  },
+  {
+    "index": 117,
+    "name": "object_pvs_set_camera",
+    "return_type": 4,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x0047C7E0",
+    "help": "sets the specified cutscene camera point as the special place that activates everything it sees.",
+    "usage": ""
+  },
+  {
+    "index": 118,
+    "name": "object_pvs_clear",
+    "return_type": 4,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x0047C8D0",
+    "help": "removes the special place that activates everything it sees.",
+    "usage": ""
+  },
+  {
+    "index": 119,
+    "name": "render_lights",
+    "return_type": 5,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x0047C8F0",
+    "help": "enables/disables dynamic lights",
+    "usage": ""
+  },
+  {
+    "index": 120,
+    "name": "scenery_get_animation_time",
+    "return_type": 7,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x0047C940",
+    "help": "returns the number of ticks remaining in a custom animation (or zero, if the animation is over).",
+    "usage": ""
+  },
+  {
+    "index": 121,
+    "name": "scenery_animation_start",
+    "return_type": 4,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x0047C9E0",
+    "help": "starts a custom animation playing on a piece of scenery",
+    "usage": ""
+  },
+  {
+    "index": 122,
+    "name": "scenery_animation_start_at_frame",
+    "return_type": 4,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x0047CA30",
+    "help": "starts a custom animation playing on a piece of scenery at a specific frame",
+    "usage": ""
+  },
+  {
+    "index": 123,
+    "name": "render_effects",
+    "return_type": 4,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x0047CA90",
+    "help": "",
+    "usage": ""
+  },
+  {
+    "index": 124,
+    "name": "unit_can_blink",
+    "return_type": 4,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x0047CAD0",
+    "help": "allows a unit to blink or not (units never blink when they are dead)",
+    "usage": ""
+  },
+  {
+    "index": 125,
+    "name": "unit_open",
+    "return_type": 4,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x0047CB40",
+    "help": "opens the hatches on the given unit",
+    "usage": ""
+  },
+  {
+    "index": 126,
+    "name": "unit_close",
+    "return_type": 4,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x0047CB80",
+    "help": "closes the hatches on a given unit",
+    "usage": ""
+  },
+  {
+    "index": 127,
+    "name": "unit_kill",
+    "return_type": 4,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x0047CBC0",
+    "help": "kills a given unit, no saving throw",
+    "usage": ""
+  },
+  {
+    "index": 128,
+    "name": "unit_kill_silent",
+    "return_type": 4,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x0047CC20",
+    "help": "kills a given unit silently (doesn't make them play their normal death animation or sound)",
+    "usage": ""
+  },
+  {
+    "index": 129,
+    "name": "unit_get_custom_animation_time",
+    "return_type": 7,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x0047CC80",
+    "help": "returns the number of ticks remaining in a unit's custom animation (or zero, if the animation is over).",
+    "usage": ""
+  },
+  {
+    "index": 130,
+    "name": "unit_stop_custom_animation",
+    "return_type": 4,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x0047CD20",
+    "help": "stops the custom animation running on the given unit.",
+    "usage": ""
+  },
+  {
+    "index": 131,
+    "name": "unit_custom_animation_at_frame",
+    "return_type": 5,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x0047CF10",
+    "help": "starts a custom animation playing on a unit at a specific frame index(interpolates into animation if next to last parameter is TRUE)",
+    "usage": ""
+  },
+  {
+    "index": 132,
+    "name": "custom_animation",
+    "return_type": 5,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x0047CD80",
+    "help": "starts a custom animation playing on a unit (interpolates into animation if last parameter is TRUE)",
+    "usage": ""
+  },
+  {
+    "index": 133,
+    "name": "custom_animation_list",
+    "return_type": 5,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x0047CDF0",
+    "help": "starts a custom animation playing on a unit list (interpolates into animation if last parameter is TRUE)",
+    "usage": ""
+  },
+  {
+    "index": 134,
+    "name": "unit_is_playing_custom_animation",
+    "return_type": 5,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x0047CFF0",
+    "help": "returns TRUE if the given unit is still playing a custom animation",
+    "usage": ""
+  },
+  {
+    "index": 135,
+    "name": "unit_aim_without_turning",
+    "return_type": 4,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x0047D050",
+    "help": "allows a unit to aim in place without turning",
+    "usage": ""
+  },
+  {
+    "index": 136,
+    "name": "unit_set_emotion",
+    "return_type": 4,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x0047D0C0",
+    "help": "sets a unit's facial expression (-1 is none, other values depend on unit)",
+    "usage": ""
+  },
+  {
+    "index": 137,
+    "name": "unit_set_enterable_by_player",
+    "return_type": 4,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x0047D120",
+    "help": "can be used to prevent the player from entering a vehicle",
+    "usage": ""
+  },
+  {
+    "index": 138,
+    "name": "unit_enter_vehicle",
+    "return_type": 4,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x0047D190",
+    "help": "puts the specified unit in the specified vehicle (in the named seat)",
+    "usage": ""
+  },
+  {
+    "index": 139,
+    "name": "vehicle_test_seat_list",
+    "return_type": 5,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x0047D310",
+    "help": "tests whether the named seat has an object in the object list",
+    "usage": ""
+  },
+  {
+    "index": 140,
+    "name": "vehicle_test_seat",
+    "return_type": 5,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x0047D4D0",
+    "help": "tests whether the named seat has a specified unit in it",
+    "usage": ""
+  },
+  {
+    "index": 141,
+    "name": "unit_set_emotion_animation",
+    "return_type": 4,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x0047D5C0",
+    "help": "sets the emotion animation to be used for the given unit",
+    "usage": ""
+  },
+  {
+    "index": 142,
+    "name": "unit_exit_vehicle",
+    "return_type": 4,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x0047D660",
+    "help": "makes a unit exit its vehicle",
+    "usage": ""
+  },
+  {
+    "index": 143,
+    "name": "unit_set_maximum_vitality",
+    "return_type": 4,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x0047D6C0",
+    "help": "sets a unit's maximum body and shield vitality",
+    "usage": ""
+  },
+  {
+    "index": 144,
+    "name": "units_set_maximum_vitality",
+    "return_type": 4,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x0047D730",
+    "help": "sets a group of units' maximum body and shield vitality",
+    "usage": ""
+  },
+  {
+    "index": 145,
+    "name": "unit_set_current_vitality",
+    "return_type": 4,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x0047D810",
+    "help": "sets a unit's current body and shield vitality",
+    "usage": ""
+  },
+  {
+    "index": 146,
+    "name": "units_set_current_vitality",
+    "return_type": 4,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x0047D860",
+    "help": "sets a group of units' current body and shield vitality",
+    "usage": ""
+  },
+  {
+    "index": 147,
+    "name": "vehicle_load_magic",
+    "return_type": 7,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x0047D920",
+    "help": "makes a list of units (named or by encounter) magically get into a vehicle, in the substring-specified seats (e.g. CD-passenger... empty string matches all seats)",
+    "usage": ""
+  },
+  {
+    "index": 148,
+    "name": "vehicle_unload",
+    "return_type": 7,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x0047D990",
+    "help": "makes units get out of a vehicle from the substring-specified seats (e.g. CD-passenger... empty string matches all seats)",
+    "usage": ""
+  },
+  {
+    "index": 149,
+    "name": "magic_seat_name",
+    "return_type": 4,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x0047DB20",
+    "help": "all units controlled by the player will assume the given seat name (valid values are 'asleep', 'alert', 'stand', 'crouch' and 'flee')",
+    "usage": ""
+  },
+  {
+    "index": 150,
+    "name": "unit_set_seat",
+    "return_type": 4,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x0047DB70",
+    "help": "this unit will assume the named seat",
+    "usage": ""
+  },
+  {
+    "index": 151,
+    "name": "magic_melee_attack",
+    "return_type": 4,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x0047DBE0",
+    "help": "causes player's unit to start a melee attack",
+    "usage": ""
+  },
+  {
+    "index": 152,
+    "name": "vehicle_riders",
+    "return_type": 23,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x0047DC10",
+    "help": "returns a list of all riders in a vehicle",
+    "usage": ""
+  },
+  {
+    "index": 153,
+    "name": "vehicle_driver",
+    "return_type": 38,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x0047DD00",
+    "help": "returns the driver of a vehicle",
+    "usage": ""
+  },
+  {
+    "index": 154,
+    "name": "vehicle_gunner",
+    "return_type": 38,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x0047DD70",
+    "help": "returns the gunner of a vehicle",
+    "usage": ""
+  },
+  {
+    "index": 155,
+    "name": "unit_get_health",
+    "return_type": 6,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x0047DDE0",
+    "help": "returns the health [0,1] of the unit, returns -1 if the unit does not exists",
+    "usage": ""
+  },
+  {
+    "index": 156,
+    "name": "unit_get_shield",
+    "return_type": 6,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x0047DE80",
+    "help": "returns the shield [0,1] of the unit, returns -1 if the unit does not exists",
+    "usage": ""
+  },
+  {
+    "index": 157,
+    "name": "unit_get_total_grenade_count",
+    "return_type": 7,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x0047DF20",
+    "help": "returns the total number of grenades for the given unit, 0 if it does not exist",
+    "usage": ""
+  },
+  {
+    "index": 158,
+    "name": "unit_has_weapon",
+    "return_type": 5,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x0047DFE0",
+    "help": "returns TRUE if the <unit> has <object> as a weapon, FALSE otherwise",
+    "usage": ""
+  },
+  {
+    "index": 159,
+    "name": "unit_has_weapon_readied",
+    "return_type": 5,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x0047E040",
+    "help": "returns TRUE if the <unit> has <object> as the primary weapon, FALSE otherwise",
+    "usage": ""
+  },
+  {
+    "index": 160,
+    "name": "unit_doesnt_drop_items",
+    "return_type": 4,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x0047E0D0",
+    "help": "prevents any of the given units from dropping weapons or grenades when they die",
+    "usage": ""
+  },
+  {
+    "index": 161,
+    "name": "unit_impervious",
+    "return_type": 4,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x0047E1A0",
+    "help": "prevents any of the given units from being knocked around or playing ping animations",
+    "usage": ""
+  },
+  {
+    "index": 162,
+    "name": "unit_suspended",
+    "return_type": 4,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x0047E290",
+    "help": "stops gravity from working on the given unit",
+    "usage": ""
+  },
+  {
+    "index": 163,
+    "name": "unit_solo_player_integrated_night_vision_is_active",
+    "return_type": 5,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x0047E330",
+    "help": "returns whether the night-vision mode could be activated via the flashlight button",
+    "usage": ""
+  },
+  {
+    "index": 164,
+    "name": "units_set_desired_flashlight_state",
+    "return_type": 4,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x0047E390",
+    "help": "sets the units' desired flashlight state",
+    "usage": ""
+  },
+  {
+    "index": 165,
+    "name": "unit_set_desired_flashlight_state",
+    "return_type": 4,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x0047E490",
+    "help": "sets the unit's desired flashlight state",
+    "usage": ""
+  },
+  {
+    "index": 166,
+    "name": "unit_get_current_flashlight_state",
+    "return_type": 5,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x0047E500",
+    "help": "gets the unit's current flashlight state",
+    "usage": ""
+  },
+  {
+    "index": 167,
+    "name": "device_set_never_appears_locked",
+    "return_type": 4,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x0047E560",
+    "help": "changes a machine's never_appears_locked flag, but only if paul is a BLAM!",
+    "usage": ""
+  },
+  {
+    "index": 168,
+    "name": "device_get_power",
+    "return_type": 6,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x0047E650",
+    "help": "gets the current power of a named device",
+    "usage": ""
+  },
+  {
+    "index": 169,
+    "name": "device_set_power",
+    "return_type": 4,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x0047E5E0",
+    "help": "immediately sets the power of a named device to the given value",
+    "usage": ""
+  },
+  {
+    "index": 170,
+    "name": "device_set_position",
+    "return_type": 5,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x0047E6C0",
+    "help": "set the desired position of the given device (used for devices without explicit device groups)",
+    "usage": ""
+  },
+  {
+    "index": 171,
+    "name": "device_get_position",
+    "return_type": 6,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x0047E730",
+    "help": "gets the current position of the given device (used for devices without explicit device groups)",
+    "usage": ""
+  },
+  {
+    "index": 172,
+    "name": "device_set_position_immediate",
+    "return_type": 4,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x0047E7A0",
+    "help": "instantaneously changes the position of the given device (used for devices without explicit device groups",
+    "usage": ""
+  },
+  {
+    "index": 173,
+    "name": "device_group_get",
+    "return_type": 6,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x0047E800",
+    "help": "returns the desired value of the specified device group.",
+    "usage": ""
+  },
+  {
+    "index": 174,
+    "name": "device_group_set",
+    "return_type": 5,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x0047E850",
+    "help": "changes the desired value of the specified device group.",
+    "usage": ""
+  },
+  {
+    "index": 175,
+    "name": "device_group_set_immediate",
+    "return_type": 4,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x0047E8A0",
+    "help": "instantaneously changes the value of the specified device group.",
+    "usage": ""
+  },
+  {
+    "index": 176,
+    "name": "device_one_sided_set",
+    "return_type": 4,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x0047E8F0",
+    "help": "TRUE makes the given device one-sided (only able to be opened from one direction), FALSE makes it two-sided",
+    "usage": ""
+  },
+  {
+    "index": 177,
+    "name": "device_operates_automatically_set",
+    "return_type": 4,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x0047E970",
+    "help": "TRUE makes the given device open automatically when any biped is nearby, FALSE makes it not",
+    "usage": ""
+  },
+  {
+    "index": 178,
+    "name": "device_group_change_only_once_more_set",
+    "return_type": 4,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x0047E9F0",
+    "help": "TRUE allows a device to change states only once",
+    "usage": ""
+  },
+  {
+    "index": 179,
+    "name": "breakable_surfaces_reset",
+    "return_type": 4,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x0047EA60",
+    "help": "restores all breakable surfaces",
+    "usage": ""
+  },
+  {
+    "index": 180,
+    "name": "cheat_all_powerups",
+    "return_type": 4,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x0047EA70",
+    "help": "drops all powerups near player",
+    "usage": ""
+  },
+  {
+    "index": 181,
+    "name": "cheat_all_weapons",
+    "return_type": 4,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x004860D0",
+    "help": "drops all weapons near player",
+    "usage": ""
+  },
+  {
+    "index": 182,
+    "name": "cheat_give_some_gun",
+    "return_type": 4,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x004860E0",
+    "help": "drops shotgun",
+    "usage": ""
+  },
+  {
+    "index": 183,
+    "name": "cheat_all_chars",
+    "return_type": 4,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x00486100",
+    "help": "drops all vehicles on player",
+    "usage": ""
+  },
+  {
+    "index": 184,
+    "name": "cheat_spawn_warthog",
+    "return_type": 4,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x0047EAF0",
+    "help": "drops a warthog near player",
+    "usage": ""
+  },
+  {
+    "index": 185,
+    "name": "cheat_all_vehicles",
+    "return_type": 4,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x004860F0",
+    "help": "drops all vehicles on player",
+    "usage": ""
+  },
+  {
+    "index": 186,
+    "name": "cheat_teleport_to_camera",
+    "return_type": 4,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x0047EC00",
+    "help": "teleports player to camera location",
+    "usage": ""
+  },
+  {
+    "index": 187,
+    "name": "cheat_active_camouflage",
+    "return_type": 4,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x0047ED70",
+    "help": "gives the player active camouflage",
+    "usage": ""
+  },
+  {
+    "index": 188,
+    "name": "cheat_active_camouflage_local_player",
+    "return_type": 4,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x0047EE10",
+    "help": "gives the player active camouflage",
+    "usage": ""
+  },
+  {
+    "index": 189,
+    "name": "cheats_load",
+    "return_type": 4,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x0047EE80",
+    "help": "reloads the cheats.txt file",
+    "usage": ""
+  },
+  {
+    "index": 190,
+    "name": "ai_free",
+    "return_type": 4,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x0047EF70",
+    "help": "removes a group of actors from their encounter and sets them free",
+    "usage": ""
+  },
+  {
+    "index": 191,
+    "name": "ai_free_units",
+    "return_type": 4,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x0047F030",
+    "help": "removes a set of units from their encounter (if any) and sets them free",
+    "usage": ""
+  },
+  {
+    "index": 192,
+    "name": "ai_attach",
+    "return_type": 4,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x0047F150",
+    "help": "attaches the specified unit to the specified encounter.",
+    "usage": ""
+  },
+  {
+    "index": 193,
+    "name": "ai_attach_free",
+    "return_type": 4,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x0047F190",
+    "help": "attaches a unit to a newly created free actor of the specified type",
+    "usage": ""
+  },
+  {
+    "index": 194,
+    "name": "ai_detach",
+    "return_type": 4,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x0047F260",
+    "help": "detaches the specified unit from all AI.",
+    "usage": ""
+  },
+  {
+    "index": 195,
+    "name": "ai_place",
+    "return_type": 4,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x0047F2B0",
+    "help": "places the specified encounter on the map.",
+    "usage": ""
+  },
+  {
+    "index": 196,
+    "name": "ai_kill",
+    "return_type": 4,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x0047F320",
+    "help": "instantly kills the specified encounter and/or squad.",
+    "usage": ""
+  },
+  {
+    "index": 197,
+    "name": "ai_kill_silent",
+    "return_type": 4,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x0047F360",
+    "help": "instantly and silently (no animation or sound played) kills the specified encounter and/or squad.",
+    "usage": ""
+  },
+  {
+    "index": 198,
+    "name": "ai_erase",
+    "return_type": 4,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x0047F3A0",
+    "help": "erases the specified encounter and/or squad.",
+    "usage": ""
+  },
+  {
+    "index": 199,
+    "name": "ai_erase_all",
+    "return_type": 4,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x0047F420",
+    "help": "erases all AI.",
+    "usage": ""
+  },
+  {
+    "index": 200,
+    "name": "ai_select",
+    "return_type": 4,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x0047C750",
+    "help": "selects the specified encounter.",
+    "usage": ""
+  },
+  {
+    "index": 201,
+    "name": "ai_deselect",
+    "return_type": 4,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x0047BF30",
+    "help": "clears the selected encounter.",
+    "usage": ""
+  },
+  {
+    "index": 202,
+    "name": "ai_spawn_actor",
+    "return_type": 4,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x0047F440",
+    "help": "spawns a single actor in the specified encounter and/or squad.",
+    "usage": ""
+  },
+  {
+    "index": 203,
+    "name": "ai_set_respawn",
+    "return_type": 4,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x0047F540",
+    "help": "enables or disables respawning in the specified encounter.",
+    "usage": ""
+  },
+  {
+    "index": 204,
+    "name": "ai_set_deaf",
+    "return_type": 4,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x0047F5D0",
+    "help": "enables or disables hearing for actors in the specified encounter.",
+    "usage": ""
+  },
+  {
+    "index": 205,
+    "name": "ai_set_blind",
+    "return_type": 4,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x0047F640",
+    "help": "enables or disables sight for actors in the specified encounter.",
+    "usage": ""
+  },
+  {
+    "index": 206,
+    "name": "ai_magically_see_encounter",
+    "return_type": 4,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x0047F6B0",
+    "help": "makes one encounter magically aware of another.",
+    "usage": ""
+  },
+  {
+    "index": 207,
+    "name": "ai_magically_see_players",
+    "return_type": 4,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x0047F740",
+    "help": "makes an encounter magically aware of nearby players.",
+    "usage": ""
+  },
+  {
+    "index": 208,
+    "name": "ai_magically_see_unit",
+    "return_type": 4,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x0047F770",
+    "help": "makes an encounter magically aware of the specified unit.",
+    "usage": ""
+  },
+  {
+    "index": 209,
+    "name": "ai_timer_start",
+    "return_type": 4,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x0047F7B0",
+    "help": "makes a squad's delay timer start counting.",
+    "usage": ""
+  },
+  {
+    "index": 210,
+    "name": "ai_timer_expire",
+    "return_type": 4,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x0047F820",
+    "help": "makes a squad's delay timer expire and releases them to enter combat.",
+    "usage": ""
+  },
+  {
+    "index": 211,
+    "name": "ai_attack",
+    "return_type": 4,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x0047F8A0",
+    "help": "makes the specified platoon(s) go into the attacking state.",
+    "usage": ""
+  },
+  {
+    "index": 212,
+    "name": "ai_defend",
+    "return_type": 4,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x0047F930",
+    "help": "makes the specified platoon(s) go into the defending state.",
+    "usage": ""
+  },
+  {
+    "index": 213,
+    "name": "ai_retreat",
+    "return_type": 4,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x0047F9C0",
+    "help": "makes all squads in the specified platoon(s) maneuver to their designated maneuver squads.",
+    "usage": ""
+  },
+  {
+    "index": 214,
+    "name": "ai_maneuver",
+    "return_type": 4,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x0047F9C0",
+    "help": "makes all squads in the specified platoon(s) maneuver to their designated maneuver squads.",
+    "usage": ""
+  },
+  {
+    "index": 215,
+    "name": "ai_maneuver_enable",
+    "return_type": 4,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x0047F9F0",
+    "help": "enables or disables the maneuver/retreat rule for an encounter or platoon. the rule will still trigger, but none of the actors will be given the order to change squads.",
+    "usage": ""
+  },
+  {
+    "index": 216,
+    "name": "ai_migrate",
+    "return_type": 4,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x0047FA90",
+    "help": "makes all or part of an encounter move to another encounter.",
+    "usage": ""
+  },
+  {
+    "index": 217,
+    "name": "ai_migrate_and_speak",
+    "return_type": 4,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x0047FAE0",
+    "help": "makes all or part of an encounter move to another encounter, and say their 'advance' or 'retreat' speech lines.",
+    "usage": ""
+  },
+  {
+    "index": 218,
+    "name": "ai_migrate_by_unit",
+    "return_type": 4,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x0047FBA0",
+    "help": "makes a named vehicle or group of units move to another encounter.",
+    "usage": ""
+  },
+  {
+    "index": 219,
+    "name": "ai_allegiance",
+    "return_type": 4,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x0047FCF0",
+    "help": "creates an allegiance between two teams.",
+    "usage": ""
+  },
+  {
+    "index": 220,
+    "name": "ai_allegiance_remove",
+    "return_type": 4,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x0047FD30",
+    "help": "destroys an allegiance between two teams.",
+    "usage": ""
+  },
+  {
+    "index": 221,
+    "name": "ai_living_count",
+    "return_type": 7,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x00481610",
+    "help": "return the number of living actors in the specified encounter and/or squad.",
+    "usage": ""
+  },
+  {
+    "index": 222,
+    "name": "ai_living_fraction",
+    "return_type": 6,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x00481660",
+    "help": "return the fraction [0-1] of living actors in the specified encounter and/or squad.",
+    "usage": ""
+  },
+  {
+    "index": 223,
+    "name": "ai_strength",
+    "return_type": 6,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x004816E0",
+    "help": "return the current strength (average body vitality from 0-1) of the specified encounter and/or squad.",
+    "usage": ""
+  },
+  {
+    "index": 224,
+    "name": "ai_swarm_count",
+    "return_type": 7,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x00481740",
+    "help": "return the number of swarm actors in the specified encounter and/or squad.",
+    "usage": ""
+  },
+  {
+    "index": 225,
+    "name": "ai_nonswarm_count",
+    "return_type": 7,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x00481790",
+    "help": "return the number of non-swarm actors in the specified encounter and/or squad.",
+    "usage": ""
+  },
+  {
+    "index": 226,
+    "name": "ai_actors",
+    "return_type": 23,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x004817E0",
+    "help": "converts an ai reference to an object list.",
+    "usage": ""
+  },
+  {
+    "index": 227,
+    "name": "ai_go_to_vehicle",
+    "return_type": 4,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x0047FD80",
+    "help": "tells a group of actors to get into a vehicle, in the substring-specified seats (e.g. passenger for pelican)... does not interrupt any actors who are already going to vehicles",
+    "usage": ""
+  },
+  {
+    "index": 228,
+    "name": "ai_go_to_vehicle_override",
+    "return_type": 4,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x0047FDE0",
+    "help": "tells a group of actors to get into a vehicle, in the substring-specified seats (e.g. passenger for pelican)... NB: any actors who are already going to vehicles will stop and go to this one instead!",
+    "usage": ""
+  },
+  {
+    "index": 229,
+    "name": "ai_going_to_vehicle",
+    "return_type": 7,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x00481560",
+    "help": "return the number of actors that are still trying to get into the specified vehicle",
+    "usage": ""
+  },
+  {
+    "index": 230,
+    "name": "ai_exit_vehicle",
+    "return_type": 4,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x0047FE40",
+    "help": "tells a group of actors to get out of any vehicles that they are in",
+    "usage": ""
+  },
+  {
+    "index": 231,
+    "name": "ai_braindead",
+    "return_type": 4,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x0047FEC0",
+    "help": "makes a group of actors braindead, or restores them to life (in their initial state)",
+    "usage": ""
+  },
+  {
+    "index": 232,
+    "name": "ai_braindead_by_unit",
+    "return_type": 4,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x0047FF80",
+    "help": "makes a list of objects braindead, or restores them to life. if you pass in a vehicle index, it makes all actors in that vehicle braindead (including any built-in guns)",
+    "usage": ""
+  },
+  {
+    "index": 233,
+    "name": "ai_disregard",
+    "return_type": 4,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x0047FFC0",
+    "help": "if TRUE, forces all actors to completely disregard the specified units, otherwise lets them acknowledge the units again",
+    "usage": ""
+  },
+  {
+    "index": 234,
+    "name": "ai_prefer_target",
+    "return_type": 4,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x004800B0",
+    "help": "if TRUE, *ALL* enemies will prefer to attack the specified units. if FALSE, removes the preference.",
+    "usage": ""
+  },
+  {
+    "index": 235,
+    "name": "ai_teleport_to_starting_location",
+    "return_type": 4,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x004801A0",
+    "help": "teleports a group of actors to the starting locations of their current squad(s)",
+    "usage": ""
+  },
+  {
+    "index": 236,
+    "name": "ai_teleport_to_starting_location_if_unsupported",
+    "return_type": 4,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x004801E0",
+    "help": "teleports a group of actors to the starting locations of their current squad(s), only if they are not supported by solid ground (i.e. if they are falling after switching BSPs)",
+    "usage": ""
+  },
+  {
+    "index": 237,
+    "name": "ai_renew",
+    "return_type": 4,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x00480220",
+    "help": "refreshes the health and grenade count of a group of actors, so they are as good as new",
+    "usage": ""
+  },
+  {
+    "index": 238,
+    "name": "ai_try_to_fight_nothing",
+    "return_type": 4,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x00480250",
+    "help": "removes the preferential target setting from a group of actors",
+    "usage": ""
+  },
+  {
+    "index": 239,
+    "name": "ai_try_to_fight",
+    "return_type": 4,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x004802C0",
+    "help": "causes a group of actors to preferentially target another group of actors",
+    "usage": ""
+  },
+  {
+    "index": 240,
+    "name": "ai_try_to_fight_player",
+    "return_type": 4,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x00480340",
+    "help": "causes a group of actors to preferentially target the player",
+    "usage": ""
+  },
+  {
+    "index": 241,
+    "name": "ai_command_list",
+    "return_type": 4,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x004803C0",
+    "help": "tells a group of actors to begin executing the specified command list",
+    "usage": ""
+  },
+  {
+    "index": 242,
+    "name": "ai_command_list_by_unit",
+    "return_type": 4,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x00480460",
+    "help": "tells a named unit to begin executing the specified command list",
+    "usage": ""
+  },
+  {
+    "index": 243,
+    "name": "ai_command_list_advance",
+    "return_type": 4,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x00480510",
+    "help": "tells a group of actors that are running a command list that they may advance further along the list (if they are waiting for a stimulus)",
+    "usage": ""
+  },
+  {
+    "index": 244,
+    "name": "ai_command_list_advance_by_unit",
+    "return_type": 4,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x004805B0",
+    "help": "just like ai_command_list_advance but operates upon a unit instead",
+    "usage": ""
+  },
+  {
+    "index": 245,
+    "name": "ai_command_list_status",
+    "return_type": 7,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x00481510",
+    "help": "gets the status of a number of units running command lists: 0 = none, 1 = finished command list, 2 = waiting for stimulus, 3 = running command list",
+    "usage": ""
+  },
+  {
+    "index": 246,
+    "name": "ai_is_attacking",
+    "return_type": 5,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x00481470",
+    "help": "returns whether a platoon is in the attacking mode (or if an encounter is specified, returns whether any platoon in that encounter is attacking)",
+    "usage": ""
+  },
+  {
+    "index": 247,
+    "name": "ai_force_active",
+    "return_type": 4,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x00480660",
+    "help": "forces an encounter to remain active (i.e. not freeze in place) even if there are no players nearby",
+    "usage": ""
+  },
+  {
+    "index": 248,
+    "name": "ai_force_active_by_unit",
+    "return_type": 4,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x004806E0",
+    "help": "forces a named actor that is NOT in an encounter to remain active (i.e. not freeze in place) even if there are no players nearby",
+    "usage": ""
+  },
+  {
+    "index": 249,
+    "name": "ai_set_return_state",
+    "return_type": 4,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x004807C0",
+    "help": "sets the state that a group of actors will return to when they have nothing to do",
+    "usage": ""
+  },
+  {
+    "index": 250,
+    "name": "ai_set_current_state",
+    "return_type": 4,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x004808C0",
+    "help": "sets the current state of a group of actors. WARNING: may have unpredictable results on actors that are in combat",
+    "usage": ""
+  },
+  {
+    "index": 251,
+    "name": "ai_playfight",
+    "return_type": 4,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x00480940",
+    "help": "sets an encounter to be playfighting or not",
+    "usage": ""
+  },
+  {
+    "index": 252,
+    "name": "ai_status",
+    "return_type": 7,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x00481820",
+    "help": "returns the most severe combat status of a group of actors (0=inactive, 1=noncombat, 2=guarding, 3=search/suspicious, 4=definite enemy(heard or magic awareness), 5=visible enemy, 6=engaging in combat.",
+    "usage": ""
+  },
+  {
+    "index": 253,
+    "name": "ai_reconnect",
+    "return_type": 4,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x004809A0",
+    "help": "reconnects all AI information to the current structure bsp (use this after you create encounters or command lists in sapien, or place new firing points or command list points)",
+    "usage": ""
+  },
+  {
+    "index": 254,
+    "name": "ai_vehicle_encounter",
+    "return_type": 4,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x00480A30",
+    "help": "sets a vehicle to 'belong' to a particular encounter/squad. any actors who get into the vehicle will be placed in this squad. NB: vehicles potentially drivable by multiple teams need their own encounter!",
+    "usage": ""
+  },
+  {
+    "index": 255,
+    "name": "ai_vehicle_enterable_distance",
+    "return_type": 4,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x00480A70",
+    "help": "sets a vehicle as being impulsively enterable for actors within a certain distance",
+    "usage": ""
+  },
+  {
+    "index": 256,
+    "name": "ai_vehicle_enterable_team",
+    "return_type": 4,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x00480AC0",
+    "help": "sets a vehicle as being impulsively enterable for actors on a certain team",
+    "usage": ""
+  },
+  {
+    "index": 257,
+    "name": "ai_vehicle_enterable_actor_type",
+    "return_type": 4,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x00480B10",
+    "help": "sets a vehicle as being impulsively enterable for actors of a certain type (grunt, elite, marine etc)",
+    "usage": ""
+  },
+  {
+    "index": 258,
+    "name": "ai_vehicle_enterable_actors",
+    "return_type": 4,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x00480B60",
+    "help": "sets a vehicle as being impulsively enterable for a certain encounter/squad of actors",
+    "usage": ""
+  },
+  {
+    "index": 259,
+    "name": "ai_vehicle_enterable_disable",
+    "return_type": 4,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x00480BF0",
+    "help": "disables actors from impulsively getting into a vehicle (this is the default state for newly placed vehicles)",
+    "usage": ""
+  },
+  {
+    "index": 260,
+    "name": "ai_look_at_object",
+    "return_type": 4,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x00480CD0",
+    "help": "tells an actor to look at an object until further notice",
+    "usage": ""
+  },
+  {
+    "index": 261,
+    "name": "ai_stop_looking",
+    "return_type": 4,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x00480D60",
+    "help": "tells an actor to stop looking at whatever it's looking at",
+    "usage": ""
+  },
+  {
+    "index": 262,
+    "name": "ai_automatic_migration_target",
+    "return_type": 4,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x00480DC0",
+    "help": "enables or disables a squad as being an automatic migration target",
+    "usage": ""
+  },
+  {
+    "index": 263,
+    "name": "ai_follow_target_disable",
+    "return_type": 4,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x00480E30",
+    "help": "turns off following for an encounter",
+    "usage": ""
+  },
+  {
+    "index": 264,
+    "name": "ai_follow_target_players",
+    "return_type": 4,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x00480E90",
+    "help": "sets the follow target for an encounter to be the closest player",
+    "usage": ""
+  },
+  {
+    "index": 265,
+    "name": "ai_follow_target_unit",
+    "return_type": 4,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x00480EF0",
+    "help": "sets the follow target for an encounter to be a specific unit",
+    "usage": ""
+  },
+  {
+    "index": 266,
+    "name": "ai_follow_target_ai",
+    "return_type": 4,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x00480F70",
+    "help": "sets the follow target for an encounter to be a group of AI (encounter, squad or platoon)",
+    "usage": ""
+  },
+  {
+    "index": 267,
+    "name": "ai_follow_distance",
+    "return_type": 4,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x00480FF0",
+    "help": "sets the distance threshold which will cause squads to migrate when following someone",
+    "usage": ""
+  },
+  {
+    "index": 268,
+    "name": "ai_conversation",
+    "return_type": 5,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x00481920",
+    "help": "tries to add an entry to the list of conversations waiting to play. returns FALSE if the required units could not be found to play the conversation, or if the player is too far away and the 'delay' flag is not set.",
+    "usage": ""
+  },
+  {
+    "index": 269,
+    "name": "ai_conversation_stop",
+    "return_type": 4,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x00481050",
+    "help": "stops a conversation from playing or trying to play",
+    "usage": ""
+  },
+  {
+    "index": 270,
+    "name": "ai_conversation_advance",
+    "return_type": 4,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x004810D0",
+    "help": "tells a conversation that it may advance",
+    "usage": ""
+  },
+  {
+    "index": 271,
+    "name": "ai_conversation_line",
+    "return_type": 7,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x00481970",
+    "help": "returns which line the conversation is currently playing, or 999 if the conversation is not currently playing",
+    "usage": ""
+  },
+  {
+    "index": 272,
+    "name": "ai_conversation_status",
+    "return_type": 7,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x004819F0",
+    "help": "returns the status of a conversation (0=none, 1=trying to begin, 2=waiting for guys to get in position, 3=playing, 4=waiting to advance, 5=could not begin, 6=finished successfully, 7=aborted midway",
+    "usage": ""
+  },
+  {
+    "index": 273,
+    "name": "ai_link_activation",
+    "return_type": 4,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x00481140",
+    "help": "links the first encounter so that it will be made active whenever it detects that the second encounter is active",
+    "usage": ""
+  },
+  {
+    "index": 274,
+    "name": "ai_berserk",
+    "return_type": 4,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x00481240",
+    "help": "forces a group of actors to start or stop berserking",
+    "usage": ""
+  },
+  {
+    "index": 275,
+    "name": "ai_set_team",
+    "return_type": 4,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x004812C0",
+    "help": "makes an encounter change to a new team",
+    "usage": ""
+  },
+  {
+    "index": 276,
+    "name": "ai_allow_charge",
+    "return_type": 4,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x00481380",
+    "help": "either enables or disables charging behavior for a group of actors",
+    "usage": ""
+  },
+  {
+    "index": 277,
+    "name": "ai_allow_dormant",
+    "return_type": 4,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x00481400",
+    "help": "either enables or disables automatic dormancy for a group of actors",
+    "usage": ""
+  },
+  {
+    "index": 278,
+    "name": "ai_allegiance_broken",
+    "return_type": 5,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x00481B30",
+    "help": "returns whether two teams have an allegiance that is currently broken by traitorous behavior",
+    "usage": ""
+  },
+  {
+    "index": 279,
+    "name": "camera_control",
+    "return_type": 4,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x00481BC0",
+    "help": "toggles script control of the camera.",
+    "usage": ""
+  },
+  {
+    "index": 280,
+    "name": "camera_set",
+    "return_type": 4,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x00481BF0",
+    "help": "moves the camera to the specified camera point over the specified number of ticks.",
+    "usage": ""
+  },
+  {
+    "index": 281,
+    "name": "camera_set_relative",
+    "return_type": 4,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x00481C30",
+    "help": "moves the camera to the specified camera point over the specified number of ticks (position is relative to the specified object).",
+    "usage": ""
+  },
+  {
+    "index": 282,
+    "name": "camera_set_animation",
+    "return_type": 4,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x00481C70",
+    "help": "begins a prerecorded camera animation.",
+    "usage": ""
+  },
+  {
+    "index": 283,
+    "name": "camera_set_first_person",
+    "return_type": 4,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x00481DB0",
+    "help": "makes the scripted camera follow a unit.",
+    "usage": ""
+  },
+  {
+    "index": 284,
+    "name": "camera_set_dead",
+    "return_type": 4,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x00481E20",
+    "help": "makes the scripted camera zoom out around a unit as if it were dead.",
+    "usage": ""
+  },
+  {
+    "index": 285,
+    "name": "camera_time",
+    "return_type": 7,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x00481E90",
+    "help": "returns the number of ticks remaining in the current camera interpolation.",
+    "usage": ""
+  },
+  {
+    "index": 286,
+    "name": "debug_camera_load",
+    "return_type": 4,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x00481F40",
+    "help": "loads the saved camera position and facing from camera_<map_name>.txt",
+    "usage": ""
+  },
+  {
+    "index": 287,
+    "name": "debug_camera_save",
+    "return_type": 4,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x00481EB0",
+    "help": "saves the camera position and facing to camera_<map_name>.txt",
+    "usage": ""
+  },
+  {
+    "index": 288,
+    "name": "debug_camera_save_name",
+    "return_type": 4,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x00481FD0",
+    "help": "saves the camera position and facing to <name>_<map_name>.txt",
+    "usage": ""
+  },
+  {
+    "index": 289,
+    "name": "debug_camera_load_name",
+    "return_type": 4,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x004820A0",
+    "help": "loads the camera position and facing from <name>_<map_name>.txt",
+    "usage": ""
+  },
+  {
+    "index": 290,
+    "name": "debug_camera_save_simple_name",
+    "return_type": 4,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x00482170",
+    "help": "saves the camera position and facing to camera_<name>.txt",
+    "usage": ""
+  },
+  {
+    "index": 291,
+    "name": "debug_camera_load_simple_name",
+    "return_type": 4,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x004821C0",
+    "help": "loads the camera position and facing from camera_<name>.txt",
+    "usage": ""
+  },
+  {
+    "index": 292,
+    "name": "debug_camera_load_text",
+    "return_type": 4,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x00482210",
+    "help": "loads the camera position and facing from a passed in string",
+    "usage": ""
+  },
+  {
+    "index": 293,
+    "name": "game_speed",
+    "return_type": 4,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x00486170",
+    "help": "changes the game speed.",
+    "usage": ""
+  },
+  {
+    "index": 294,
+    "name": "game_time",
+    "return_type": 8,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x00482400",
+    "help": "gets ticks elapsed since the start of the game.",
+    "usage": ""
+  },
+  {
+    "index": 295,
+    "name": "game_time_authoritative",
+    "return_type": 8,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x00482450",
+    "help": "gets ticks elapsed since the start of the game (relative to the sim authority).",
+    "usage": ""
+  },
+  {
+    "index": 296,
+    "name": "game_variant",
+    "return_type": 4,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x004823A0",
+    "help": "set the game engine",
+    "usage": ""
+  },
+  {
+    "index": 297,
+    "name": "game_difficulty_get",
+    "return_type": 32,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x00482460",
+    "help": "returns the current difficulty setting, but lies to you and will never return easy, instead returning normal",
+    "usage": ""
+  },
+  {
+    "index": 298,
+    "name": "game_difficulty_get_real",
+    "return_type": 32,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x004824A0",
+    "help": "returns the actual current difficulty setting without lying",
+    "usage": ""
+  },
+  {
+    "index": 299,
+    "name": "map_reset",
+    "return_type": 4,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x00482930",
+    "help": "starts the map from the beginning.",
+    "usage": ""
+  },
+  {
+    "index": 300,
+    "name": "map_name",
+    "return_type": 4,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x004861F0",
+    "help": "changes the name of the solo player map.",
+    "usage": ""
+  },
+  {
+    "index": 301,
+    "name": "multiplayer_map_name",
+    "return_type": 4,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x00482980",
+    "help": "changes the name of the multiplayer map",
+    "usage": ""
+  },
+  {
+    "index": 302,
+    "name": "game_difficulty_set",
+    "return_type": 4,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x0047C750",
+    "help": "changes the difficulty setting for the next map to be loaded.",
+    "usage": ""
+  },
+  {
+    "index": 303,
+    "name": "crash",
+    "return_type": 4,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x00482A10",
+    "help": "crashes (for debugging).",
+    "usage": ""
+  },
+  {
+    "index": 304,
+    "name": "switch_bsp",
+    "return_type": 4,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x00482A60",
+    "help": "takes off your condom and changes to a different structure bsp",
+    "usage": ""
+  },
+  {
+    "index": 305,
+    "name": "structure_bsp_index",
+    "return_type": 7,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x00482AA0",
+    "help": "returns the current structure bsp index",
+    "usage": ""
+  },
+  {
+    "index": 306,
+    "name": "version",
+    "return_type": 4,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x00482AD0",
+    "help": "prints the build version.",
+    "usage": ""
+  },
+  {
+    "index": 307,
+    "name": "playback",
+    "return_type": 4,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x00482AF0",
+    "help": "starts game in film playback mode",
+    "usage": ""
+  },
+  {
+    "index": 308,
+    "name": "quit",
+    "return_type": 4,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x00486030",
+    "help": "quits the game",
+    "usage": ""
+  },
+  {
+    "index": 309,
+    "name": "screenshot_cubemap",
+    "return_type": 4,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x00482B10",
+    "help": "takes a cubemap screenshot and saves as <name>.tif",
+    "usage": ""
+  },
+  {
+    "index": 310,
+    "name": "texture_cache_flush",
+    "return_type": 4,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x0047BF30",
+    "help": "don't make me kick your BLAM!",
+    "usage": ""
+  },
+  {
+    "index": 311,
+    "name": "sound_cache_flush",
+    "return_type": 4,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x00482BA0",
+    "help": "i'm a rebel!",
+    "usage": ""
+  },
+  {
+    "index": 312,
+    "name": "sound_cache_dump_to_file",
+    "return_type": 4,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x00482BC0",
+    "help": "dump dat stuff!",
+    "usage": ""
+  },
+  {
+    "index": 313,
+    "name": "debug_memory",
+    "return_type": 4,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x0047BF30",
+    "help": "dumps memory leaks.",
+    "usage": ""
+  },
+  {
+    "index": 314,
+    "name": "debug_memory_by_file",
+    "return_type": 4,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x0047BF30",
+    "help": "dumps memory leaks by source file.",
+    "usage": ""
+  },
+  {
+    "index": 315,
+    "name": "debug_memory_for_file",
+    "return_type": 4,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x0047BF30",
+    "help": "dumps memory leaks from the specified source file.",
+    "usage": ""
+  },
+  {
+    "index": 316,
+    "name": "debug_tags",
+    "return_type": 4,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x0047BF30",
+    "help": "writes all memory being used by tag files into tag_dump.txt",
+    "usage": ""
+  },
+  {
+    "index": 317,
+    "name": "profile_reset",
+    "return_type": 4,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x0047BF30",
+    "help": "resets profiling data.",
+    "usage": ""
+  },
+  {
+    "index": 318,
+    "name": "profile_dump",
+    "return_type": 4,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x0047BF30",
+    "help": "dumps profile based on a substring.",
+    "usage": ""
+  },
+  {
+    "index": 319,
+    "name": "profile_activate",
+    "return_type": 4,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x0047BF30",
+    "help": "activates profile sections based on a substring.",
+    "usage": ""
+  },
+  {
+    "index": 320,
+    "name": "profile_deactivate",
+    "return_type": 4,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x0047BF30",
+    "help": "deactivates profile sections based on a substring.",
+    "usage": ""
+  },
+  {
+    "index": 321,
+    "name": "profile_graph_toggle",
+    "return_type": 4,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x0047BF30",
+    "help": "enables or disables profile graph display of a particular value.",
+    "usage": ""
+  },
+  {
+    "index": 322,
+    "name": "debug_pvs",
+    "return_type": 4,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x00482BE0",
+    "help": "displays the current pvs.",
+    "usage": ""
+  },
+  {
+    "index": 323,
+    "name": "radiosity_start",
+    "return_type": 4,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x00482C20",
+    "help": "starts radiosity computation.",
+    "usage": ""
+  },
+  {
+    "index": 324,
+    "name": "radiosity_save",
+    "return_type": 4,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x00482CB0",
+    "help": "saves radiosity solution.",
+    "usage": ""
+  },
+  {
+    "index": 325,
+    "name": "radiosity_debug_point",
+    "return_type": 4,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x00482D40",
+    "help": "tests sun occlusion at a point.",
+    "usage": ""
+  },
+  {
+    "index": 326,
+    "name": "ai",
+    "return_type": 4,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x00486060",
+    "help": "turns all AI on or off.",
+    "usage": ""
+  },
+  {
+    "index": 327,
+    "name": "ai_dialogue_triggers",
+    "return_type": 4,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x0047EE90",
+    "help": "turns impromptu dialogue on or off.",
+    "usage": ""
+  },
+  {
+    "index": 328,
+    "name": "ai_grenades",
+    "return_type": 4,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x0047EF00",
+    "help": "turns grenade inventory on or off.",
+    "usage": ""
+  },
+  {
+    "index": 329,
+    "name": "ai_lines",
+    "return_type": 4,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x0047BF30",
+    "help": "cycles through AI line-spray modes",
+    "usage": ""
+  },
+  {
+    "index": 330,
+    "name": "ai_debug_sound_point_set",
+    "return_type": 4,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x0047BF30",
+    "help": "drops the AI debugging sound point at the camera location",
+    "usage": ""
+  },
+  {
+    "index": 331,
+    "name": "ai_debug_vocalize",
+    "return_type": 4,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x0047BF30",
+    "help": "makes the selected AI vocalize",
+    "usage": ""
+  },
+  {
+    "index": 332,
+    "name": "ai_debug_teleport_to",
+    "return_type": 4,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x0047BF30",
+    "help": "teleports all players to the specified encounter",
+    "usage": ""
+  },
+  {
+    "index": 333,
+    "name": "ai_debug_speak",
+    "return_type": 4,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x0047BF30",
+    "help": "makes the currently selected AI speak a vocalization (e.g. ai_speak \"pain minor\")",
+    "usage": ""
+  },
+  {
+    "index": 334,
+    "name": "ai_debug_speak_list",
+    "return_type": 4,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x0047BF30",
+    "help": "makes the currently selected AI speak a list of vocalizations (e.g. ai_speak_list \"involuntary\")",
+    "usage": ""
+  },
+  {
+    "index": 335,
+    "name": "fade_in",
+    "return_type": 4,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x00482D50",
+    "help": "does a screen fade in from a particular color",
+    "usage": ""
+  },
+  {
+    "index": 336,
+    "name": "fade_out",
+    "return_type": 4,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x00482DB0",
+    "help": "does a screen fade out to a particular color",
+    "usage": ""
+  },
+  {
+    "index": 337,
+    "name": "cinematic_start",
+    "return_type": 4,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x00482E10",
+    "help": "initializes game to start a cinematic (interruptive) cutscene",
+    "usage": ""
+  },
+  {
+    "index": 338,
+    "name": "cinematic_stop",
+    "return_type": 4,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x00482F50",
+    "help": "initializes the game to end a cinematic (interruptive) cutscene",
+    "usage": ""
+  },
+  {
+    "index": 339,
+    "name": "cinematic_abort",
+    "return_type": 4,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x00483070",
+    "help": "aborts a cinematic",
+    "usage": ""
+  },
+  {
+    "index": 340,
+    "name": "cinematic_skip_start_internal",
+    "return_type": 4,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x004830C0",
+    "help": "",
+    "usage": ""
+  },
+  {
+    "index": 341,
+    "name": "cinematic_skip_stop_internal",
+    "return_type": 4,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x004830E0",
+    "help": "",
+    "usage": ""
+  },
+  {
+    "index": 342,
+    "name": "cinematic_show_letterbox",
+    "return_type": 4,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x00483100",
+    "help": "sets or removes the letterbox bars",
+    "usage": ""
+  },
+  {
+    "index": 343,
+    "name": "cinematic_set_title",
+    "return_type": 4,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x00483130",
+    "help": "activates the chapter title",
+    "usage": ""
+  },
+  {
+    "index": 344,
+    "name": "cinematic_set_title_delayed",
+    "return_type": 4,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x00483170",
+    "help": "activates the chapter title, delayed by <real> seconds",
+    "usage": ""
+  },
+  {
+    "index": 345,
+    "name": "cinematic_suppress_bsp_object_creation",
+    "return_type": 4,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x004831C0",
+    "help": "suppresses or enables the automatic creation of objects during cutscenes due to a bsp switch",
+    "usage": ""
+  },
+  {
+    "index": 346,
+    "name": "game_won",
+    "return_type": 4,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x00483200",
+    "help": "causes the player to successfully finish the current level and move to the next",
+    "usage": ""
+  },
+  {
+    "index": 347,
+    "name": "game_lost",
+    "return_type": 4,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x00483220",
+    "help": "causes the player to revert to their previous saved game",
+    "usage": ""
+  },
+  {
+    "index": 348,
+    "name": "game_safe_to_save",
+    "return_type": 5,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x00483260",
+    "help": "returns FALSE if it would be a bad idea to save the player's game right now",
+    "usage": ""
+  },
+  {
+    "index": 349,
+    "name": "game_all_quiet",
+    "return_type": 5,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x00483280",
+    "help": "returns FALSE if there are bad guys around, projectiles in the air, etc.",
+    "usage": ""
+  },
+  {
+    "index": 350,
+    "name": "game_safe_to_speak",
+    "return_type": 5,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x004832E0",
+    "help": "returns FALSE if it would be a bad idea to save the player's game right now",
+    "usage": ""
+  },
+  {
+    "index": 351,
+    "name": "game_is_cooperative",
+    "return_type": 5,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x00483330",
+    "help": "returns TRUE if the game is cooperative",
+    "usage": ""
+  },
+  {
+    "index": 352,
+    "name": "game_is_authoritative",
+    "return_type": 5,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x00483360",
+    "help": "",
+    "usage": ""
+  },
+  {
+    "index": 353,
+    "name": "game_save",
+    "return_type": 4,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x00483390",
+    "help": "checks to see if it is safe to save game, then saves (gives up after 8 seconds)",
+    "usage": ""
+  },
+  {
+    "index": 354,
+    "name": "game_save_cancel",
+    "return_type": 4,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x004833A0",
+    "help": "cancels any pending game_save, timeout or not",
+    "usage": ""
+  },
+  {
+    "index": 355,
+    "name": "game_save_no_timeout",
+    "return_type": 4,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x004833E0",
+    "help": "checks to see if it is safe to save game, then saves (this version never gives up)",
+    "usage": ""
+  },
+  {
+    "index": 356,
+    "name": "game_save_totally_unsafe",
+    "return_type": 4,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x00483440",
+    "help": "disregards player's current situation",
+    "usage": ""
+  },
+  {
+    "index": 357,
+    "name": "game_saving",
+    "return_type": 5,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x00483480",
+    "help": "checks to see if the game is trying to save the map.",
+    "usage": ""
+  },
+  {
+    "index": 358,
+    "name": "game_revert",
+    "return_type": 4,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x004834A0",
+    "help": "reverts to last saved game, if any (for testing, the first bastard that does this to me gets it in the head)",
+    "usage": ""
+  },
+  {
+    "index": 359,
+    "name": "game_reverted",
+    "return_type": 5,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x00483740",
+    "help": "don't use this for anything, you black-hearted bastards.",
+    "usage": ""
+  },
+  {
+    "index": 360,
+    "name": "core_save",
+    "return_type": 4,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x00486140",
+    "help": "saves debug game state to core\\core.bin",
+    "usage": ""
+  },
+  {
+    "index": 361,
+    "name": "core_save_name",
+    "return_type": 5,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x00483640",
+    "help": "saves debug game state to core\\<path>",
+    "usage": ""
+  },
+  {
+    "index": 362,
+    "name": "core_load",
+    "return_type": 4,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x00486110",
+    "help": "loads debug game state from core\\core.bin",
+    "usage": ""
+  },
+  {
+    "index": 363,
+    "name": "core_load_at_startup",
+    "return_type": 4,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x004834F0",
+    "help": "loads debug game state from core\\core.bin as soon as the map is initialized",
+    "usage": ""
+  },
+  {
+    "index": 364,
+    "name": "core_load_name",
+    "return_type": 4,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x00483520",
+    "help": "loads debug game state from core\\<path>",
+    "usage": ""
+  },
+  {
+    "index": 365,
+    "name": "core_load_name_at_startup",
+    "return_type": 4,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x004835B0",
+    "help": "loads debug game state from core\\<path> as soon as the map is initialized",
+    "usage": ""
+  },
+  {
+    "index": 366,
+    "name": "mcc_mission_segment",
+    "return_type": 5,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x004836A0",
+    "help": "",
+    "usage": ""
+  },
+  {
+    "index": 367,
+    "name": "game_skip_ticks",
+    "return_type": 4,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x004836E0",
+    "help": "skips <short> amount of game ticks. ONLY USE IN CUTSCENES!!!",
+    "usage": ""
+  },
+  {
+    "index": 368,
+    "name": "sound_impulse_predict",
+    "return_type": 4,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x004837B0",
+    "help": "loads an impulse sound into the sound cache ready for playback.",
+    "usage": ""
+  },
+  {
+    "index": 369,
+    "name": "sound_impulse_start",
+    "return_type": 4,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x004837F0",
+    "help": "plays an impulse sound from the specified source object (or \"none\"), with the specified scale.",
+    "usage": ""
+  },
+  {
+    "index": 370,
+    "name": "sound_impulse_time",
+    "return_type": 8,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x00483840",
+    "help": "returns the time remaining for the specified impulse sound.",
+    "usage": ""
+  },
+  {
+    "index": 371,
+    "name": "sound_impulse_stop",
+    "return_type": 4,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x004838A0",
+    "help": "stops the specified impulse sound.",
+    "usage": ""
+  },
+  {
+    "index": 372,
+    "name": "sound_looping_predict",
+    "return_type": 4,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x00483900",
+    "help": "your mom.",
+    "usage": ""
+  },
+  {
+    "index": 373,
+    "name": "sound_looping_start",
+    "return_type": 4,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x004839F0",
+    "help": "plays a looping sound from the specified source object (or \"none\"), with the specified scale.",
+    "usage": ""
+  },
+  {
+    "index": 374,
+    "name": "sound_looping_stop",
+    "return_type": 4,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x00483A40",
+    "help": "stops the specified looping sound.",
+    "usage": ""
+  },
+  {
+    "index": 375,
+    "name": "sound_looping_set_scale",
+    "return_type": 4,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x00483AB0",
+    "help": "changes the scale of the sound (which should affect the volume) within the range 0 to 1.",
+    "usage": ""
+  },
+  {
+    "index": 376,
+    "name": "sound_looping_set_alternate",
+    "return_type": 4,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x00483B30",
+    "help": "enables or disables the alternate loop/alternate end for a looping sound.",
+    "usage": ""
+  },
+  {
+    "index": 377,
+    "name": "debug_sounds_enable",
+    "return_type": 4,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x00483BA0",
+    "help": "enables or disabled all sound classes matching the substring.",
+    "usage": ""
+  },
+  {
+    "index": 378,
+    "name": "debug_sounds_distances",
+    "return_type": 4,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x0047BF30",
+    "help": "changes the minimum and maximum distances for all sound classes matching the substring.",
+    "usage": ""
+  },
+  {
+    "index": 379,
+    "name": "debug_sounds_wet",
+    "return_type": 4,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x0047BF30",
+    "help": "changes the reverb level for all sound classes matching the substring.",
+    "usage": ""
+  },
+  {
+    "index": 380,
+    "name": "sound_enable",
+    "return_type": 4,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x00483C50",
+    "help": "enables or disables all sound.",
+    "usage": ""
+  },
+  {
+    "index": 381,
+    "name": "sound_set_master_gain",
+    "return_type": 4,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x00483C80",
+    "help": "Set the game's master gain",
+    "usage": ""
+  },
+  {
+    "index": 382,
+    "name": "sound_get_master_gain",
+    "return_type": 6,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x00483D40",
+    "help": "Returns the game's master gain",
+    "usage": ""
+  },
+  {
+    "index": 383,
+    "name": "sound_set_music_gain",
+    "return_type": 4,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x00483D60",
+    "help": "Set the game's music gain",
+    "usage": ""
+  },
+  {
+    "index": 384,
+    "name": "sound_get_music_gain",
+    "return_type": 6,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x00483DA0",
+    "help": "Returns the game's music gain",
+    "usage": ""
+  },
+  {
+    "index": 385,
+    "name": "sound_set_effects_gain",
+    "return_type": 4,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x00483DC0",
+    "help": "Set the game's effects gain",
+    "usage": ""
+  },
+  {
+    "index": 386,
+    "name": "sound_get_effects_gain",
+    "return_type": 6,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x00483E00",
+    "help": "Returns the game's effects gain",
+    "usage": ""
+  },
+  {
+    "index": 387,
+    "name": "sound_class_set_gain",
+    "return_type": 4,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x00483BF0",
+    "help": "changes the gain on the specified sound class(es) to the specified game over the specified number of ticks.",
+    "usage": ""
+  },
+  {
+    "index": 388,
+    "name": "vehicle_hover",
+    "return_type": 4,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x00483E20",
+    "help": "stops the vehicle from running real physics and runs fake hovering physics instead.",
+    "usage": ""
+  },
+  {
+    "index": 389,
+    "name": "players_unzoom_all",
+    "return_type": 4,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x004824D0",
+    "help": "resets zoom levels on all players",
+    "usage": ""
+  },
+  {
+    "index": 390,
+    "name": "player_enable_input",
+    "return_type": 4,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x00482520",
+    "help": "toggle player input. the player can still free-look, but nothing else.",
+    "usage": ""
+  },
+  {
+    "index": 391,
+    "name": "player_camera_control",
+    "return_type": 5,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x00482570",
+    "help": "enables/disables camera control globally",
+    "usage": ""
+  },
+  {
+    "index": 392,
+    "name": "player_action_test_reset",
+    "return_type": 4,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x004825E0",
+    "help": "resets the player action test state so that all tests will return false.",
+    "usage": ""
+  },
+  {
+    "index": 393,
+    "name": "player_action_test_jump",
+    "return_type": 5,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x00482600",
+    "help": "returns true if any player has jumped since the last call to (player_action_test_reset).",
+    "usage": ""
+  },
+  {
+    "index": 394,
+    "name": "player_action_test_primary_trigger",
+    "return_type": 5,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x00482630",
+    "help": "returns true if any player has used primary trigger since the last call to (player_action_test_reset).",
+    "usage": ""
+  },
+  {
+    "index": 395,
+    "name": "player_action_test_grenade_trigger",
+    "return_type": 5,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x00482660",
+    "help": "returns true if any player has used grenade trigger since the last call to (player_action_test_reset).",
+    "usage": ""
+  },
+  {
+    "index": 396,
+    "name": "player_action_test_zoom",
+    "return_type": 5,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x00482690",
+    "help": "returns true if any player has hit the zoom button since the last call to (player_action_test_reset).",
+    "usage": ""
+  },
+  {
+    "index": 397,
+    "name": "player_action_test_action",
+    "return_type": 5,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x004826C0",
+    "help": "returns true if any player has hit the action key since the last call to (player_action_test_reset).",
+    "usage": ""
+  },
+  {
+    "index": 398,
+    "name": "player_action_test_accept",
+    "return_type": 5,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x004826F0",
+    "help": "returns true if any player has hit accept since the last call to (player_action_test_reset).",
+    "usage": ""
+  },
+  {
+    "index": 399,
+    "name": "player_action_test_back",
+    "return_type": 5,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x00482720",
+    "help": "returns true if any player has hit the back key since the last call to (player_action_test_reset).",
+    "usage": ""
+  },
+  {
+    "index": 400,
+    "name": "player_action_test_look_relative_up",
+    "return_type": 5,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x00482750",
+    "help": "returns true if any player has looked up since the last call to (player_action_test_reset).",
+    "usage": ""
+  },
+  {
+    "index": 401,
+    "name": "player_action_test_look_relative_down",
+    "return_type": 5,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x00482780",
+    "help": "returns true if any player has looked down since the last call to (player_action_test_reset).",
+    "usage": ""
+  },
+  {
+    "index": 402,
+    "name": "player_action_test_look_relative_left",
+    "return_type": 5,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x004827B0",
+    "help": "returns true if any player has looked left since the last call to (player_action_test_reset).",
+    "usage": ""
+  },
+  {
+    "index": 403,
+    "name": "player_action_test_look_relative_right",
+    "return_type": 5,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x004827E0",
+    "help": "returns true if any player has looked right since the last call to (player_action_test_reset).",
+    "usage": ""
+  },
+  {
+    "index": 404,
+    "name": "player_action_test_look_relative_all_directions",
+    "return_type": 5,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x00482810",
+    "help": "returns true if any player has looked up, down, left, and right since the last call to (player_action_test_reset).",
+    "usage": ""
+  },
+  {
+    "index": 405,
+    "name": "player_action_test_move_relative_all_directions",
+    "return_type": 5,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x00482840",
+    "help": "returns true if any player has moved forward, backward, left, and right since the last call to (player_action_test_reset).",
+    "usage": ""
+  },
+  {
+    "index": 406,
+    "name": "player_add_equipment",
+    "return_type": 4,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x00482870",
+    "help": "adds/resets the player's health, shield, and inventory (weapons and grenades) to the named profile. resets if third parameter is true, adds if false.",
+    "usage": ""
+  },
+  {
+    "index": 407,
+    "name": "debug_teleport_player",
+    "return_type": 4,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x004828B0",
+    "help": "",
+    "usage": ""
+  },
+  {
+    "index": 408,
+    "name": "show_hud",
+    "return_type": 5,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x00483E60",
+    "help": "shows or hides the hud",
+    "usage": ""
+  },
+  {
+    "index": 409,
+    "name": "show_hud_help_text",
+    "return_type": 5,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x00483EB0",
+    "help": "shows or hides the hud help text",
+    "usage": ""
+  },
+  {
+    "index": 410,
+    "name": "enable_hud_help_flash",
+    "return_type": 4,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x00483F00",
+    "help": "starts/stops the help text flashing",
+    "usage": ""
+  },
+  {
+    "index": 411,
+    "name": "hud_help_flash_restart",
+    "return_type": 4,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x00483F60",
+    "help": "resets the timer for the help text flashing",
+    "usage": ""
+  },
+  {
+    "index": 412,
+    "name": "activate_nav_point_flag",
+    "return_type": 4,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x00483FE0",
+    "help": "activates a nav point type <string> attached to (local) player <unit> anchored to a flag with a vertical offset <real>. If the player is not local to the machine, this will fail",
+    "usage": ""
+  },
+  {
+    "index": 413,
+    "name": "activate_nav_point_object",
+    "return_type": 4,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x00484050",
+    "help": "activates a nav point type <string> attached to (local) player <unit> anchored to an object with a vertical offset <real>. If the player is not local to the machine, this will fail",
+    "usage": ""
+  },
+  {
+    "index": 414,
+    "name": "activate_team_nav_point_flag",
+    "return_type": 4,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x004840C0",
+    "help": "activates a nav point type <string> attached to a team anchored to a flag with a vertical offset <real>. If the player is not local to the machine, this will fail",
+    "usage": ""
+  },
+  {
+    "index": 415,
+    "name": "activate_team_nav_point_object",
+    "return_type": 4,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x00484120",
+    "help": "activates a nav point type <string> attached to a team anchored to an object with a vertical offset <real>. If the player is not local to the machine, this will fail",
+    "usage": ""
+  },
+  {
+    "index": 416,
+    "name": "breadcrumbs_activate_team_nav_point_position",
+    "return_type": 4,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x00484180",
+    "help": "activates a nav point type <string> attached to a team anchored to position xyz <real, real, real> named <_hs_type_string> and with a vertical offset <real>. If the player is not local to the machine or the improved navpoints setting is disabled, this will fail",
+    "usage": ""
+  },
+  {
+    "index": 417,
+    "name": "breadcrumbs_activate_team_nav_point_flag",
+    "return_type": 4,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x00484270",
+    "help": "activates a nav point type <string> attached to a team anchored to a flag with a vertical offset <real>. If the player is not local to the machine or the improved navpoints setting is disabled, this will fail",
+    "usage": ""
+  },
+  {
+    "index": 418,
+    "name": "breadcrumbs_activate_team_nav_point_object",
+    "return_type": 4,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x004842E0",
+    "help": "activates a nav point type <string> attached to a team anchored to an object with a vertical offset <real>. If the player is not local to the machine or the improved navpoints setting is disabled, this will fail",
+    "usage": ""
+  },
+  {
+    "index": 419,
+    "name": "deactivate_nav_point_flag",
+    "return_type": 4,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x00484340",
+    "help": "deactivates a nav point type attached to a player <unit> anchored to a flag",
+    "usage": ""
+  },
+  {
+    "index": 420,
+    "name": "deactivate_nav_point_object",
+    "return_type": 4,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x00484390",
+    "help": "deactivates a nav point type attached to a player <unit> anchored to an object",
+    "usage": ""
+  },
+  {
+    "index": 421,
+    "name": "deactivate_team_nav_point_flag",
+    "return_type": 4,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x004843E0",
+    "help": "deactivates a nav point type attached to a team anchored to a flag",
+    "usage": ""
+  },
+  {
+    "index": 422,
+    "name": "deactivate_team_nav_point_object",
+    "return_type": 4,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x00484430",
+    "help": "deactivates a nav point type attached to a team anchored to an object",
+    "usage": ""
+  },
+  {
+    "index": 423,
+    "name": "breadcrumbs_deactivate_team_nav_point",
+    "return_type": 4,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x00484480",
+    "help": "deactivates a nav point type attached to a team of name <_hs_type_string>",
+    "usage": ""
+  },
+  {
+    "index": 424,
+    "name": "breadcrumbs_deactivate_team_nav_point_flag",
+    "return_type": 4,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x00484510",
+    "help": "deactivates a nav point type attached to a team anchored to a flag",
+    "usage": ""
+  },
+  {
+    "index": 425,
+    "name": "breadcrumbs_deactivate_team_nav_point_object",
+    "return_type": 4,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x00484550",
+    "help": "deactivates a nav point type attached to a team anchored to an object",
+    "usage": ""
+  },
+  {
+    "index": 426,
+    "name": "breadcrumbs_nav_points_active",
+    "return_type": 5,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x00484590",
+    "help": "returns true if breadcrumbs improved nav points are enabled",
+    "usage": ""
+  },
+  {
+    "index": 427,
+    "name": "cls",
+    "return_type": 4,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x00485FA0",
+    "help": "clears console text from the screen",
+    "usage": ""
+  },
+  {
+    "index": 428,
+    "name": "error_overflow_suppression",
+    "return_type": 4,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x004845C0",
+    "help": "enables or disables the suppression of error spamming",
+    "usage": ""
+  },
+  {
+    "index": 429,
+    "name": "player_effect_set_max_translation",
+    "return_type": 4,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x00484640",
+    "help": "<x> <y> <z>",
+    "usage": ""
+  },
+  {
+    "index": 430,
+    "name": "player_effect_set_max_rotation",
+    "return_type": 4,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x004846B0",
+    "help": "<yaw> <pitch> <roll>",
+    "usage": ""
+  },
+  {
+    "index": 431,
+    "name": "player_effect_set_max_vibrate",
+    "return_type": 4,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x00484740",
+    "help": "<left> <right>",
+    "usage": ""
+  },
+  {
+    "index": 432,
+    "name": "player_effect_set_max_rumble",
+    "return_type": 4,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x00484740",
+    "help": "DEPRECATED: Use player_effect_set_max_vibrate, this is only to keep compatibility with Custom Edition",
+    "usage": ""
+  },
+  {
+    "index": 433,
+    "name": "player_effect_start",
+    "return_type": 4,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x004847A0",
+    "help": "<max_intensity> <attack time>",
+    "usage": ""
+  },
+  {
+    "index": 434,
+    "name": "player_effect_stop",
+    "return_type": 4,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x00484830",
+    "help": "<decay>",
+    "usage": ""
+  },
+  {
+    "index": 435,
+    "name": "hud_show_health",
+    "return_type": 4,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x004848A0",
+    "help": "hides/shows the health panel",
+    "usage": ""
+  },
+  {
+    "index": 436,
+    "name": "hud_blink_health",
+    "return_type": 4,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x004848F0",
+    "help": "starts/stops manual blinking of the health panel",
+    "usage": ""
+  },
+  {
+    "index": 437,
+    "name": "hud_show_shield",
+    "return_type": 4,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x00484940",
+    "help": "hides/shows the shield panel",
+    "usage": ""
+  },
+  {
+    "index": 438,
+    "name": "hud_blink_shield",
+    "return_type": 4,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x00484990",
+    "help": "starts/stops manual blinking of the shield panel",
+    "usage": ""
+  },
+  {
+    "index": 439,
+    "name": "hud_show_motion_sensor",
+    "return_type": 4,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x004849E0",
+    "help": "hides/shows the motion sensor panel",
+    "usage": ""
+  },
+  {
+    "index": 440,
+    "name": "hud_blink_motion_sensor",
+    "return_type": 4,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x00484A30",
+    "help": "starts/stops manual blinking of the motion sensor panel",
+    "usage": ""
+  },
+  {
+    "index": 441,
+    "name": "hud_show_crosshair",
+    "return_type": 4,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x00484A80",
+    "help": "hides/shows the weapon crosshair",
+    "usage": ""
+  },
+  {
+    "index": 442,
+    "name": "hud_clear_messages",
+    "return_type": 4,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x00484AD0",
+    "help": "clears all non-state messages on the hud",
+    "usage": ""
+  },
+  {
+    "index": 443,
+    "name": "hud_set_help_text",
+    "return_type": 4,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x00484AE0",
+    "help": "displays <message> as the help text",
+    "usage": ""
+  },
+  {
+    "index": 444,
+    "name": "hud_set_objective_text",
+    "return_type": 4,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x00484B70",
+    "help": "sets <message> as the current objective",
+    "usage": ""
+  },
+  {
+    "index": 445,
+    "name": "hud_set_timer_time",
+    "return_type": 4,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x00484C80",
+    "help": "sets the time for the timer to <short> minutes and <short> seconds, and starts and displays timer",
+    "usage": ""
+  },
+  {
+    "index": 446,
+    "name": "hud_set_timer_warning_time",
+    "return_type": 4,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x00484D50",
+    "help": "sets the warning time for the timer to <short> minutes and <short> seconds",
+    "usage": ""
+  },
+  {
+    "index": 447,
+    "name": "hud_set_timer_position",
+    "return_type": 4,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x00484DB0",
+    "help": "sets the timer upper left position to (x, y)=>(<short>, <short>)",
+    "usage": ""
+  },
+  {
+    "index": 448,
+    "name": "show_hud_timer",
+    "return_type": 4,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x00484E20",
+    "help": "displays the hud timer",
+    "usage": ""
+  },
+  {
+    "index": 449,
+    "name": "pause_hud_timer",
+    "return_type": 4,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x00484E60",
+    "help": "pauses or unpauses the hud timer",
+    "usage": ""
+  },
+  {
+    "index": 450,
+    "name": "hud_get_timer_ticks",
+    "return_type": 7,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x00484EE0",
+    "help": "returns the ticks left on the hud timer",
+    "usage": ""
+  },
+  {
+    "index": 451,
+    "name": "time_code_show",
+    "return_type": 4,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x00484F00",
+    "help": "shows the time code timer",
+    "usage": ""
+  },
+  {
+    "index": 452,
+    "name": "time_code_start",
+    "return_type": 4,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x00484F90",
+    "help": "starts/stops the time code timer",
+    "usage": ""
+  },
+  {
+    "index": 453,
+    "name": "time_code_reset",
+    "return_type": 4,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x00485040",
+    "help": "resets the time code timer",
+    "usage": ""
+  },
+  {
+    "index": 454,
+    "name": "reload_shader_transparent_chicago",
+    "return_type": 4,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x004850A0",
+    "help": "",
+    "usage": ""
+  },
+  {
+    "index": 455,
+    "name": "rasterizer_reload_effects",
+    "return_type": 4,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x00485160",
+    "help": "check for shader changes",
+    "usage": ""
+  },
+  {
+    "index": 456,
+    "name": "rasterizer_decals_flush",
+    "return_type": 4,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x00485170",
+    "help": "flush all decals",
+    "usage": ""
+  },
+  {
+    "index": 457,
+    "name": "rasterizer_fps_accumulate",
+    "return_type": 4,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x004851D0",
+    "help": "average fps",
+    "usage": ""
+  },
+  {
+    "index": 458,
+    "name": "rasterizer_model_ambient_reflection_tint",
+    "return_type": 4,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x00485200",
+    "help": "",
+    "usage": ""
+  },
+  {
+    "index": 459,
+    "name": "rasterizer_lights_reset_for_new_map",
+    "return_type": 4,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x00485280",
+    "help": "",
+    "usage": ""
+  },
+  {
+    "index": 460,
+    "name": "script_screen_effect_set_value",
+    "return_type": 4,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x004852D0",
+    "help": "sets a screen effect script value",
+    "usage": ""
+  },
+  {
+    "index": 461,
+    "name": "cinematic_screen_effect_start",
+    "return_type": 4,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x00485330",
+    "help": "starts screen effect; pass TRUE to clear",
+    "usage": ""
+  },
+  {
+    "index": 462,
+    "name": "cinematic_screen_effect_set_convolution",
+    "return_type": 4,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x00485390",
+    "help": "sets the convolution effect",
+    "usage": ""
+  },
+  {
+    "index": 463,
+    "name": "cinematic_screen_effect_set_filter",
+    "return_type": 4,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x00485480",
+    "help": "sets the filter effect",
+    "usage": ""
+  },
+  {
+    "index": 464,
+    "name": "cinematic_screen_effect_set_filter_desaturation_tint",
+    "return_type": 4,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x00485590",
+    "help": "sets the desaturation filter tint color",
+    "usage": ""
+  },
+  {
+    "index": 465,
+    "name": "cinematic_screen_effect_set_video",
+    "return_type": 4,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x00485600",
+    "help": "sets the video effect: <noise intensity[0,1]>, <overbright: 0=none, 1=2x, 2=4x>",
+    "usage": ""
+  },
+  {
+    "index": 466,
+    "name": "cinematic_screen_effect_stop",
+    "return_type": 4,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x00485750",
+    "help": "returns control of the screen effects to the rest of the game",
+    "usage": ""
+  },
+  {
+    "index": 467,
+    "name": "cinematic_set_near_clip_distance",
+    "return_type": 4,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x00485770",
+    "help": "",
+    "usage": ""
+  },
+  {
+    "index": 468,
+    "name": "player0_look_invert_pitch",
+    "return_type": 4,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x004857C0",
+    "help": "invert player0's look",
+    "usage": ""
+  },
+  {
+    "index": 469,
+    "name": "player0_look_pitch_is_inverted",
+    "return_type": 5,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x004858A0",
+    "help": "returns TRUE if player0's look pitch is inverted",
+    "usage": ""
+  },
+  {
+    "index": 470,
+    "name": "player0_joystick_set_is_normal",
+    "return_type": 5,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x004858C0",
+    "help": "returns TRUE if player0 is using the normal joystick set",
+    "usage": ""
+  },
+  {
+    "index": 471,
+    "name": "ui_widget_show_path",
+    "return_type": 4,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x004858F0",
+    "help": "blah blah",
+    "usage": ""
+  },
+  {
+    "index": 472,
+    "name": "display_scenario_help",
+    "return_type": 4,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x00485920",
+    "help": "display in-game help dialog",
+    "usage": ""
+  },
+  {
+    "index": 473,
+    "name": "sound_enable_eax",
+    "return_type": 4,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x00485980",
+    "help": "Enable or disable EAX extensions",
+    "usage": ""
+  },
+  {
+    "index": 474,
+    "name": "sound_eax_enabled",
+    "return_type": 5,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x004859C0",
+    "help": "Returns true if EAX extensions are enabled",
+    "usage": ""
+  },
+  {
+    "index": 475,
+    "name": "sound_set_env",
+    "return_type": 4,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x00485A10",
+    "help": "Change environment preset",
+    "usage": ""
+  },
+  {
+    "index": 476,
+    "name": "sound_enable_hardware",
+    "return_type": 4,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x00485A50",
+    "help": "Enable or disable hardware sound buffers",
+    "usage": ""
+  },
+  {
+    "index": 477,
+    "name": "sound_set_supplementary_buffers",
+    "return_type": 4,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x00485A90",
+    "help": "Set the amount of supplementary buffers",
+    "usage": ""
+  },
+  {
+    "index": 478,
+    "name": "sound_get_supplementary_buffers",
+    "return_type": 7,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x00485B00",
+    "help": "Get the amount of supplementary buffers",
+    "usage": ""
+  },
+  {
+    "index": 479,
+    "name": "sound_set_rolloff",
+    "return_type": 4,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x00485B30",
+    "help": "Set the DSound rolloff value",
+    "usage": ""
+  },
+  {
+    "index": 480,
+    "name": "sound_set_factor",
+    "return_type": 4,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x00485B80",
+    "help": "Set the DSound factor value",
+    "usage": ""
+  },
+  {
+    "index": 481,
+    "name": "get_yaw_rate",
+    "return_type": 6,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x00485BD0",
+    "help": "gets the yaw rate for the given player number",
+    "usage": ""
+  },
+  {
+    "index": 482,
+    "name": "get_pitch_rate",
+    "return_type": 6,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x00485C10",
+    "help": "gets the yaw rate for the given player number",
+    "usage": ""
+  },
+  {
+    "index": 483,
+    "name": "set_yaw_rate",
+    "return_type": 4,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x00485C50",
+    "help": "sets the yaw rate for the given player number",
+    "usage": ""
+  },
+  {
+    "index": 484,
+    "name": "set_pitch_rate",
+    "return_type": 4,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x00485CE0",
+    "help": "sets the yaw rate for the given player number",
+    "usage": ""
+  },
+  {
+    "index": 485,
+    "name": "bind",
+    "return_type": 4,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x00485D70",
+    "help": "binds an input device/button combination to a game control",
+    "usage": ""
+  },
+  {
+    "index": 486,
+    "name": "unbind",
+    "return_type": 4,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x00485DF0",
+    "help": "unbinds an input device/button combination",
+    "usage": ""
+  },
+  {
+    "index": 487,
+    "name": "print_binds",
+    "return_type": 4,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x00485F90",
+    "help": "prints a list of all input bindings",
+    "usage": ""
+  },
+  {
+    "index": 488,
+    "name": "sv_map",
+    "return_type": 4,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x00486240",
+    "help": "",
+    "usage": ""
+  },
+  {
+    "index": 489,
+    "name": "sv_say",
+    "return_type": 4,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x0047BF30",
+    "help": "",
+    "usage": ""
+  },
+  {
+    "index": 490,
+    "name": "profile_load",
+    "return_type": 4,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x004836A0",
+    "help": "Load any included builtin profiles and create profiles on disk.",
+    "usage": ""
+  },
+  {
+    "index": 491,
+    "name": "checkpoint_save",
+    "return_type": 4,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x0047BF30",
+    "help": "save last solo checkpoint",
+    "usage": ""
+  },
+  {
+    "index": 492,
+    "name": "checkpoint_load",
+    "return_type": 4,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x0047C750",
+    "help": "load a saved checkpoint",
+    "usage": ""
+  },
+  {
+    "index": 493,
+    "name": "TestPrintBool",
+    "return_type": 4,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x004836A0",
+    "help": "Prints the specified boolean with the format '<string> = '<boolean>' to the Shell.",
+    "usage": ""
+  },
+  {
+    "index": 494,
+    "name": "TestPrintReal",
+    "return_type": 4,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x004836A0",
+    "help": "Prints the specified real with the format '<string> = '<real>' to the Shell.",
+    "usage": ""
+  },
+  {
+    "index": 495,
+    "name": "structure_lens_flares_place",
+    "return_type": 4,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x004845F0",
+    "help": "places lens flares in the structure bsp",
+    "usage": ""
+  },
+  {
+    "index": 496,
+    "name": "events_enabled",
+    "return_type": 4,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x004862A0",
+    "help": "enable/disable all events\r\nNETWORK SAFE: No",
+    "usage": ""
+  },
+  {
+    "index": 497,
+    "name": "events_disable_suppression",
+    "return_type": 4,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x00486300",
+    "help": "enable/disable event suppression\r\nNETWORK SAFE: No",
+    "usage": ""
+  },
+  {
+    "index": 498,
+    "name": "event_global_display_category",
+    "return_type": 4,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x00486360",
+    "help": "sets the global event display level\r\nNETWORK SAFE: Unknown, assumed unsafe",
+    "usage": ""
+  },
+  {
+    "index": 499,
+    "name": "event_global_log_category",
+    "return_type": 4,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x004863E0",
+    "help": "sets the global evetn log level\r\nNETWORK SAFE: Unknown, assumed unsafe",
+    "usage": ""
+  },
+  {
+    "index": 500,
+    "name": "event_global_remote_log_category",
+    "return_type": 4,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x00486460",
+    "help": "sets the global remote evetn log level\r\nNETWORK SAFE: Unknown, assumed unsafe",
+    "usage": ""
+  },
+  {
+    "index": 501,
+    "name": "event_display_category",
+    "return_type": 4,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x004864E0",
+    "help": "sets the display level for a named category of network events\r\nNETWORK SAFE: Unknown, assumed unsafe",
+    "usage": ""
+  },
+  {
+    "index": 502,
+    "name": "event_force_display_category",
+    "return_type": 4,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x00486580",
+    "help": "sets the forced display level for a named category of network events\r\nNETWORK SAFE: Unknown, assumed unsafe",
+    "usage": ""
+  },
+  {
+    "index": 503,
+    "name": "event_log_category",
+    "return_type": 4,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x00486620",
+    "help": "sets the log level for a named category of network events\r\nNETWORK SAFE: Unknown, assumed unsafe",
+    "usage": ""
+  },
+  {
+    "index": 504,
+    "name": "event_remote_log_category",
+    "return_type": 4,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x004866C0",
+    "help": "sets the remote log level for a named category of network events\r\nNETWORK SAFE: Unknown, assumed unsafe",
+    "usage": ""
+  },
+  {
+    "index": 505,
+    "name": "event_debugger_break_category",
+    "return_type": 4,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x00486760",
+    "help": "sets the debugger break level for a named category of network events\r\nNETWORK SAFE: Unknown, assumed unsafe",
+    "usage": ""
+  },
+  {
+    "index": 506,
+    "name": "event_halt_category",
+    "return_type": 4,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x00486800",
+    "help": "sets the halt (assert/crash) level for a named category of network events\r\nNETWORK SAFE: Unknown, assumed unsafe",
+    "usage": ""
+  },
+  {
+    "index": 507,
+    "name": "event_list_categories",
+    "return_type": 4,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x004868A0",
+    "help": "lists all categories that exist under a particular category string\r\nNETWORK SAFE: Unknown, assumed unsafe",
+    "usage": ""
+  },
+  {
+    "index": 508,
+    "name": "events_suppress_console_display",
+    "return_type": 4,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x00486A20",
+    "help": "disables console display for events\r\nNETWORK SAFE: Unknown, assumed unsafe",
+    "usage": ""
+  },
+  {
+    "index": 509,
+    "name": "saved_film_play",
+    "return_type": 4,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x00486A60",
+    "help": "plays a saved film for given controller\r\nNETWORK SAFE: Unknown, assumed unsafe",
+    "usage": ""
+  },
+  {
+    "index": 510,
+    "name": "saved_film_play_last",
+    "return_type": 4,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x0047BF30",
+    "help": "play back last recorded saved film for given controller\r\nNETWORK SAFE: Unknown, assumed unsafe",
+    "usage": ""
+  },
+  {
+    "index": 511,
+    "name": "saved_film_disable_version_checking",
+    "return_type": 4,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x0047C750",
+    "help": "disable saved film version checking\r\nNETWORK SAFE: Unknown, assumed unsafe",
+    "usage": ""
+  },
+  {
+    "index": 512,
+    "name": "saved_film_toggle_debug_saving",
+    "return_type": 4,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x0047C750",
+    "help": "toggle saving of last film to the debug output directory automatically after each game level\r\nNETWORK SAFE: Unknown, assumed unsafe",
+    "usage": ""
+  },
+  {
+    "index": 513,
+    "name": "saved_films_delete_on_level_load",
+    "return_type": 4,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x0047C750",
+    "help": "toggle deletion last saved film after loading a new game level\r\nNETWORK SAFE: Unkown, assumed unsafe",
+    "usage": ""
+  },
+  {
+    "index": 514,
+    "name": "saved_films_show_timestamp",
+    "return_type": 4,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x0047C750",
+    "help": "toggle showing timestamp for saved film playback\r\nNETWORK SAFE: Unkown, assumed unsafe",
+    "usage": ""
+  },
+  {
+    "index": 515,
+    "name": "saved_film_set_playback_game_speed",
+    "return_type": 4,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x0047C750",
+    "help": "set the saved film playback speed",
+    "usage": ""
+  },
+  {
+    "index": 516,
+    "name": "saved_film_seek_to_film_tick",
+    "return_type": 4,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x0047C750",
+    "help": "seeks to a film tick",
+    "usage": ""
+  },
+  {
+    "index": 517,
+    "name": "saved_film_set_repro_mode",
+    "return_type": 4,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x0047C750",
+    "help": "set the saved film into repro mode (splitscreen users are created based on the number of splitscreen players that recorded the film)",
+    "usage": ""
+  },
+  {
+    "index": 518,
+    "name": "determinism_debug_manager_enable_logging",
+    "return_type": 4,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x00486AA0",
+    "help": "enable/disable determinism logging\r\nNETWORK SAFE: Unknown, assumed unsafe",
+    "usage": ""
+  },
+  {
+    "index": 519,
+    "name": "determinism_debug_manager_set_trace_flags",
+    "return_type": 4,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x00486B00",
+    "help": "set which determinism debugging traces should be turned on\r\nNETWORK SAFE: Unknown, assumed unsafe",
+    "usage": ""
+  },
+  {
+    "index": 520,
+    "name": "determinism_debug_manager_enable_game_state_checksum",
+    "return_type": 4,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x00486B40",
+    "help": "enable/disable determinism checkpoints\r\nNETWORK SAFE: Unknown, assumed unsafe",
+    "usage": ""
+  },
+  {
+    "index": 521,
+    "name": "determinism_debug_manager_enable_trace",
+    "return_type": 4,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x00486BA0",
+    "help": "enable determinism tracing\r\nNETWORK SAFE: Unknown, assumed unsafe",
+    "usage": ""
+  },
+  {
+    "index": 522,
+    "name": "determinism_debug_manager_set_consumer_sample_level",
+    "return_type": 4,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x00486C00",
+    "help": "sets sample level for a consumer\r\nNETWORK SAFE: Unknown, assumed unsafe",
+    "usage": ""
+  },
+  {
+    "index": 523,
+    "name": "determinism_debug_manager_enable_log_file_comparision_on_oos",
+    "return_type": 4,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x00486E20",
+    "help": "enables/disables determinism log file comparision on oos\r\nNETWORK SAFE: No",
+    "usage": ""
+  },
+  {
+    "index": 524,
+    "name": "determinism_log_compare_log_files",
+    "return_type": 4,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x00486E80",
+    "help": "compares determinism log files\r\nNETWORK SAFE: No",
+    "usage": ""
+  },
+  {
+    "index": 525,
+    "name": "debug_menu_rebuild",
+    "return_type": 4,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x0047BF30",
+    "help": "Reparses the debug menu from the text file.",
+    "usage": ""
+  },
+  {
+    "index": 526,
+    "name": "net_never_timeout",
+    "return_type": 4,
+    "flags": 0,
+    "parse_va": "0x00530D50",
+    "eval_va": "0x00486F30",
+    "help": "\r\nNETWORK SAFE: Unknown, assumed unsafe",
+    "usage": ""
+  }
+]

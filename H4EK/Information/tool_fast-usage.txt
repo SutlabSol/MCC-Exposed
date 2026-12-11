@@ -1,0 +1,265 @@
+tool_fast.exe in isolated directory
+usage: tool_fast.exe verb <options..>
+  analyze-cache-file-sharing <starting-cache-file> <ending-cache-file>
+  analyze-dvd-cache-files <tag-list>
+  analyze-font <font-file>
+  analyze-font-table <font-table-to-analyze>
+  analyze-fonts
+  analyze-havok-collision-filters <root-path>
+  analyze-implicit-sharing <tag-list>
+  analyze-shader <tag-containing-render-method>
+  analyze-shaders
+  atlas-bitmaps
+  bitmaps <source-directory> [xsync]
+  bitmaps-debug <source-directory> [xsync]
+  bitmaps-with-type <source-directory> <type> [xsync]
+  build-animation-database
+  build-cache-file <scenario> <platform> <dedicated-server-(optional)> <compress-more|compress-most-(optional)>
+  build-cache-file-append-used-strings
+  build-cache-file-cache
+  build-cache-file-cache-campaign-second <target-language> <minor-version-number> <platform> <dedicated-server-(optional)>
+  build-cache-file-cache-custom <shared-manifest-list> <campaign-manifest-list>
+  build-cache-file-cache-language-version <target-language> <minor-version-number>
+  build-cache-file-cache-multiplayer-only
+  build-cache-file-cache-shared-first <target-language> <minor-version-number> <platform> <dedicated-server-(optional)>
+  build-cache-file-cache-shared-first-custom <target-language> <minor-version-number> <additional-tag-list> <platform> <dedicated-server-(optional)>
+  build-cache-file-custom <scenario> [optimizable]
+  build-cache-file-dlc-package-from-manifest <tag>
+  build-cache-file-for-cubemaps <scenario>
+  build-cache-file-generate-main-menu-layout <map-name>
+  build-cache-file-generate-new-layout <map-name> <target-platform-(xbox360,-pc,-etc.)> <dedicated-server-(optional)>
+  build-cache-file-generate-used-string-table
+  build-cache-file-language <target-language> <scenario>
+  build-cache-file-language-version <target-language> <minor-version-number> <scenario>
+  build-cache-file-language-version-optimizable-use-sharing <target-language> <minor-version-number> <scenario> <platform> <dedicated-server-(optional)>
+  build-cache-file-language-version-optimizable-use-sharing-nonewstringids <target-language> <minor-version-number> <scenario>
+  build-cache-file-language-version-sharing-main-menu <target-language> <minor-version-number> <scenario>
+  build-cache-file-language-version-use-sharing <target-language> <minor-version-number> <scenario>
+  build-cache-file-link <scenario> <platform> <dedicated-server-(optional)>
+  build-cache-file-optimize <map-name>
+  build-cache-file-optimize-post-link <map-name>
+  build-cache-file-pilot <scenario>
+  build-cache-file-use-sharing <scenario>
+  build-cache-file-version-use-sharing <minor-version-number> <scenario>
+  build-imposter-cache-file <render-model-list-txt-file>
+  build-instance-imposter <source-oss-path/name>
+  build-instance-imposter-fullpath <source-metadata-path> <stored-metadata-path>
+  build-modular-cache-file <scenario> <global-tag-manifest>
+  build-module <package-manifest> <global-tag-manifest>
+  build-module-simple <global-tag-manifest>
+  build-object-imposter <source-oss-path/name>
+  build_path_texture <bitmap-tag>
+  cache-asset-depot-thumbnails <tag-file>
+  cache-asset-depot-thumbnails-from-directory <tag-directory>
+  cache-asset-depot-thumbnails-list <tag-list>
+  camera-track <source-file> [xsync]
+  compare-mode-and-state-graphs <graph-a> <graph-b> <output-file-name>
+  compile-all-scripts [verbose] [dump] [export] [validation_only] <scenario-list-file>
+  compile-scripts [verbose] [dump] [export] [validation_only] <scenario> <layer>
+  compile-shader <render-method>
+  convert-tag-files-explicit-pilot <source-backend> <dest-backend> <optional:-tag-list>
+  convert-tag-files-pilot <optional:-tag-list>
+  convert-tiff-to-targa <input-tiff-file> <output-targa-file>
+  convert-tiled-tiff <input-tiff-file> <output-tiff-file>
+  crash <crash-type>
+  create-pruned-render-model <model-file-(referencing-the-complete-render-model)> <pruned-render-model> <command> <variant-list>: 
+The string array is a list of variants
+  cubemap-farm <scenario>
+  cubemaps <scenario> <input-folder>
+  data_access_unit_tests
+  decorator-set-link-render-model <decorator-set> <base-render-model> <lod-1-render-model> <lod-2-render-model> <lod-3-render-model> <billboard-render-model>
+  dialogue-globals-import
+  dialogue-import <root-directory>
+  dump-animated-node-data
+  dump-binary <binary-file> <output-file>
+  dump-cache-file-section-info <map-file>
+  dump-cache-resource-gestalt <cache-resource-gestalt>
+  dump-cache-resource-gestalt-file-locations <cache-resource-gestalt>
+  dump-cinematics-script <cinematic> [open_script] [all_scenario]: Writes cinematics script to text file.
+  dump-enhanced-cache-resource-gestalt-file-locations <gestalt_dir> <map_dir> <output_file>
+  dump-gestalt-links <cache-resource-gestalt> <tag/resource-substring> <tag-type>
+  dump-gestalt-links-from-file <cache-resource-gestalt> <file-of-tag/resource-substrings-(one-per-line)> <tag-type>
+  dump-granny-file <gr2-file>
+  dump-granny-file-verbose <gr2-file>
+  dump-instance-imposter-budget <instance_imposter_definition>
+  dump-render-method-options
+  dump-tag-file-index <index-file>
+  dump-tiff-to-header <quantization-factor> <tiff-file> <constant-prefix-string> <output-file>
+  dump_tag_tree_with_sizes <dump_tag_tree_with_sizes-path>
+  estimate-overdraw-threshold <effect>
+  export-bitmap-dds <bitmap-tag> <output-path-prefix>
+  export-bitmap-pfm <bitmap-tag> <output-path-prefix>
+  export-bitmap-tga <bitmap-tag> <output-path-prefix>
+  export-bitmaps-single <bitmap>
+  export-built-in-game-variants
+  export-dxt5-array-from-bitmap-array <bitmap-tag> <output-path-prefix>
+  export-game-variant-settings
+  export-game-variants-info <directory> <info,-UUI,-override_names,-override_desc>
+  export-importer-properties <granny-properties-output-file>
+  export-spops-variants
+  export-structure-mesh <structure_bsp> <export-name-prefix> <options>
+  export-structure-mesh-obj <scenario>
+  export-tag-to-xml <tag-file> <output-file>
+  export-windows-font <output-directory> <font-file-(optional)> <typeface-name> <point-size>
+  export-xenon-bitmap-pfm <bitmap-tag> <output-path-prefix>
+  extract-import-info <tag-file>
+  extract-lpc-data <sound-file>
+  extract-unicode-strings <multilingual_unicode_string_list>
+  faux_atlaser <source-mesh-.x-file> <destination-mesh-.x-file> <max-stretch-(0-1)>
+  faux_check_forge_lightmap_space_requirements <scenario>
+  faux_checkerboard <scenario> <bsp-name>
+  faux_data_sync <scenario> <bsp-name> <packer-mode-[original|new_draft|new_high]> <force-re-atlas> <use-modified-atlaser>
+  faux_data_sync_with_settings <scenario> <bsp-name> <force-re-atlas> <settings-tag-file>
+  faux_debug_dump_geometry <faux_debug_dump_geometry-path>
+  faux_debug_dump_lighting_info <scenario_structure_lighting_info-path>
+  faux_dxt_compression_speed_test <use-high-quality>
+  faux_lightmap <scenario> <bsp-name> <suppress-lightmapper-dialog> <force-re-atlas>
+  faux_lightmap_attempt_lighting_relink <scenario> <bsp-name> [force]
+  faux_lightmap_farm <scenario> <bsp-name> <suppress-lightmapper-dialog> <force-re-atlas>
+  faux_lightmap_farm_for_all <scenario> <bsp-name> <suppress-lightmapper-dialog> <force-re-atlas>
+  faux_lightmap_forge_model <model> <force-re-atlas> <lightmap-base-resolution>
+  faux_lightmap_model <model> <suppress-lightmapper-dialog> <force-re-atlas>
+  faux_lightmap_with_settings <scenario> <bsp-name> <suppress-lightmapper-dialog> <force-re-atlas> <settings-tag-file>
+  faux_lightmap_with_settings_for_all <scenario> <bsp-name> <suppress-lightmapper-dialog> <force-re-atlas> <settings-tag-file>
+  faux_packer <source-mesh-.x-file> <destination-mesh-.x-file> <texture-width> <texture-height> <should-allow-flips> <should-generate-flattened-mesh-(.flattened.x)>
+  faux_perform_texture_analysis <scenario> <zone-set-name> <update-scenario-tag> <create-snapshots>
+  faux_settings <settings-file-path-(relative-to-tag-directory)>
+  faux_update_forge_lightmaps <changelist-number>
+  faux_update_model_lightmaps <check-out-and-update-lightmaps> <changelist-number>
+  faux_x_to_obj <source-mesh-.x-file> <destination-.obj-file>
+  fbx-to-gr2 <fbx-file> <json-file> <gr2-file> <json-recreation-flag>
+  find-field <string-array>
+  find-model-bitmaps-by-size <model-compare-op> <model-size> <bitmap-compare-op> <bitmap-width> <bitmap-height>
+  find-unused-mips <streamingzoneset-tag> <csv-file>
+  fix-materials-for-d3d11
+  fix-single-tag-gamma-correction
+  fix-tags <action>
+  fix-tags-gamma-correction
+  fix-tags-with-list <action> <for-people-who-aren't-lazy>
+  fix-tags-with-list-and-parameter <action> <tag-list-.txt-file> <sound-bank-tag-or-fallback-event> <path-type>
+  fix_model_materials <root-directory> <material-name>
+  font-package <font-table-to-package>
+  force-compile-and-xsync-shader <render-method>
+  generate-external-sources <wsources-file>
+  generate-fallback-font <font-file>
+  generate-final-shared-layout <tag-list> <platform> <dedicated-server-(optional)>
+  generate-loadscreen <tag-containing-load-screen-data>
+  generate-mathematical-bitmap <bitmap-type> <output-file> <texture-size>
+  generate-pathfinding <scenario>
+  generate-scenario-streaming-report <scenario-tag> <csv-file>
+  generate-strings-bitmap <text-description-file-for-localized-strings>
+  generate-templates <render-method-definition>
+  generate-templates-binary-from-text-file <render-method-definition-(tag)> <template-text-list-file>
+  generate-templates-farm <render-method-definition> <client-index> <total-client-count> <shader-symbols-path>
+  generate-templates-from-tag <tag-file>
+  generate-templates-from-tag-list <tag-list-file>
+  generate-templates-from-text-template-list <render-method-definition> <template-text-list-file>
+  generate-unit-sphere-dictionary
+  generate-zone-set-streaming-report <scenario-tag> <zone-set> <csv-file>
+  get-tag-field-value <tag-file-f.e-objects\characters\masterchief\shaders\mp_markv.shader> <field-path-f.e-shader_struct_definition[0].render_method[0].parameters[0].bitmap>
+  gr2-to-json <gr2-file> <json-file>
+  import <sidecar-file> [check] [force] [force_errors] [verbose] [repro] [bungie_geometry] [preserve_namespaces] [draft] [seam_debug] [skip_instances] [meta_only] [local] [lighting] [farm_seams] [farm_bsp] [disable_hulls] [no_collision] [force_uvmirror] [no_pca] [relink_lighting] [xsync] <string-array>: 
+The string array can be:
+  For scenarios: list of BSPs
+  For cinematics: list of scenes
+  For models: [render] [collision] [physics] [animations] [animation <animation name>] [animation-list <list file>]
+
+  import-bink <bink-file>
+  import-damage-table
+  import-dialogue-data <source-directory> <is-external-source>
+  import-lip-sync-data <source-directory> <is-external-source> <refresh-lip-sync-(preserves-flags)>
+  import-particle-emitter-custom-points <custom-points> <source-data>
+  import-scene <ubercam-file> <export-pipeline>
+  import-xenon-bitmap-array-from-pfm <input-folder> <pfm-root-name> <number-of-pfms> <output-path-prefix>
+  inspect-shader <render-method>
+  instance-imposter-farm <scenario> <bsp-name>
+  lightmap-farm <scenario> <bsp-name> <light-group> <quality-setting> <relightmap> <subchart-optimization>
+  lightmap-farm-debug <scenario> <bsp-name> <light-group> <quality-setting> <relightmap> <subchart-optimization> <per-vertex> <debug-file-copies>
+  lightmap-farm-per-vertex <scenario> <bsp-name> <light-group> <quality-setting>
+  map-variant-generate-scenario-built-in-report <scenario> <csv-file>
+  map-variant-generate-tag-path-palette-table <scenario> <output_file>
+  material-shaders [force] [bank] [branch] [single] <shader-build-parameters>
+  material-shaders-farm <UPDB-path>
+  megalo-convert-variant-files <source-directory> <destination-directory>: converts .mglo files to .bin files for hoppers
+  midnight-analyze-bsp-tag-memory <scenario> <structure-bsp>
+  migrate-game-events
+  mission-dialogue-import <root-directory>
+  model-analyze <model> <variation-subset-or-summary> <output2csv>
+  model-animation-status <source-directory>
+  monitor-bitmaps
+  monitor-strings
+  muffin-link-render-model <muffin> <render-model>
+  multiplayer-generate-all-string-lists <output_folder>
+  multiplayer-generate-object-type-list <object_type_list> <output_folder>
+  multiplayer-generate-scenario-object-type-bitvector <scenario> <cache_file_gestalt> <output_file>
+  multiplayer-generate-variant-globals-tag <output_file> <shipping-megalo-list-(optional)>
+  multiplayer-mapinfo-replace-object-type-bitvector <mapinfo-file> <multiplayer-object-type-list-bin-file> <scenario>
+  multiplayer-populate-object-type-list-from-scenario <object_type_list> <scenario>
+  mux-generate <mux-generator>
+  network-blf-decompress-all-files-in-directory <directory>
+  object-imposter-farm <model_path>
+  patch-tag-field <tag-file-f.e-objects\characters\masterchief\shaders\mp_markv.shader> <field-path-f.e-shader_struct_definition[0].render_method[0].parameters[0].bitmap> <field-value>
+  patch-tag-field-batched <path-to-file-with-batched-arguments>
+  plate <source-directory>
+  plate-raw <source-directory>
+  postprocess-tag-force <tag-file> <output-file>
+  prepare-dvd-cache-gestalts <tag-list>
+  print-tag-to-xml <tag-file>
+  process-final-shared-layout <sharing-layout> <final-sharing-layout>
+  process-imposter <source-oss-path/name>
+  process-imposters <source-oss-directory>
+  progress-quest
+  rebucket-animation-resources
+  reimport-bitmaps-list <list> [xsync]
+  reimport-bitmaps-single <bitmap> <type> [xsync] [quick_preview]
+  render-model-analyze <render-model>
+  report-anim-frame-events-to-file <source-directory> <output-file-name>
+  report-cheap-particle-type-usage <type-of-interest>
+  report-object-functions
+  report-tag-counts
+  reprocess-tag-files <directory>
+  save-as-xml <granny-file> <frame-event-file>
+  save-as-xml-no-events <granny-file>
+  scenario-analyze <scenario> <inspection-type> <platform> <dedicated-server-(optional)>
+  scenario-empty <scenario>
+  scenario-empty-cinematics <scenario>
+  scenario-merge <scenario>
+  scenario-merge-and-empty <scenario>
+  scenario-set-link-lightmap <scenario-tag>
+  scenario-set-link-streamingdata <scenario-tag>
+  scenario-tags-merge <left-side-file> <right-side-file> <output-file>
+  script-doc <function-or-global-name>
+  shader <shader>
+  shaders <UPDB-path>
+  shaders-farm <shader-symbols-path>
+  shrink-scenario-for-graphics <scenario-tag>
+  strings <source-directory>
+  strings-clean <source-directory>
+  strings-localized <source-directory>
+  strip-bitmaps-source
+  strip-single-tag-file <tag>
+  strip-tag-files
+  structure-import-farm <scenario> [lighting_info] [update_imposters] <structure-pieces>
+  structure-import-farm-debug <scenario> [use_test_farm] [lighting_info] [use_test_farm] <structure-pieces>
+  tag-file-report <tag-file>
+  templates <structure-templates-output-file>
+  test-crash-dynamic-thread <crash-type>
+  test-error-aggregator
+  test-events-output
+  test-events-output-spam <count> <message>
+  test-quaternion-quantizers
+  test-tag-stuff
+  type-library-compile <type-library>
+  update-cache-file-cache
+  update-instance-imposter <instance-imposter-tag>
+  verify-tag-files
+  verify-tag-load <tag-file>
+  version
+  video-from-bitmaps <output-name> <source-directory> <frame-rate> <seconds>
+  voiceover-import-directory <root-directory>
+  wet-mask-generate <scenario> <bsp-name>
+  windows-font <font-file> <icon-folder> <-ea:n-where-n-is-a-number-(optional)>
+  windows-font-from-settings <settings-file> <destination-directory> <settings-starting-index-(optional)> <settings-ending-index-(optional)>
+  write-animation-stats-to-file <source-directory> <output-file-name>
+
+Exit status 0x57

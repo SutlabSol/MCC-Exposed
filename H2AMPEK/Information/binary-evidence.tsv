@@ -1,0 +1,855 @@
+executable	category	section	encoding	file_offset	rva	value
+Foundation.exe	tool_link	.text	ascii	0x6b37	0x8937	ProjectManagedBlamVersionAttribute
+Foundation.exe	tool_link	.text	ascii	0x6cfa	0x8afa	Foundation.exe
+Foundation.exe	tool_link	.text	ascii	0x6e70	0x8c70	FindAndConsumeManagedBlamRemapArg
+Foundation.exe	tool_link	.text	ascii	0x6f63	0x8d63	managedBlamAssemblyPath
+Foundation.exe	tool_link	.text	ascii	0x7294	0x9094	VerifyManagedBlamVersion
+Foundation.exe	tool_link	.text	ascii	0x75b5	0x93b5	dontCheckManagedBlamVersionNumber
+Foundation.exe	tool_link	.text	ascii	0xb29e	0xd09e	20Sync both your bin directory and Foundation.exe.
+Foundation.exe	tool_link	.text	utf16le	0x9606	0xb406	bin\ManagedBlam.dll
+Foundation.exe	tool_link	.rsrc	utf16le	0x16ce0	0x18ae0	Foundation.exe
+Foundation.exe	tool_link	.rsrc	utf16le	0x16dd4	0x18bd4	Foundation.exe
+MegaloEdit.exe	tool_link	.text	ascii	0xf869	0x11669	<ManagedBlamSystem_Crash>b__0
+MegaloEdit.exe	tool_link	.text	ascii	0x110ae	0x12eae	get_ManagedMegaloCrashed
+MegaloEdit.exe	tool_link	.text	ascii	0x110c7	0x12ec7	set_ManagedMegaloCrashed
+MegaloEdit.exe	tool_link	.text	ascii	0x112ac	0x130ac	<ManagedMegaloCrashed>k__BackingField
+MegaloEdit.exe	tool_link	.text	ascii	0x11e4c	0x13c4c	MegaloEdit.exe
+MegaloEdit.exe	tool_link	.text	ascii	0x12126	0x13f26	ManagedBlamSystem_Crash
+MegaloEdit.exe	tool_link	.text	ascii	0x122a6	0x140a6	ManagedBlamCrashCallback
+MegaloEdit.exe	tool_link	.text	ascii	0x1313f	0x14f3f	ManagedMegaloSystem
+MegaloEdit.exe	tool_link	.text	ascii	0x13869	0x15669	ManagedBlamCrashInfo
+MegaloEdit.exe	tool_link	.text	ascii	0x138e7	0x156e7	managedmegalo
+MegaloEdit.exe	tool_link	.text	ascii	0x13b32	0x15932	ManagedMegaloSystemAutoInitAndDisposer
+MegaloEdit.exe	tool_link	.text	utf16le	0x154c2	0x172c2	ManagedMegalo Version: {0}
+MegaloEdit.exe	tool_link	.text	utf16le	0x15682	0x17482	managedmegalo version
+MegaloEdit.exe	assertion_text	.text	utf16le	0x17939	0x19739	Engine assertion failed: {0} at {1}:{2}
+MegaloEdit.exe	assertion_text	.text	utf16le	0x17fcc	0x19dcc	Engine assertion failed
+MegaloEdit.exe	tool_link	.rsrc	utf16le	0x2d138	0x2f738	MegaloEdit.exe
+MegaloEdit.exe	tool_link	.rsrc	utf16le	0x2d22c	0x2f82c	MegaloEdit.exe
+halo2a_tag_play.exe	assertion_text	.rdata	ascii	0x1522c10	0x1523810	assertion failed: ctx->cipher->block_size == 1 || ctx->cipher->block_size == 8 || ctx->cipher->block_size == 16
+halo2a_tag_play.exe	assertion_text	.rdata	ascii	0x1522c80	0x1523880	assertion failed: EVP_CIPHER_CTX_iv_length(ctx) <= (int)sizeof(ctx->iv)
+halo2a_tag_play.exe	assertion_text	.rdata	ascii	0x1522cc8	0x15238c8	assertion failed: bl <= (int)sizeof(ctx->buf)
+halo2a_tag_play.exe	assertion_text	.rdata	ascii	0x1522cf8	0x15238f8	assertion failed: b <= sizeof(ctx->buf)
+halo2a_tag_play.exe	assertion_text	.rdata	ascii	0x1522d20	0x1523920	assertion failed: b <= sizeof(ctx->final)
+halo2a_tag_play.exe	assertion_text	.rdata	ascii	0x1523bc0	0x15247c0	assertion failed: l <= sizeof(c->iv)
+halo2a_tag_play.exe	assertion_text	.rdata	ascii	0x1523be8	0x15247e8	assertion failed: j <= sizeof(c->iv)
+halo2a_tag_play.exe	assertion_text	.rdata	ascii	0x154e828	0x154f428	assertion failed: ctx->digest->md_size <= EVP_MAX_MD_SIZE
+halo2a_tag_play.exe	assertion_text	.rdata	ascii	0x154eea0	0x154faa0	assertion failed: keylen <= sizeof(key)
+halo2a_tag_play.exe	assertion_text	.rdata	ascii	0x155b210	0x155be10	assertion failed: EVP_CIPHER_key_length(cipher) <= (int)sizeof(md_tmp)
+halo2a_tag_play.exe	assertion_text	.rdata	ascii	0x155b258	0x155be58	assertion failed: EVP_CIPHER_iv_length(cipher) <= 16
+halo2a_tag_play.exe	assertion_text	.rdata	ascii	0x155c3a0	0x155cfa0	assertion failed: l <= sizeof(iv)
+halo2a_tag_play.exe	assertion_text	.rdata	ascii	0x1587018	0x1587c18	assertion failed: nkey <= EVP_MAX_KEY_LENGTH
+halo2a_tag_play.exe	assertion_text	.rdata	ascii	0x1587048	0x1587c48	assertion failed: niv <= EVP_MAX_IV_LENGTH
+halo2a_tag_play.exe	assertion_text	.rdata	ascii	0x1587238	0x1587e38	assertion failed: ctx->length <= (int)sizeof(ctx->enc_data)
+halo2a_tag_play.exe	assertion_text	.rdata	ascii	0x15873e8	0x1587fe8	assertion failed: ctx->buf_len >= ctx->buf_off
+halo2a_tag_play.exe	assertion_text	.rdata	ascii	0x1587418	0x1588018	assertion failed: ctx->buf_off + i < (int)sizeof(ctx->buf)
+halo2a_tag_play.exe	assertion_text	.rdata	ascii	0x1587458	0x1588058	assertion failed: ctx->buf_off < (int)sizeof(ctx->buf)
+halo2a_tag_play.exe	assertion_text	.rdata	ascii	0x1587490	0x1588090	assertion failed: ctx->buf_len <= (int)sizeof(ctx->buf)
+halo2a_tag_play.exe	assertion_text	.rdata	ascii	0x15874c8	0x15880c8	assertion failed: i <= n
+halo2a_tag_play.exe	assertion_text	.rdata	ascii	0x15874e8	0x15880e8	assertion failed: ctx->buf_off <= (int)sizeof(ctx->buf)
+halo2a_tag_play.exe	assertion_text	.rdata	ascii	0x1587520	0x1588120	assertion failed: ctx->tmp_len <= 3
+halo2a_tag_play.exe	tag_subsystem	.rdata	ascii	0x1593520	0x1594120	c:\mcc\release\h2a\shared\engine\source\blofeld\tag_files\tag_groups_allocation_counters.h
+halo2a_tag_play.exe	tag_subsystem	.rdata	ascii	0x1593630	0x1594230	c:\mcc\release\h2a\shared\engine\source\blofeld\scenario\scenario.cpp
+halo2a_tag_play.exe	runtime_command	.rdata	ascii	0x1594360	0x1594f60	scenario_load
+halo2a_tag_play.exe	runtime_command	.rdata	ascii	0x15a1d90	0x15a2990	game_variant
+halo2a_tag_play.exe	tag_subsystem	.rdata	ascii	0x15a3c20	0x15a4820	c:\mcc\release\h2a\shared\engine\source\blofeld\tag_files\tag_files.cpp
+halo2a_tag_play.exe	assertion_text	.rdata	ascii	0x15a7a78	0x15a8678	### ASSERTION FAILED:
+halo2a_tag_play.exe	tag_subsystem	.rdata	ascii	0x15a8b00	0x15a9700	c:\mcc\release\h2a\shared\engine\source\blofeld\tag_files\tag_groups.cpp
+halo2a_tag_play.exe	runtime_command	.rdata	ascii	0x15ae7c0	0x15af3c0	game_start
+halo2a_tag_play.exe	runtime_command	.rdata	ascii	0x15bb078	0x15bbc78	map_name
+halo2a_tag_play.exe	tag_subsystem	.rdata	ascii	0x1614440	0x1615040	c:\mcc\release\h2a\shared\engine\source\blofeld\scenario\scenario_tree.cpp
+halo2a_tag_play.exe	tag_subsystem	.rdata	ascii	0x1615ea0	0x1616aa0	c:\mcc\release\h2a\shared\engine\source\blofeld\scenario\scenario_zone_resource_set.cpp
+halo2a_tag_play.exe	tag_subsystem	.rdata	ascii	0x16169d0	0x16175d0	c:\mcc\release\h2a\shared\engine\source\blofeld\scenario\scenario_zone_resources.cpp
+halo2a_tag_play.exe	tag_subsystem	.rdata	ascii	0x16172e0	0x1617ee0	c:\mcc\release\h2a\shared\engine\source\blofeld\scenario\scenario_mostly_guaranteed_allocator.cpp
+halo2a_tag_play.exe	tag_subsystem	.rdata	ascii	0x1617490	0x1618090	c:\mcc\release\h2a\shared\engine\source\blofeld\scenario\scenario_content_status.cpp
+halo2a_tag_play.exe	runtime_command	.rdata	ascii	0x1618bf8	0x16197f8	init.txt
+halo2a_tag_play.exe	tag_subsystem	.rdata	ascii	0x161a120	0x161ad20	c:\mcc\release\h2a\shared\engine\source\blofeld\scenario\scenario_zone_set_streaming_cache.cpp
+halo2a_tag_play.exe	tag_subsystem	.rdata	ascii	0x161cf00	0x161db00	c:\mcc\release\h2a\shared\engine\source\blofeld\scenario\scenario_pvs.cpp
+halo2a_tag_play.exe	tag_subsystem	.rdata	ascii	0x162d480	0x162e080	c:\mcc\release\h2a\shared\engine\source\blofeld\scenario\scenario_audibility_builder.cpp
+halo2a_tag_play.exe	tag_subsystem	.rdata	ascii	0x162ddb0	0x162e9b0	c:\mcc\release\h2a\shared\engine\source\blofeld\scenario\scenario_definitions.h
+halo2a_tag_play.exe	tag_subsystem	.rdata	ascii	0x162f4c0	0x16300c0	c:\mcc\release\h2a\shared\engine\source\blofeld\scenario\scenario_definitions.cpp
+halo2a_tag_play.exe	tag_subsystem	.rdata	ascii	0x163bc80	0x163c880	c:\mcc\release\h2a\shared\engine\source\blofeld\scenario\scenario_lightmap_definitions.cpp
+halo2a_tag_play.exe	tool_link	.rdata	ascii	0x163d840	0x163e440	scenario_lightmap need to be updated by 'link to scenario lightmap', and try force-xsync with the latest tool.exe
+halo2a_tag_play.exe	tag_subsystem	.rdata	ascii	0x163f460	0x1640060	c:\mcc\release\h2a\shared\engine\source\blofeld\scenario\scenario_load_parameters.cpp
+halo2a_tag_play.exe	tag_subsystem	.rdata	ascii	0x1641d20	0x1642920	c:\mcc\release\h2a\shared\engine\source\blofeld\scenario\scenario_geometry.cpp
+halo2a_tag_play.exe	tag_subsystem	.rdata	ascii	0x1642750	0x1643350	c:\mcc\release\h2a\shared\engine\source\blofeld\scenario\scenario_pvs_builder.cpp
+halo2a_tag_play.exe	tag_subsystem	.rdata	ascii	0x16435f0	0x16441f0	c:\mcc\release\h2a\shared\engine\source\blofeld\scenario\scenario_trigger_volumes.cpp
+halo2a_tag_play.exe	tag_subsystem	.rdata	ascii	0x165f0d0	0x165fcd0	c:\mcc\release\h2a\shared\engine\source\blofeld\tag_files\tag_groups_sync.cpp
+halo2a_tag_play.exe	tool_command	.rdata	ascii	0x1684248	0x1684e48	net_build_map_variant
+halo2a_tag_play.exe	tag_subsystem	.rdata	ascii	0x1693990	0x1694590	c:\mcc\release\h2a\shared\engine\source\blofeld\scenario\scenario_map_variant.cpp
+halo2a_tag_play.exe	tool_link	.rdata	ascii	0x1698000	0x1698c00	\tool.exe
+halo2a_tag_play.exe	tag_subsystem	.rdata	ascii	0x16ac630	0x16ad230	c:\mcc\release\h2a\shared\engine\source\blofeld\cache\cache_files.cpp
+halo2a_tag_play.exe	tag_subsystem	.rdata	ascii	0x16d5700	0x16d6300	c:\mcc\release\h2a\shared\engine\source\blofeld\scenario\scenario_interpolators.cpp
+halo2a_tag_play.exe	tag_subsystem	.rdata	ascii	0x16d83f0	0x16d8ff0	c:\mcc\release\h2a\shared\engine\source\blofeld\scenario\scenario_resource_definitions.cpp
+halo2a_tag_play.exe	tag_subsystem	.rdata	ascii	0x16ebc10	0x16ec810	c:\mcc\release\h2a\shared\engine\source\blofeld\cache\cache_file_builder_tag_resource_manager.cpp
+halo2a_tag_play.exe	tag_subsystem	.rdata	ascii	0x16ecad0	0x16ed6d0	c:\mcc\release\h2a\shared\engine\source\blofeld\cache\cache_file_builder.h
+halo2a_tag_play.exe	tag_subsystem	.rdata	ascii	0x16ed930	0x16ee530	c:\mcc\release\h2a\shared\engine\source\blofeld\cache\cache_file_builder_sharing_optimizer.cpp
+halo2a_tag_play.exe	tag_subsystem	.rdata	ascii	0x16fe220	0x16fee20	c:\mcc\release\h2a\shared\engine\source\blofeld\tag_files\tag_dependency_definitions.cpp
+halo2a_tag_play.exe	tag_subsystem	.rdata	ascii	0x17081e0	0x1708de0	c:\mcc\release\h2a\shared\engine\source\blofeld\tag_files\tag_file_index.cpp
+halo2a_tag_play.exe	tag_subsystem	.rdata	ascii	0x1709270	0x1709e70	c:\mcc\release\h2a\shared\engine\source\blofeld\cache\cache_file_tag_api_interop.cpp
+halo2a_tag_play.exe	tag_subsystem	.rdata	ascii	0x1714310	0x1714f10	c:\mcc\release\h2a\shared\engine\source\blofeld\scenario\scenario_map_variant.h
+halo2a_tag_play.exe	tag_subsystem	.rdata	ascii	0x1725ec0	0x1726ac0	c:\mcc\release\h2a\shared\engine\source\blofeld\scenario\scenario_designer_zones_definitions.cpp
+halo2a_tag_play.exe	tag_subsystem	.rdata	ascii	0x1726410	0x1727010	c:\mcc\release\h2a\shared\engine\source\blofeld\scenario\scenario_merger.cpp
+halo2a_tag_play.exe	tag_subsystem	.rdata	ascii	0x1728a10	0x1729610	c:\mcc\release\h2a\shared\engine\source\blofeld\scenario\scenario_map_variant_definitions.cpp
+halo2a_tag_play.exe	tag_subsystem	.rdata	ascii	0x1728ca0	0x17298a0	c:\mcc\release\h2a\shared\engine\source\blofeld\scenario\scenario_zone_resource_attachment.cpp
+halo2a_tag_play.exe	tag_subsystem	.rdata	ascii	0x172c650	0x172d250	c:\mcc\release\h2a\shared\engine\source\blofeld\scenario\scenario_kill_trigger_volumes.cpp
+halo2a_tag_play.exe	tag_subsystem	.rdata	ascii	0x172ca20	0x172d620	c:\mcc\release\h2a\shared\engine\source\blofeld\scenario\scenario_sky.cpp
+halo2a_tag_play.exe	tag_subsystem	.rdata	ascii	0x172cc00	0x172d800	c:\mcc\release\h2a\shared\engine\source\blofeld\scenario\scenario_soft_ceilings.cpp
+halo2a_tag_play.exe	tag_subsystem	.rdata	ascii	0x1730840	0x1731440	c:\mcc\release\h2a\shared\engine\source\blofeld\cache\cache_files_windows.cpp
+halo2a_tag_play.exe	tag_subsystem	.rdata	ascii	0x17409c0	0x17415c0	c:\mcc\release\h2a\shared\engine\source\blofeld\scenario\scenario_decorator_definitions.cpp
+halo2a_tag_play.exe	tag_subsystem	.rdata	ascii	0x17417c0	0x17423c0	c:\mcc\release\h2a\shared\engine\source\blofeld\cache\cache_file_builder_caching.cpp
+halo2a_tag_play.exe	tag_subsystem	.rdata	ascii	0x1743c50	0x1744850	c:\mcc\release\h2a\shared\engine\source\blofeld\scenario\scenario_cubemap_definitions.cpp
+halo2a_tag_play.exe	tag_subsystem	.rdata	ascii	0x1743f70	0x1744b70	c:\mcc\release\h2a\shared\engine\source\blofeld\scenario\scenario_object_definitions.cpp
+halo2a_tag_play.exe	tag_subsystem	.rdata	ascii	0x1753ba0	0x17547a0	c:\mcc\release\h2a\shared\engine\source\blofeld\scenario\scenario_zone_set_multi_bsp.cpp
+halo2a_tag_play.exe	tag_subsystem	.rdata	ascii	0x176ab00	0x176b700	c:\mcc\release\h2a\shared\engine\source\blofeld\scenario\scenario_named_location_volumes.cpp
+halo2a_tag_play.exe	tag_subsystem	.rdata	ascii	0x1790d50	0x1791950	c:\mcc\release\h2a\shared\engine\source\blofeld\cache\cache_file_builder_reports.cpp
+halo2a_tag_play.exe	tool_command	.rdata	ascii	0x17965c0	0x17971c0	ai_verify_tags
+halo2a_tag_play.exe	tag_subsystem	.rdata	ascii	0x179ff50	0x17a0b50	c:\mcc\release\h2a\shared\engine\source\blofeld\scenario\scenario_map_variant_blf.cpp
+halo2a_tag_play.exe	tag_subsystem	.rdata	ascii	0x17b0a00	0x17b1600	c:\mcc\release\h2a\shared\engine\source\blofeld\tag_files\tag_files_sync_pc.cpp
+halo2a_tag_play.exe	tool_command	.rdata	ascii	0x17b2020	0x17b2c20	tag_build_cache
+halo2a_tag_play.exe	tag_subsystem	.rdata	ascii	0x17b3600	0x17b4200	c:\mcc\release\h2a\shared\engine\source\blofeld\tag_files\tag_file_layout_persist.cpp
+halo2a_tag_play.exe	tag_subsystem	.rdata	ascii	0x17bcbd0	0x17bd7d0	c:\mcc\release\h2a\shared\engine\source\blofeld\cache\cache_file_builder_budgeting.cpp
+halo2a_tag_play.exe	tag_subsystem	.rdata	ascii	0x17bd820	0x17be420	c:\mcc\release\h2a\shared\engine\source\blofeld\tag_files\tag_file_index_builders.cpp
+halo2a_tag_play.exe	tag_subsystem	.rdata	ascii	0x17bee60	0x17bfa60	c:\mcc\release\h2a\shared\engine\source\blofeld\cache\cache_file_builder_output.cpp
+halo2a_tag_play.exe	tag_subsystem	.rdata	ascii	0x17bfb10	0x17c0710	c:\mcc\release\h2a\shared\engine\source\blofeld\cache\cache_file_tag_builder_copy.h
+halo2a_tag_play.exe	tag_subsystem	.rdata	ascii	0x17bfcc0	0x17c08c0	c:\mcc\release\h2a\shared\engine\source\blofeld\cache\cache_file_builder_stream.cpp
+halo2a_tag_play.exe	tag_subsystem	.rdata	ascii	0x17c0920	0x17c1520	c:\mcc\release\h2a\shared\engine\source\blofeld\tag_files\tag_file_interface.cpp
+halo2a_tag_play.exe	tag_subsystem	.rdata	ascii	0x17d34b0	0x17d40b0	c:\mcc\release\h2a\shared\engine\source\blofeld\tag_files\tag_file_remote_backend.cpp
+halo2a_tag_play.exe	tag_subsystem	.rdata	ascii	0x17de710	0x17df310	c:\mcc\release\h2a\shared\engine\source\blofeld\scenario\scenario_placement.cpp
+halo2a_tag_play.exe	tag_subsystem	.rdata	ascii	0x17deb00	0x17df700	c:\mcc\release\h2a\shared\engine\source\blofeld\cache\cache_file_uncompressed_codec.cpp
+halo2a_tag_play.exe	tag_subsystem	.rdata	ascii	0x17deb80	0x17df780	c:\mcc\release\h2a\shared\engine\source\blofeld\cache\cache_file_codec_helpers.h
+halo2a_tag_play.exe	tag_subsystem	.rdata	ascii	0x17df190	0x17dfd90	c:\mcc\release\h2a\shared\engine\source\blofeld\cache\cache_file_bulk_reader.cpp
+halo2a_tag_play.exe	tag_subsystem	.rdata	ascii	0x17dfc90	0x17e0890	c:\mcc\release\h2a\shared\engine\source\blofeld\cache\cache_file_codec_work.cpp
+halo2a_tag_play.exe	tag_subsystem	.rdata	ascii	0x17e74a0	0x17e80a0	c:\mcc\release\h2a\shared\engine\source\blofeld\tag_files\tag_dependency_index.cpp
+halo2a_tag_play.exe	tag_subsystem	.rdata	ascii	0x17e77c0	0x17e83c0	c:\mcc\release\h2a\shared\engine\source\blofeld\tag_files\tag_file_load_predictor_windows.cpp
+halo2a_tag_play.exe	tag_subsystem	.rdata	ascii	0x17e7990	0x17e8590	c:\mcc\release\h2a\shared\engine\source\blofeld\tag_files\tag_file_group_instance_cache.cpp
+halo2a_tag_play.exe	tag_subsystem	.rdata	ascii	0x17e8a80	0x17e9680	c:\mcc\release\h2a\shared\engine\source\blofeld\tag_files\tag_file_backend_resource_manager.cpp
+halo2a_tag_play.exe	tag_subsystem	.rdata	ascii	0x17ecb10	0x17ed710	c:\mcc\release\h2a\shared\engine\source\blofeld\cache\cache_file_builder_output_persist_streams.cpp
+halo2a_tag_play.exe	tag_subsystem	.rdata	ascii	0x17ed2d0	0x17eded0	c:\mcc\release\h2a\shared\engine\source\blofeld\cache\cache_file_tag_resource_checksum.cpp
+halo2a_tag_play.exe	tag_subsystem	.rdata	ascii	0x17ed720	0x17ee320	c:\mcc\release\h2a\shared\engine\source\blofeld\cache\cache_file_eslib_codec.cpp
+halo2a_tag_play.exe	tag_subsystem	.rdata	ascii	0x17ed9b0	0x17ee5b0	c:\mcc\release\h2a\shared\engine\source\blofeld\cache\cache_file_xdkcompress_codec.cpp
+halo2a_tag_play.exe	tag_subsystem	.rdata	ascii	0x17edb50	0x17ee750	c:\mcc\release\h2a\shared\engine\source\blofeld\cache\cache_file_lzmalib_codec.cpp
+halo2a_tag_play.exe	tag_subsystem	.rdata	ascii	0x17ee040	0x17eec40	c:\mcc\release\h2a\shared\engine\source\blofeld\cache\cache_file_trans_eslib_codec.cpp
+halo2a_tag_play.exe	tag_subsystem	.rdata	ascii	0x17f2a60	0x17f3660	c:\mcc\release\h2a\shared\engine\source\blofeld\cache\cache_file_io_failure.cpp
+halo2a_tag_play.exe	tag_subsystem	.rdata	ascii	0x17f3300	0x17f3f00	c:\mcc\release\h2a\shared\engine\source\blofeld\cache\cache_file_codec_helpers.cpp
+halo2a_tag_play.exe	tag_subsystem	.rdata	ascii	0x17f3510	0x17f4110	c:\mcc\release\h2a\shared\engine\source\blofeld\cache\cache_file_xor_codec.cpp
+halo2a_tag_play.exe	tag_subsystem	.rdata	ascii	0x17f4f50	0x17f5b50	c:\mcc\release\h2a\shared\engine\source\blofeld\cache\cache_file_codec_transforms.cpp
+halo2a_tag_play.exe	tag_subsystem	.rdata	ascii	0x17f4fd0	0x17f5bd0	c:\mcc\release\h2a\shared\engine\source\blofeld\cache\cache_file_codec_transforms.h
+halo2a_tag_play.exe	assertion_text	.rdata	ascii	0x19e895f	0x19e955f	### ASSERTION FAILED:  at %s,#%d
+halo2a_tag_play.exe	assertion_text	.rdata	ascii	0x19e8988	0x19e9588	### ASSERTION FAILED: at %s,#%d
+halo2a_tag_play.exe	tag_subsystem	.rdata	ascii	0x1a451f0	0x1a45df0	c:\mcc\release\h2a\shared\engine\source\blofeld\scenario\scenario_map_variant_utilities.cpp
+halo2a_tag_play.exe	tool_link	.rdata	ascii	0x1c6de8a	0x1c6ea8a	halo2a_tag_play.exe
+halo2a_tag_test.exe	tag_subsystem	.rdata	ascii	0x18808a0	0x18816a0	c:\mcc\release\h2a\shared\engine\source\blofeld\tag_files\tag_groups_allocation_counters.h
+halo2a_tag_test.exe	tag_subsystem	.rdata	ascii	0x18809c0	0x18817c0	c:\mcc\release\h2a\shared\engine\source\blofeld\scenario\scenario.cpp
+halo2a_tag_test.exe	runtime_command	.rdata	ascii	0x1881b20	0x1882920	scenario_load
+halo2a_tag_test.exe	tag_subsystem	.rdata	ascii	0x1885930	0x1886730	c:\mcc\release\h2a\shared\engine\source\blofeld\tag_files\tag_files.cpp
+halo2a_tag_test.exe	runtime_command	.rdata	ascii	0x1889c30	0x188aa30	game_variant
+halo2a_tag_test.exe	assertion_text	.rdata	ascii	0x1894d18	0x1895b18	### ASSERTION FAILED:
+halo2a_tag_test.exe	tag_subsystem	.rdata	ascii	0x18994e0	0x189a2e0	c:\mcc\release\h2a\shared\engine\source\blofeld\scenario\scenario_zone_resource_set.cpp
+halo2a_tag_test.exe	tag_subsystem	.rdata	ascii	0x189a3b0	0x189b1b0	c:\mcc\release\h2a\shared\engine\source\blofeld\tag_files\tag_groups.cpp
+halo2a_tag_test.exe	runtime_command	.rdata	ascii	0x18ab798	0x18ac598	map_name
+halo2a_tag_test.exe	runtime_command	.rdata	ascii	0x18d1250	0x18d2050	game_start
+halo2a_tag_test.exe	tag_subsystem	.rdata	ascii	0x1902b10	0x1903910	c:\mcc\release\h2a\shared\engine\source\blofeld\scenario\scenario_definitions.h
+halo2a_tag_test.exe	tag_subsystem	.rdata	ascii	0x1906590	0x1907390	c:\mcc\release\h2a\shared\engine\source\blofeld\scenario\scenario_definitions.cpp
+halo2a_tag_test.exe	tag_subsystem	.rdata	ascii	0x19131c0	0x1913fc0	c:\mcc\release\h2a\shared\engine\source\blofeld\scenario\scenario_load_parameters.cpp
+halo2a_tag_test.exe	tag_subsystem	.rdata	ascii	0x1913650	0x1914450	c:\mcc\release\h2a\shared\engine\source\blofeld\scenario\scenario_pvs.cpp
+halo2a_tag_test.exe	tag_subsystem	.rdata	ascii	0x1914050	0x1914e50	c:\mcc\release\h2a\shared\engine\source\blofeld\scenario\scenario_pvs_builder.cpp
+halo2a_tag_test.exe	tag_subsystem	.rdata	ascii	0x1914790	0x1915590	c:\mcc\release\h2a\shared\engine\source\blofeld\scenario\scenario_content_status.cpp
+halo2a_tag_test.exe	tag_subsystem	.rdata	ascii	0x192d6f0	0x192e4f0	c:\mcc\release\h2a\shared\engine\source\blofeld\scenario\scenario_lightmap_definitions.cpp
+halo2a_tag_test.exe	tool_link	.rdata	ascii	0x192f6a0	0x19304a0	scenario_lightmap need to be updated by 'link to scenario lightmap', and try force-xsync with the latest tool.exe
+halo2a_tag_test.exe	tag_subsystem	.rdata	ascii	0x192ffe0	0x1930de0	c:\mcc\release\h2a\shared\engine\source\blofeld\scenario\scenario_trigger_volumes.cpp
+halo2a_tag_test.exe	tag_subsystem	.rdata	ascii	0x1931a20	0x1932820	c:\mcc\release\h2a\shared\engine\source\blofeld\scenario\scenario_zone_resources.cpp
+halo2a_tag_test.exe	runtime_command	.rdata	ascii	0x19328a0	0x19336a0	init.txt
+halo2a_tag_test.exe	tag_subsystem	.rdata	ascii	0x1932f30	0x1933d30	c:\mcc\release\h2a\shared\engine\source\blofeld\scenario\scenario_audibility_builder.cpp
+halo2a_tag_test.exe	tag_subsystem	.rdata	ascii	0x19335f0	0x19343f0	c:\mcc\release\h2a\shared\engine\source\blofeld\scenario\scenario_geometry.cpp
+halo2a_tag_test.exe	tag_subsystem	.rdata	ascii	0x1939e50	0x193ac50	c:\mcc\release\h2a\shared\engine\source\blofeld\scenario\scenario_mostly_guaranteed_allocator.cpp
+halo2a_tag_test.exe	tag_subsystem	.rdata	ascii	0x193a9d0	0x193b7d0	c:\mcc\release\h2a\shared\engine\source\blofeld\scenario\scenario_tree.cpp
+halo2a_tag_test.exe	tag_subsystem	.rdata	ascii	0x193c5c0	0x193d3c0	c:\mcc\release\h2a\shared\engine\source\blofeld\scenario\scenario_zone_set_streaming_cache.cpp
+halo2a_tag_test.exe	tool_link	.rdata	ascii	0x19505f0	0x19513f0	\tool.exe
+halo2a_tag_test.exe	tag_subsystem	.rdata	ascii	0x195ef70	0x195fd70	c:\mcc\release\h2a\shared\engine\source\blofeld\tag_files\tag_groups_sync.cpp
+halo2a_tag_test.exe	tool_command	.rdata	ascii	0x1992228	0x1993028	net_build_map_variant
+halo2a_tag_test.exe	tag_subsystem	.rdata	ascii	0x19a03d0	0x19a11d0	c:\mcc\release\h2a\shared\engine\source\blofeld\scenario\scenario_map_variant.cpp
+halo2a_tag_test.exe	tag_subsystem	.rdata	ascii	0x19a9fa0	0x19aada0	c:\mcc\release\h2a\shared\engine\source\blofeld\cache\cache_files.cpp
+halo2a_tag_test.exe	tag_subsystem	.rdata	ascii	0x19ef090	0x19efe90	c:\mcc\release\h2a\shared\engine\source\blofeld\scenario\scenario_interpolators.cpp
+halo2a_tag_test.exe	tag_subsystem	.rdata	ascii	0x19f5c40	0x19f6a40	c:\mcc\release\h2a\shared\engine\source\blofeld\scenario\scenario_resource_definitions.cpp
+halo2a_tag_test.exe	tag_subsystem	.rdata	ascii	0x1a08670	0x1a09470	c:\mcc\release\h2a\shared\engine\source\blofeld\cache\cache_file_builder_tag_resource_manager.cpp
+halo2a_tag_test.exe	tag_subsystem	.rdata	ascii	0x1a0bb60	0x1a0c960	c:\mcc\release\h2a\shared\engine\source\blofeld\cache\cache_file_builder.h
+halo2a_tag_test.exe	tag_subsystem	.rdata	ascii	0x1a0c450	0x1a0d250	c:\mcc\release\h2a\shared\engine\source\blofeld\cache\cache_file_builder_sharing_optimizer.cpp
+halo2a_tag_test.exe	tag_subsystem	.rdata	ascii	0x1a1d340	0x1a1e140	c:\mcc\release\h2a\shared\engine\source\blofeld\tag_files\tag_dependency_definitions.cpp
+halo2a_tag_test.exe	tag_subsystem	.rdata	ascii	0x1a1e1a0	0x1a1efa0	c:\mcc\release\h2a\shared\engine\source\blofeld\cache\cache_file_tag_package_definitions.cpp
+halo2a_tag_test.exe	tag_subsystem	.rdata	ascii	0x1a27e20	0x1a28c20	c:\mcc\release\h2a\shared\engine\source\blofeld\cache\cache_file_builder.cpp
+halo2a_tag_test.exe	tag_subsystem	.rdata	ascii	0x1a28b60	0x1a29960	c:\mcc\release\h2a\shared\engine\source\blofeld\tag_files\tag_file_index.cpp
+halo2a_tag_test.exe	tag_subsystem	.rdata	ascii	0x1a298b0	0x1a2a6b0	c:\mcc\release\h2a\shared\engine\source\blofeld\cache\cache_file_tag_api_interop.cpp
+halo2a_tag_test.exe	tag_subsystem	.rdata	ascii	0x1a386a0	0x1a394a0	c:\mcc\release\h2a\shared\engine\source\blofeld\scenario\scenario_soft_ceilings.cpp
+halo2a_tag_test.exe	tag_subsystem	.rdata	ascii	0x1a54440	0x1a55240	c:\mcc\release\h2a\shared\engine\source\blofeld\scenario\scenario_object_definitions.cpp
+halo2a_tag_test.exe	tag_subsystem	.rdata	ascii	0x1a5e400	0x1a5f200	c:\mcc\release\h2a\shared\engine\source\blofeld\scenario\scenario_dumplings.cpp
+halo2a_tag_test.exe	tag_subsystem	.rdata	ascii	0x1a5e780	0x1a5f580	c:\mcc\release\h2a\shared\engine\source\blofeld\scenario\scenario_cubemap_definitions.cpp
+halo2a_tag_test.exe	tag_subsystem	.rdata	ascii	0x1a5edd0	0x1a5fbd0	c:\mcc\release\h2a\shared\engine\source\blofeld\scenario\scenario_decorator_definitions.cpp
+halo2a_tag_test.exe	tag_subsystem	.rdata	ascii	0x1a5fe30	0x1a60c30	c:\mcc\release\h2a\shared\engine\source\blofeld\scenario\scenario_designer_zones_definitions.cpp
+halo2a_tag_test.exe	tag_subsystem	.rdata	ascii	0x1a60ac0	0x1a618c0	c:\mcc\release\h2a\shared\engine\source\blofeld\scenario\scenario_named_location_volumes.cpp
+halo2a_tag_test.exe	tag_subsystem	.rdata	ascii	0x1a60d80	0x1a61b80	c:\mcc\release\h2a\shared\engine\source\blofeld\scenario\scenario_zone_debugger_definitions.cpp
+halo2a_tag_test.exe	tag_subsystem	.rdata	ascii	0x1a63630	0x1a64430	c:\mcc\release\h2a\shared\engine\source\blofeld\scenario\scenario_map_variant_definitions.cpp
+halo2a_tag_test.exe	tag_subsystem	.rdata	ascii	0x1a67e50	0x1a68c50	c:\mcc\release\h2a\shared\engine\source\blofeld\scenario\scenario_sky.cpp
+halo2a_tag_test.exe	tag_subsystem	.rdata	ascii	0x1a6a280	0x1a6b080	c:\mcc\release\h2a\shared\engine\source\blofeld\scenario\scenario_kill_trigger_volumes.cpp
+halo2a_tag_test.exe	tag_subsystem	.rdata	ascii	0x1a75530	0x1a76330	c:\mcc\release\h2a\shared\engine\source\blofeld\cache\cache_files_windows.cpp
+halo2a_tag_test.exe	tag_subsystem	.rdata	ascii	0x1a8ce50	0x1a8dc50	c:\mcc\release\h2a\shared\engine\source\blofeld\cache\cache_file_builder_caching.cpp
+halo2a_tag_test.exe	tag_subsystem	.rdata	ascii	0x1a92470	0x1a93270	c:\mcc\release\h2a\shared\engine\source\blofeld\scenario\scenario_map_variant.h
+halo2a_tag_test.exe	tag_subsystem	.rdata	ascii	0x1a93bc0	0x1a949c0	c:\mcc\release\h2a\shared\engine\source\blofeld\scenario\scenario_zone_resource_attachment.cpp
+halo2a_tag_test.exe	tag_subsystem	.rdata	ascii	0x1a94830	0x1a95630	c:\mcc\release\h2a\shared\engine\source\blofeld\scenario\scenario_zone_set_multi_bsp.cpp
+halo2a_tag_test.exe	tag_subsystem	.rdata	ascii	0x1aa0b40	0x1aa1940	c:\mcc\release\h2a\shared\engine\source\blofeld\scenario\scenario_merger.cpp
+halo2a_tag_test.exe	tool_command	.rdata	ascii	0x1aaea58	0x1aaf858	tag_build_cache
+halo2a_tag_test.exe	tag_subsystem	.rdata	ascii	0x1aafe30	0x1ab0c30	c:\mcc\release\h2a\shared\engine\source\blofeld\tag_files\tag_file_layout_persist.cpp
+halo2a_tag_test.exe	tag_subsystem	.rdata	ascii	0x1ac62f0	0x1ac70f0	c:\mcc\release\h2a\shared\engine\source\blofeld\cache\cache_file_builder_reports.cpp
+halo2a_tag_test.exe	tool_command	.rdata	ascii	0x1ad0048	0x1ad0e48	ai_verify_tags
+halo2a_tag_test.exe	tag_subsystem	.rdata	ascii	0x1adc360	0x1add160	c:\mcc\release\h2a\shared\engine\source\blofeld\scenario\scenario_map_variant_blf.cpp
+halo2a_tag_test.exe	tag_subsystem	.rdata	ascii	0x1afc5f0	0x1afd3f0	c:\mcc\release\h2a\shared\engine\source\blofeld\tag_files\tag_files_sync_pc.cpp
+halo2a_tag_test.exe	tag_subsystem	.rdata	ascii	0x1b0aa80	0x1b0b880	c:\mcc\release\h2a\shared\engine\source\blofeld\cache\cache_file_builder_budgeting.cpp
+halo2a_tag_test.exe	tag_subsystem	.rdata	ascii	0x1b0aae0	0x1b0b8e0	c:\mcc\release\h2a\shared\engine\source\blofeld\tag_files\tag_file_index_builders.cpp
+halo2a_tag_test.exe	tag_subsystem	.rdata	ascii	0x1b0d920	0x1b0e720	c:\mcc\release\h2a\shared\engine\source\blofeld\tag_files\tag_file_interface.cpp
+halo2a_tag_test.exe	tag_subsystem	.rdata	ascii	0x1b0efb0	0x1b0fdb0	c:\mcc\release\h2a\shared\engine\source\blofeld\cache\cache_file_builder_output.cpp
+halo2a_tag_test.exe	tag_subsystem	.rdata	ascii	0x1b0f950	0x1b10750	c:\mcc\release\h2a\shared\engine\source\blofeld\cache\cache_file_tag_builder_copy.h
+halo2a_tag_test.exe	tag_subsystem	.rdata	ascii	0x1b0fa40	0x1b10840	c:\mcc\release\h2a\shared\engine\source\blofeld\cache\cache_file_builder_stream.cpp
+halo2a_tag_test.exe	tag_subsystem	.rdata	ascii	0x1b23ff0	0x1b24df0	c:\mcc\release\h2a\shared\engine\source\blofeld\tag_files\tag_file_remote_backend.cpp
+halo2a_tag_test.exe	tag_subsystem	.rdata	ascii	0x1b2dd80	0x1b2eb80	c:\mcc\release\h2a\shared\engine\source\blofeld\scenario\scenario_map_variant_action.cpp
+halo2a_tag_test.exe	tag_subsystem	.rdata	ascii	0x1b35230	0x1b36030	c:\mcc\release\h2a\shared\engine\source\blofeld\tag_files\tag_dependency_index.cpp
+halo2a_tag_test.exe	tag_subsystem	.rdata	ascii	0x1b357c0	0x1b365c0	c:\mcc\release\h2a\shared\engine\source\blofeld\tag_files\tag_file_load_predictor_windows.cpp
+halo2a_tag_test.exe	tag_subsystem	.rdata	ascii	0x1b359b0	0x1b367b0	c:\mcc\release\h2a\shared\engine\source\blofeld\cache\cache_file_bulk_reader.cpp
+halo2a_tag_test.exe	tag_subsystem	.rdata	ascii	0x1b37520	0x1b38320	c:\mcc\release\h2a\shared\engine\source\blofeld\tag_files\tag_file_backend_resource_manager.cpp
+halo2a_tag_test.exe	tag_subsystem	.rdata	ascii	0x1b38a80	0x1b39880	c:\mcc\release\h2a\shared\engine\source\blofeld\tag_files\tag_file_group_instance_cache.cpp
+halo2a_tag_test.exe	runtime_command	.rdata	ascii	0x1b39780	0x1b3a580	debug_menu_init.txt
+halo2a_tag_test.exe	tag_subsystem	.rdata	ascii	0x1b39890	0x1b3a690	c:\mcc\release\h2a\shared\engine\source\blofeld\scenario\scenario_placement.cpp
+halo2a_tag_test.exe	tag_subsystem	.rdata	ascii	0x1b39cb0	0x1b3aab0	c:\mcc\release\h2a\shared\engine\source\blofeld\cache\cache_file_codec_work.cpp
+halo2a_tag_test.exe	tag_subsystem	.rdata	ascii	0x1b3a9a0	0x1b3b7a0	c:\mcc\release\h2a\shared\engine\source\blofeld\cache\cache_file_uncompressed_codec.cpp
+halo2a_tag_test.exe	tag_subsystem	.rdata	ascii	0x1b3aac0	0x1b3b8c0	c:\mcc\release\h2a\shared\engine\source\blofeld\cache\cache_file_codec_helpers.h
+halo2a_tag_test.exe	tag_subsystem	.rdata	ascii	0x1b45070	0x1b45e70	c:\mcc\release\h2a\shared\engine\source\blofeld\cache\cache_file_eslib_codec.cpp
+halo2a_tag_test.exe	tag_subsystem	.rdata	ascii	0x1b45560	0x1b46360	c:\mcc\release\h2a\shared\engine\source\blofeld\cache\cache_file_trans_eslib_codec.cpp
+halo2a_tag_test.exe	tag_subsystem	.rdata	ascii	0x1b45c40	0x1b46a40	c:\mcc\release\h2a\shared\engine\source\blofeld\cache\cache_file_xdkcompress_codec.cpp
+halo2a_tag_test.exe	tag_subsystem	.rdata	ascii	0x1b46010	0x1b46e10	c:\mcc\release\h2a\shared\engine\source\blofeld\cache\cache_file_lzmalib_codec.cpp
+halo2a_tag_test.exe	tag_subsystem	.rdata	ascii	0x1b466d0	0x1b474d0	c:\mcc\release\h2a\shared\engine\source\blofeld\cache\cache_file_tag_resource_checksum.cpp
+halo2a_tag_test.exe	tag_subsystem	.rdata	ascii	0x1b470b0	0x1b47eb0	c:\mcc\release\h2a\shared\engine\source\blofeld\cache\cache_file_builder_output_persist_streams.cpp
+halo2a_tag_test.exe	tag_subsystem	.rdata	ascii	0x1b4a290	0x1b4b090	c:\mcc\release\h2a\shared\engine\source\blofeld\cache\cache_file_io_failure.cpp
+halo2a_tag_test.exe	tag_subsystem	.rdata	ascii	0x1b4da20	0x1b4e820	c:\mcc\release\h2a\shared\engine\source\blofeld\cache\cache_file_xor_codec.cpp
+halo2a_tag_test.exe	tag_subsystem	.rdata	ascii	0x1b4de00	0x1b4ec00	c:\mcc\release\h2a\shared\engine\source\blofeld\cache\cache_file_codec_helpers.cpp
+halo2a_tag_test.exe	tag_subsystem	.rdata	ascii	0x1b4f510	0x1b50310	c:\mcc\release\h2a\shared\engine\source\blofeld\cache\cache_file_codec_transforms.h
+halo2a_tag_test.exe	tag_subsystem	.rdata	ascii	0x1b4f650	0x1b50450	c:\mcc\release\h2a\shared\engine\source\blofeld\cache\cache_file_codec_transforms.cpp
+halo2a_tag_test.exe	assertion_text	.rdata	ascii	0x1e9abe8	0x1e9b9e8	### ASSERTION FAILED: at %s,#%d
+halo2a_tag_test.exe	assertion_text	.rdata	ascii	0x1e9ac0f	0x1e9ba0f	### ASSERTION FAILED:  at %s,#%d
+halo2a_tag_test.exe	tag_subsystem	.rdata	ascii	0x1f099b0	0x1f0a7b0	c:\mcc\release\h2a\shared\engine\source\blofeld\scenario\scenario_map_variant_utilities.cpp
+halo2a_tag_test.exe	assertion_text	.rdata	ascii	0x1f1c470	0x1f1d270	assertion failed: ctx->cipher->block_size == 1 || ctx->cipher->block_size == 8 || ctx->cipher->block_size == 16
+halo2a_tag_test.exe	assertion_text	.rdata	ascii	0x1f1c4e0	0x1f1d2e0	assertion failed: EVP_CIPHER_CTX_iv_length(ctx) <= (int)sizeof(ctx->iv)
+halo2a_tag_test.exe	assertion_text	.rdata	ascii	0x1f1c528	0x1f1d328	assertion failed: bl <= (int)sizeof(ctx->buf)
+halo2a_tag_test.exe	assertion_text	.rdata	ascii	0x1f1c558	0x1f1d358	assertion failed: b <= sizeof(ctx->buf)
+halo2a_tag_test.exe	assertion_text	.rdata	ascii	0x1f1c580	0x1f1d380	assertion failed: b <= sizeof(ctx->final)
+halo2a_tag_test.exe	assertion_text	.rdata	ascii	0x1f1d420	0x1f1e220	assertion failed: l <= sizeof(c->iv)
+halo2a_tag_test.exe	assertion_text	.rdata	ascii	0x1f1d448	0x1f1e248	assertion failed: j <= sizeof(c->iv)
+halo2a_tag_test.exe	assertion_text	.rdata	ascii	0x1f48068	0x1f48e68	assertion failed: ctx->digest->md_size <= EVP_MAX_MD_SIZE
+halo2a_tag_test.exe	assertion_text	.rdata	ascii	0x1f486e0	0x1f494e0	assertion failed: keylen <= sizeof(key)
+halo2a_tag_test.exe	assertion_text	.rdata	ascii	0x1f54a40	0x1f55840	assertion failed: EVP_CIPHER_key_length(cipher) <= (int)sizeof(md_tmp)
+halo2a_tag_test.exe	assertion_text	.rdata	ascii	0x1f54a88	0x1f55888	assertion failed: EVP_CIPHER_iv_length(cipher) <= 16
+halo2a_tag_test.exe	assertion_text	.rdata	ascii	0x1f55bd0	0x1f569d0	assertion failed: l <= sizeof(iv)
+halo2a_tag_test.exe	assertion_text	.rdata	ascii	0x1f80838	0x1f81638	assertion failed: nkey <= EVP_MAX_KEY_LENGTH
+halo2a_tag_test.exe	assertion_text	.rdata	ascii	0x1f80868	0x1f81668	assertion failed: niv <= EVP_MAX_IV_LENGTH
+halo2a_tag_test.exe	assertion_text	.rdata	ascii	0x1f80a58	0x1f81858	assertion failed: ctx->length <= (int)sizeof(ctx->enc_data)
+halo2a_tag_test.exe	assertion_text	.rdata	ascii	0x1f80c08	0x1f81a08	assertion failed: ctx->buf_len >= ctx->buf_off
+halo2a_tag_test.exe	assertion_text	.rdata	ascii	0x1f80c38	0x1f81a38	assertion failed: ctx->buf_off + i < (int)sizeof(ctx->buf)
+halo2a_tag_test.exe	assertion_text	.rdata	ascii	0x1f80c78	0x1f81a78	assertion failed: ctx->buf_off < (int)sizeof(ctx->buf)
+halo2a_tag_test.exe	assertion_text	.rdata	ascii	0x1f80cb0	0x1f81ab0	assertion failed: ctx->buf_len <= (int)sizeof(ctx->buf)
+halo2a_tag_test.exe	assertion_text	.rdata	ascii	0x1f80ce8	0x1f81ae8	assertion failed: i <= n
+halo2a_tag_test.exe	assertion_text	.rdata	ascii	0x1f80d08	0x1f81b08	assertion failed: ctx->buf_off <= (int)sizeof(ctx->buf)
+halo2a_tag_test.exe	assertion_text	.rdata	ascii	0x1f80d40	0x1f81b40	assertion failed: ctx->tmp_len <= 3
+halo2a_tag_test.exe	tool_link	.rdata	ascii	0x21dc02a	0x21dce2a	halo2a_tag_test.exe
+sapien.exe	tag_subsystem	.rdata	ascii	0x1a59af0	0x1a5aef0	c:\mcc\release\h2a\shared\engine\source\blofeld\sapien\scenariolayereditingmessagehandlers.cpp
+sapien.exe	tag_subsystem	.rdata	ascii	0x1a59fc0	0x1a5b3c0	c:\mcc\release\h2a\shared\engine\source\blofeld\sapien\scenariolayertreeview.cpp
+sapien.exe	tag_subsystem	.rdata	ascii	0x1a5ccd0	0x1a5e0d0	c:\mcc\release\h2a\shared\engine\source\blofeld\scenario\scenario_definitions.h
+sapien.exe	tag_subsystem	.rdata	ascii	0x1a74180	0x1a75580	c:\mcc\release\h2a\shared\engine\source\blofeld\sapien\scenario_object_node_information_factory.cpp
+sapien.exe	tag_subsystem	.rdata	ascii	0x1a75750	0x1a76b50	c:\mcc\release\h2a\shared\engine\source\blofeld\sapien\scenario_block_field_extractor.cpp
+sapien.exe	tag_subsystem	.rdata	ascii	0x1a75d60	0x1a77160	c:\mcc\release\h2a\shared\engine\source\blofeld\sapien\scenario_object_collection.cpp
+sapien.exe	tag_subsystem	.rdata	ascii	0x1a79860	0x1a7ac60	c:\mcc\release\h2a\shared\engine\source\blofeld\scenario\scenario_tree.h
+sapien.exe	tag_subsystem	.rdata	ascii	0x1a7fd20	0x1a81120	c:\mcc\release\h2a\shared\engine\source\blofeld\sapien\scenario_type_list_dlg.cpp
+sapien.exe	tag_subsystem	.rdata	ascii	0x1a87050	0x1a88450	c:\mcc\release\h2a\shared\engine\source\blofeld\sapien\scenario_source_control_sync.cpp
+sapien.exe	tag_subsystem	.rdata	ascii	0x1b0c7f0	0x1b0dbf0	c:\mcc\release\h2a\shared\engine\source\blofeld\tag_files\tag_groups.cpp
+sapien.exe	tag_subsystem	.rdata	ascii	0x1b18440	0x1b19840	c:\mcc\release\h2a\shared\engine\source\blofeld\tag_files\tag_files.cpp
+sapien.exe	runtime_command	.rdata	ascii	0x1b1ef50	0x1b20350	game_variant
+sapien.exe	tag_subsystem	.rdata	ascii	0x1b22d90	0x1b24190	c:\mcc\release\h2a\shared\engine\source\blofeld\tag_files\tag_groups_allocation_counters.h
+sapien.exe	tag_subsystem	.rdata	ascii	0x1b22eb0	0x1b242b0	c:\mcc\release\h2a\shared\engine\source\blofeld\scenario\scenario.cpp
+sapien.exe	runtime_command	.rdata	ascii	0x1b23ff0	0x1b253f0	scenario_load
+sapien.exe	tag_subsystem	.rdata	ascii	0x1b39660	0x1b3aa60	c:\mcc\release\h2a\shared\engine\source\blofeld\scenario\scenario_tree.cpp
+sapien.exe	runtime_command	.rdata	ascii	0x1b3f5a8	0x1b409a8	map_name
+sapien.exe	runtime_command	.rdata	ascii	0x1b65018	0x1b66418	game_start
+sapien.exe	tag_subsystem	.rdata	ascii	0x1b9ddc0	0x1b9f1c0	c:\mcc\release\h2a\shared\engine\source\blofeld\scenario\scenario_definitions.cpp
+sapien.exe	tag_subsystem	.rdata	ascii	0x1bb2ff0	0x1bb43f0	c:\mcc\release\h2a\shared\engine\source\blofeld\scenario\scenario_trigger_volumes.cpp
+sapien.exe	tag_subsystem	.rdata	ascii	0x1bb4730	0x1bb5b30	c:\mcc\release\h2a\shared\engine\source\blofeld\scenario\scenario_dumplings.cpp
+sapien.exe	tag_subsystem	.rdata	ascii	0x1bb4a90	0x1bb5e90	c:\mcc\release\h2a\shared\engine\source\blofeld\scenario\scenario_named_location_volumes.cpp
+sapien.exe	runtime_command	.rdata	ascii	0x1bb4f90	0x1bb6390	init.txt
+sapien.exe	tag_subsystem	.rdata	ascii	0x1bb87e0	0x1bb9be0	c:\mcc\release\h2a\shared\engine\source\blofeld\scenario\scenario_decorator_definitions.cpp
+sapien.exe	assertion_text	.rdata	ascii	0x1bb9968	0x1bbad68	### ASSERTION FAILED:
+sapien.exe	tag_subsystem	.rdata	ascii	0x1bc5040	0x1bc6440	c:\mcc\release\h2a\shared\engine\source\blofeld\scenario\scenario_resource_definitions.cpp
+sapien.exe	tag_subsystem	.rdata	ascii	0x1bc5ee0	0x1bc72e0	c:\mcc\release\h2a\shared\engine\source\blofeld\scenario\scenario_pvs_builder.cpp
+sapien.exe	tag_subsystem	.rdata	ascii	0x1bc7990	0x1bc8d90	c:\mcc\release\h2a\shared\engine\source\blofeld\scenario\scenario_scripting.cpp
+sapien.exe	tag_subsystem	.rdata	ascii	0x1bc8e60	0x1bca260	c:\mcc\release\h2a\shared\engine\source\blofeld\scenario\scenario_cubemap_definitions.cpp
+sapien.exe	tag_subsystem	.rdata	ascii	0x1bca3f0	0x1bcb7f0	c:\mcc\release\h2a\shared\engine\source\blofeld\scenario\scenario_object_definitions.cpp
+sapien.exe	tag_subsystem	.rdata	ascii	0x1bd8ae0	0x1bd9ee0	c:\mcc\release\h2a\shared\engine\source\blofeld\scenario\scenario_designer_zones_definitions.cpp
+sapien.exe	tag_subsystem	.rdata	ascii	0x1bd9880	0x1bdac80	c:\mcc\release\h2a\shared\engine\source\blofeld\scenario\scenario_zone_debugger_definitions.cpp
+sapien.exe	tag_subsystem	.rdata	ascii	0x1c59fe0	0x1c5b3e0	c:\mcc\release\h2a\shared\engine\source\blofeld\scenario\scenario_lightmap_definitions.cpp
+sapien.exe	tool_link	.rdata	ascii	0x1c5bf10	0x1c5d310	scenario_lightmap need to be updated by 'link to scenario lightmap', and try force-xsync with the latest tool.exe
+sapien.exe	tag_subsystem	.rdata	ascii	0x1c63230	0x1c64630	c:\mcc\release\h2a\shared\engine\source\blofeld\scenario\scenario_interpolators.cpp
+sapien.exe	tag_subsystem	.rdata	ascii	0x1c6d560	0x1c6e960	c:\mcc\release\h2a\shared\engine\source\blofeld\cache\cache_file_builder_tag_resource_manager.cpp
+sapien.exe	tag_subsystem	.rdata	ascii	0x1c70a80	0x1c71e80	c:\mcc\release\h2a\shared\engine\source\blofeld\cache\cache_file_builder.h
+sapien.exe	tag_subsystem	.rdata	ascii	0x1c71450	0x1c72850	c:\mcc\release\h2a\shared\engine\source\blofeld\cache\cache_file_builder_sharing_optimizer.cpp
+sapien.exe	tag_subsystem	.rdata	ascii	0x1c7eaf0	0x1c7fef0	c:\mcc\release\h2a\shared\engine\source\blofeld\tag_files\tag_dependency_definitions.cpp
+sapien.exe	tag_subsystem	.rdata	ascii	0x1c7ec60	0x1c80060	c:\mcc\release\h2a\shared\engine\source\blofeld\scenario\scenario_zone_set_streaming_cache.cpp
+sapien.exe	tag_subsystem	.rdata	ascii	0x1c80e40	0x1c82240	c:\mcc\release\h2a\shared\engine\source\blofeld\cache\cache_file_tag_package_definitions.cpp
+sapien.exe	tag_subsystem	.rdata	ascii	0x1c87f60	0x1c89360	c:\mcc\release\h2a\shared\engine\source\blofeld\tag_files\tag_groups_sync.cpp
+sapien.exe	tag_subsystem	.rdata	ascii	0x1c8bfa0	0x1c8d3a0	c:\mcc\release\h2a\shared\engine\source\blofeld\cache\cache_file_builder.cpp
+sapien.exe	tag_subsystem	.rdata	ascii	0x1c8ccc0	0x1c8e0c0	c:\mcc\release\h2a\shared\engine\source\blofeld\tag_files\tag_file_index.cpp
+sapien.exe	tool_link	.rdata	ascii	0x1c90aa0	0x1c91ea0	\tool.exe
+sapien.exe	tool_command	.rdata	ascii	0x1cc0bb8	0x1cc1fb8	net_build_map_variant
+sapien.exe	tag_subsystem	.rdata	ascii	0x1ccebf0	0x1ccfff0	c:\mcc\release\h2a\shared\engine\source\blofeld\scenario\scenario_map_variant.cpp
+sapien.exe	tag_subsystem	.rdata	ascii	0x1cd6b70	0x1cd7f70	c:\mcc\release\h2a\shared\engine\source\blofeld\cache\cache_files.cpp
+sapien.exe	tag_subsystem	.rdata	ascii	0x1ce2ba0	0x1ce3fa0	c:\mcc\release\h2a\shared\engine\source\blofeld\scenario\scenario_zone_resource_set.cpp
+sapien.exe	tag_subsystem	.rdata	ascii	0x1ce3610	0x1ce4a10	c:\mcc\release\h2a\shared\engine\source\blofeld\scenario\scenario_load_parameters.cpp
+sapien.exe	tag_subsystem	.rdata	ascii	0x1ce3a90	0x1ce4e90	c:\mcc\release\h2a\shared\engine\source\blofeld\scenario\scenario_pvs.cpp
+sapien.exe	tag_subsystem	.rdata	ascii	0x1ce42b0	0x1ce56b0	c:\mcc\release\h2a\shared\engine\source\blofeld\scenario\scenario_content_status.cpp
+sapien.exe	tag_subsystem	.rdata	ascii	0x1ce80e0	0x1ce94e0	c:\mcc\release\h2a\shared\engine\source\blofeld\scenario\scenario_zone_resources.cpp
+sapien.exe	tag_subsystem	.rdata	ascii	0x1ce8f30	0x1cea330	c:\mcc\release\h2a\shared\engine\source\blofeld\scenario\scenario_audibility_builder.cpp
+sapien.exe	tag_subsystem	.rdata	ascii	0x1ce95d0	0x1cea9d0	c:\mcc\release\h2a\shared\engine\source\blofeld\scenario\scenario_geometry.cpp
+sapien.exe	tag_subsystem	.rdata	ascii	0x1ce9800	0x1ceac00	c:\mcc\release\h2a\shared\engine\source\blofeld\scenario\scenario_mostly_guaranteed_allocator.cpp
+sapien.exe	tag_subsystem	.rdata	ascii	0x1cf4890	0x1cf5c90	c:\mcc\release\h2a\shared\engine\source\blofeld\scenario\scenario_map_variant.h
+sapien.exe	tag_subsystem	.rdata	ascii	0x1d19e70	0x1d1b270	c:\mcc\release\h2a\shared\engine\source\blofeld\scenario\scenario_merger.cpp
+sapien.exe	tag_subsystem	.rdata	ascii	0x1d1fb20	0x1d20f20	c:\mcc\release\h2a\shared\engine\source\blofeld\scenario\scenario_map_variant_definitions.cpp
+sapien.exe	tag_subsystem	.rdata	ascii	0x1d21f40	0x1d23340	c:\mcc\release\h2a\shared\engine\source\blofeld\scenario\scenario_soft_ceilings.cpp
+sapien.exe	tag_subsystem	.rdata	ascii	0x1d28320	0x1d29720	c:\mcc\release\h2a\shared\engine\source\blofeld\scenario\scenario_sky.cpp
+sapien.exe	tag_subsystem	.rdata	ascii	0x1d28be0	0x1d29fe0	c:\mcc\release\h2a\shared\engine\source\blofeld\scenario\scenario_kill_trigger_volumes.cpp
+sapien.exe	tag_subsystem	.rdata	ascii	0x1d2f3d0	0x1d307d0	c:\mcc\release\h2a\shared\engine\source\blofeld\cache\cache_files_windows.cpp
+sapien.exe	tag_subsystem	.rdata	ascii	0x1d44040	0x1d45440	c:\mcc\release\h2a\shared\engine\source\blofeld\cache\cache_file_builder_caching.cpp
+sapien.exe	tag_subsystem	.rdata	ascii	0x1d47be0	0x1d48fe0	c:\mcc\release\h2a\shared\engine\source\blofeld\tag_files\tag_files_sync_pc.cpp
+sapien.exe	tag_subsystem	.rdata	ascii	0x1d49180	0x1d4a580	c:\mcc\release\h2a\shared\engine\source\blofeld\cache\cache_file_tag_api_interop.cpp
+sapien.exe	tag_subsystem	.rdata	ascii	0x1d644b0	0x1d658b0	c:\mcc\release\h2a\shared\engine\source\blofeld\scenario\scenario_placement.cpp
+sapien.exe	tag_subsystem	.rdata	ascii	0x1d75020	0x1d76420	c:\mcc\release\h2a\shared\engine\source\blofeld\cache\cache_file_tag_builder_copy.h
+sapien.exe	tag_subsystem	.rdata	ascii	0x1d75110	0x1d76510	c:\mcc\release\h2a\shared\engine\source\blofeld\cache\cache_file_builder_stream.cpp
+sapien.exe	tag_subsystem	.rdata	ascii	0x1d82850	0x1d83c50	c:\mcc\release\h2a\shared\engine\source\blofeld\cache\cache_file_builder_budgeting.cpp
+sapien.exe	tag_subsystem	.rdata	ascii	0x1d82a10	0x1d83e10	c:\mcc\release\h2a\shared\engine\source\blofeld\tag_files\tag_file_index_builders.cpp
+sapien.exe	tag_subsystem	.rdata	ascii	0x1d86ae0	0x1d87ee0	c:\mcc\release\h2a\shared\engine\source\blofeld\tag_files\tag_file_interface.cpp
+sapien.exe	tag_subsystem	.rdata	ascii	0x1d88190	0x1d89590	c:\mcc\release\h2a\shared\engine\source\blofeld\cache\cache_file_builder_output.cpp
+sapien.exe	tag_subsystem	.rdata	ascii	0x1d88bd0	0x1d89fd0	c:\mcc\release\h2a\shared\engine\source\blofeld\cache\cache_file_builder_reports.cpp
+sapien.exe	tool_command	.rdata	ascii	0x1d8e168	0x1d8f568	tag_build_cache
+sapien.exe	tag_subsystem	.rdata	ascii	0x1d8f540	0x1d90940	c:\mcc\release\h2a\shared\engine\source\blofeld\tag_files\tag_file_layout_persist.cpp
+sapien.exe	tool_command	.rdata	ascii	0x1d9a378	0x1d9b778	ai_verify_tags
+sapien.exe	tag_subsystem	.rdata	ascii	0x1da5220	0x1da6620	c:\mcc\release\h2a\shared\engine\source\blofeld\scenario\scenario_map_variant_blf.cpp
+sapien.exe	tag_subsystem	.rdata	ascii	0x1db1590	0x1db2990	c:\mcc\release\h2a\shared\engine\source\blofeld\scenario\scenario_zone_resource_attachment.cpp
+sapien.exe	tag_subsystem	.rdata	ascii	0x1db1670	0x1db2a70	c:\mcc\release\h2a\shared\engine\source\blofeld\scenario\scenario_zone_set_multi_bsp.cpp
+sapien.exe	tag_subsystem	.rdata	ascii	0x1db3500	0x1db4900	c:\mcc\release\h2a\shared\engine\source\blofeld\scenario\scenario_map_variant_action.cpp
+sapien.exe	tag_subsystem	.rdata	ascii	0x1dc2720	0x1dc3b20	c:\mcc\release\h2a\shared\engine\source\blofeld\tag_files\tag_file_remote_backend.cpp
+sapien.exe	runtime_command	.rdata	ascii	0x1dc54d0	0x1dc68d0	debug_menu_init.txt
+sapien.exe	tag_subsystem	.rdata	ascii	0x1dce440	0x1dcf840	c:\mcc\release\h2a\shared\engine\source\blofeld\cache\cache_file_eslib_codec.cpp
+sapien.exe	tag_subsystem	.rdata	ascii	0x1dce6b0	0x1dcfab0	c:\mcc\release\h2a\shared\engine\source\blofeld\cache\cache_file_codec_helpers.h
+sapien.exe	tag_subsystem	.rdata	ascii	0x1dcea70	0x1dcfe70	c:\mcc\release\h2a\shared\engine\source\blofeld\cache\cache_file_trans_eslib_codec.cpp
+sapien.exe	tag_subsystem	.rdata	ascii	0x1dcf150	0x1dd0550	c:\mcc\release\h2a\shared\engine\source\blofeld\cache\cache_file_xdkcompress_codec.cpp
+sapien.exe	tag_subsystem	.rdata	ascii	0x1dcf520	0x1dd0920	c:\mcc\release\h2a\shared\engine\source\blofeld\cache\cache_file_lzmalib_codec.cpp
+sapien.exe	tag_subsystem	.rdata	ascii	0x1dcfbe0	0x1dd0fe0	c:\mcc\release\h2a\shared\engine\source\blofeld\cache\cache_file_tag_resource_checksum.cpp
+sapien.exe	tag_subsystem	.rdata	ascii	0x1dd05c0	0x1dd19c0	c:\mcc\release\h2a\shared\engine\source\blofeld\cache\cache_file_builder_output_persist_streams.cpp
+sapien.exe	tag_subsystem	.rdata	ascii	0x1dd3730	0x1dd4b30	c:\mcc\release\h2a\shared\engine\source\blofeld\tag_files\tag_dependency_index.cpp
+sapien.exe	tag_subsystem	.rdata	ascii	0x1dd3c70	0x1dd5070	c:\mcc\release\h2a\shared\engine\source\blofeld\tag_files\tag_file_load_predictor_windows.cpp
+sapien.exe	tag_subsystem	.rdata	ascii	0x1dd3e60	0x1dd5260	c:\mcc\release\h2a\shared\engine\source\blofeld\cache\cache_file_bulk_reader.cpp
+sapien.exe	tag_subsystem	.rdata	ascii	0x1dd59c0	0x1dd6dc0	c:\mcc\release\h2a\shared\engine\source\blofeld\tag_files\tag_file_backend_resource_manager.cpp
+sapien.exe	tag_subsystem	.rdata	ascii	0x1dd6f20	0x1dd8320	c:\mcc\release\h2a\shared\engine\source\blofeld\tag_files\tag_file_group_instance_cache.cpp
+sapien.exe	tag_subsystem	.rdata	ascii	0x1dd7d00	0x1dd9100	c:\mcc\release\h2a\shared\engine\source\blofeld\cache\cache_file_codec_work.cpp
+sapien.exe	tag_subsystem	.rdata	ascii	0x1dd89f0	0x1dd9df0	c:\mcc\release\h2a\shared\engine\source\blofeld\cache\cache_file_uncompressed_codec.cpp
+sapien.exe	tag_subsystem	.rdata	ascii	0x1ddd190	0x1dde590	c:\mcc\release\h2a\shared\engine\source\blofeld\cache\cache_file_io_failure.cpp
+sapien.exe	tag_subsystem	.rdata	ascii	0x1dded10	0x1de0110	c:\mcc\release\h2a\shared\engine\source\blofeld\cache\cache_file_codec_helpers.cpp
+sapien.exe	tag_subsystem	.rdata	ascii	0x1ddf190	0x1de0590	c:\mcc\release\h2a\shared\engine\source\blofeld\cache\cache_file_codec_transforms.h
+sapien.exe	tag_subsystem	.rdata	ascii	0x1ddf2d0	0x1de06d0	c:\mcc\release\h2a\shared\engine\source\blofeld\cache\cache_file_codec_transforms.cpp
+sapien.exe	tag_subsystem	.rdata	ascii	0x1de02b0	0x1de16b0	c:\mcc\release\h2a\shared\engine\source\blofeld\cache\cache_file_xor_codec.cpp
+sapien.exe	assertion_text	.rdata	ascii	0x212f0f8	0x21304f8	### ASSERTION FAILED: at %s,#%d
+sapien.exe	assertion_text	.rdata	ascii	0x212f11f	0x213051f	### ASSERTION FAILED:  at %s,#%d
+sapien.exe	tag_subsystem	.rdata	ascii	0x2133920	0x2134d20	c:\mcc\release\h2a\shared\engine\source\blofeld\scenario\scenario_map_variant_utilities.cpp
+sapien.exe	assertion_text	.rdata	ascii	0x2141e50	0x2143250	assertion failed: ctx->cipher->block_size == 1 || ctx->cipher->block_size == 8 || ctx->cipher->block_size == 16
+sapien.exe	assertion_text	.rdata	ascii	0x2141ec0	0x21432c0	assertion failed: EVP_CIPHER_CTX_iv_length(ctx) <= (int)sizeof(ctx->iv)
+sapien.exe	assertion_text	.rdata	ascii	0x2141f08	0x2143308	assertion failed: bl <= (int)sizeof(ctx->buf)
+sapien.exe	assertion_text	.rdata	ascii	0x2141f38	0x2143338	assertion failed: b <= sizeof(ctx->buf)
+sapien.exe	assertion_text	.rdata	ascii	0x2141f60	0x2143360	assertion failed: b <= sizeof(ctx->final)
+sapien.exe	assertion_text	.rdata	ascii	0x2142e00	0x2144200	assertion failed: l <= sizeof(c->iv)
+sapien.exe	assertion_text	.rdata	ascii	0x2142e28	0x2144228	assertion failed: j <= sizeof(c->iv)
+sapien.exe	assertion_text	.rdata	ascii	0x216da48	0x216ee48	assertion failed: ctx->digest->md_size <= EVP_MAX_MD_SIZE
+sapien.exe	assertion_text	.rdata	ascii	0x216e0c0	0x216f4c0	assertion failed: keylen <= sizeof(key)
+sapien.exe	assertion_text	.rdata	ascii	0x217a420	0x217b820	assertion failed: EVP_CIPHER_key_length(cipher) <= (int)sizeof(md_tmp)
+sapien.exe	assertion_text	.rdata	ascii	0x217a468	0x217b868	assertion failed: EVP_CIPHER_iv_length(cipher) <= 16
+sapien.exe	assertion_text	.rdata	ascii	0x217b5b0	0x217c9b0	assertion failed: l <= sizeof(iv)
+sapien.exe	assertion_text	.rdata	ascii	0x21a6218	0x21a7618	assertion failed: nkey <= EVP_MAX_KEY_LENGTH
+sapien.exe	assertion_text	.rdata	ascii	0x21a6248	0x21a7648	assertion failed: niv <= EVP_MAX_IV_LENGTH
+sapien.exe	assertion_text	.rdata	ascii	0x21a6438	0x21a7838	assertion failed: ctx->length <= (int)sizeof(ctx->enc_data)
+sapien.exe	assertion_text	.rdata	ascii	0x21a65e8	0x21a79e8	assertion failed: ctx->buf_len >= ctx->buf_off
+sapien.exe	assertion_text	.rdata	ascii	0x21a6618	0x21a7a18	assertion failed: ctx->buf_off + i < (int)sizeof(ctx->buf)
+sapien.exe	assertion_text	.rdata	ascii	0x21a6658	0x21a7a58	assertion failed: ctx->buf_off < (int)sizeof(ctx->buf)
+sapien.exe	assertion_text	.rdata	ascii	0x21a6690	0x21a7a90	assertion failed: ctx->buf_len <= (int)sizeof(ctx->buf)
+sapien.exe	assertion_text	.rdata	ascii	0x21a66c8	0x21a7ac8	assertion failed: i <= n
+sapien.exe	assertion_text	.rdata	ascii	0x21a66e8	0x21a7ae8	assertion failed: ctx->buf_off <= (int)sizeof(ctx->buf)
+sapien.exe	assertion_text	.rdata	ascii	0x21a6720	0x21a7b20	assertion failed: ctx->tmp_len <= 3
+sapien.exe	tool_link	.rdata	ascii	0x246634a	0x246774a	sapien.exe
+sapien.exe	tool_link	.rsrc	utf16le	0x2ab9c5c	0x53d785c	sapien.exe
+sapien_play.exe	assertion_text	.rdata	ascii	0x1710ba0	0x17121a0	assertion failed: ctx->cipher->block_size == 1 || ctx->cipher->block_size == 8 || ctx->cipher->block_size == 16
+sapien_play.exe	assertion_text	.rdata	ascii	0x1710c10	0x1712210	assertion failed: EVP_CIPHER_CTX_iv_length(ctx) <= (int)sizeof(ctx->iv)
+sapien_play.exe	assertion_text	.rdata	ascii	0x1710c58	0x1712258	assertion failed: bl <= (int)sizeof(ctx->buf)
+sapien_play.exe	assertion_text	.rdata	ascii	0x1710c88	0x1712288	assertion failed: b <= sizeof(ctx->buf)
+sapien_play.exe	assertion_text	.rdata	ascii	0x1710cb0	0x17122b0	assertion failed: b <= sizeof(ctx->final)
+sapien_play.exe	assertion_text	.rdata	ascii	0x1711b50	0x1713150	assertion failed: l <= sizeof(c->iv)
+sapien_play.exe	assertion_text	.rdata	ascii	0x1711b78	0x1713178	assertion failed: j <= sizeof(c->iv)
+sapien_play.exe	assertion_text	.rdata	ascii	0x173c7b8	0x173ddb8	assertion failed: ctx->digest->md_size <= EVP_MAX_MD_SIZE
+sapien_play.exe	assertion_text	.rdata	ascii	0x173ce30	0x173e430	assertion failed: keylen <= sizeof(key)
+sapien_play.exe	assertion_text	.rdata	ascii	0x17491a0	0x174a7a0	assertion failed: EVP_CIPHER_key_length(cipher) <= (int)sizeof(md_tmp)
+sapien_play.exe	assertion_text	.rdata	ascii	0x17491e8	0x174a7e8	assertion failed: EVP_CIPHER_iv_length(cipher) <= 16
+sapien_play.exe	assertion_text	.rdata	ascii	0x174a330	0x174b930	assertion failed: l <= sizeof(iv)
+sapien_play.exe	assertion_text	.rdata	ascii	0x1774fa8	0x17765a8	assertion failed: nkey <= EVP_MAX_KEY_LENGTH
+sapien_play.exe	assertion_text	.rdata	ascii	0x1774fd8	0x17765d8	assertion failed: niv <= EVP_MAX_IV_LENGTH
+sapien_play.exe	assertion_text	.rdata	ascii	0x17751c8	0x17767c8	assertion failed: ctx->length <= (int)sizeof(ctx->enc_data)
+sapien_play.exe	assertion_text	.rdata	ascii	0x1775378	0x1776978	assertion failed: ctx->buf_len >= ctx->buf_off
+sapien_play.exe	assertion_text	.rdata	ascii	0x17753a8	0x17769a8	assertion failed: ctx->buf_off + i < (int)sizeof(ctx->buf)
+sapien_play.exe	assertion_text	.rdata	ascii	0x17753e8	0x17769e8	assertion failed: ctx->buf_off < (int)sizeof(ctx->buf)
+sapien_play.exe	assertion_text	.rdata	ascii	0x1775420	0x1776a20	assertion failed: ctx->buf_len <= (int)sizeof(ctx->buf)
+sapien_play.exe	assertion_text	.rdata	ascii	0x1775458	0x1776a58	assertion failed: i <= n
+sapien_play.exe	assertion_text	.rdata	ascii	0x1775478	0x1776a78	assertion failed: ctx->buf_off <= (int)sizeof(ctx->buf)
+sapien_play.exe	assertion_text	.rdata	ascii	0x17754b0	0x1776ab0	assertion failed: ctx->tmp_len <= 3
+sapien_play.exe	tag_subsystem	.rdata	ascii	0x177a9b0	0x177bfb0	c:\mcc\release\h2a\shared\engine\source\blofeld\sapien\scenariolayereditingmessagehandlers.cpp
+sapien_play.exe	tag_subsystem	.rdata	ascii	0x177ad80	0x177c380	c:\mcc\release\h2a\shared\engine\source\blofeld\sapien\scenariolayertreeview.cpp
+sapien_play.exe	tag_subsystem	.rdata	ascii	0x177c4f0	0x177daf0	c:\mcc\release\h2a\shared\engine\source\blofeld\scenario\scenario_definitions.h
+sapien_play.exe	tag_subsystem	.rdata	ascii	0x178bb60	0x178d160	c:\mcc\release\h2a\shared\engine\source\blofeld\sapien\scenario_object_node_information_factory.cpp
+sapien_play.exe	tag_subsystem	.rdata	ascii	0x178ca90	0x178e090	c:\mcc\release\h2a\shared\engine\source\blofeld\sapien\scenario_block_field_extractor.cpp
+sapien_play.exe	tag_subsystem	.rdata	ascii	0x178cf80	0x178e580	c:\mcc\release\h2a\shared\engine\source\blofeld\sapien\scenario_object_collection.cpp
+sapien_play.exe	tag_subsystem	.rdata	ascii	0x178ee90	0x1790490	c:\mcc\release\h2a\shared\engine\source\blofeld\scenario\scenario_tree.h
+sapien_play.exe	tag_subsystem	.rdata	ascii	0x1792bb0	0x17941b0	c:\mcc\release\h2a\shared\engine\source\blofeld\sapien\scenario_type_list_dlg.cpp
+sapien_play.exe	tag_subsystem	.rdata	ascii	0x1797540	0x1798b40	c:\mcc\release\h2a\shared\engine\source\blofeld\sapien\scenario_source_control_sync.cpp
+sapien_play.exe	tag_subsystem	.rdata	ascii	0x17ff630	0x1800c30	c:\mcc\release\h2a\shared\engine\source\blofeld\tag_files\tag_groups.cpp
+sapien_play.exe	tag_subsystem	.rdata	ascii	0x1808c50	0x180a250	c:\mcc\release\h2a\shared\engine\source\blofeld\tag_files\tag_files.cpp
+sapien_play.exe	runtime_command	.rdata	ascii	0x18151d8	0x18167d8	game_variant
+sapien_play.exe	tag_subsystem	.rdata	ascii	0x18170f0	0x18186f0	c:\mcc\release\h2a\shared\engine\source\blofeld\tag_files\tag_groups_allocation_counters.h
+sapien_play.exe	tag_subsystem	.rdata	ascii	0x1817460	0x1818a60	c:\mcc\release\h2a\shared\engine\source\blofeld\scenario\scenario.cpp
+sapien_play.exe	runtime_command	.rdata	ascii	0x1817a70	0x1819070	scenario_load
+sapien_play.exe	tag_subsystem	.rdata	ascii	0x181ce20	0x181e420	c:\mcc\release\h2a\shared\engine\source\blofeld\scenario\scenario_tree.cpp
+sapien_play.exe	runtime_command	.rdata	ascii	0x181fdc0	0x18213c0	game_start
+sapien_play.exe	runtime_command	.rdata	ascii	0x182c220	0x182d820	map_name
+sapien_play.exe	tag_subsystem	.rdata	ascii	0x187e060	0x187f660	c:\mcc\release\h2a\shared\engine\source\blofeld\scenario\scenario_definitions.cpp
+sapien_play.exe	tag_subsystem	.rdata	ascii	0x1891e40	0x1893440	c:\mcc\release\h2a\shared\engine\source\blofeld\scenario\scenario_trigger_volumes.cpp
+sapien_play.exe	tag_subsystem	.rdata	ascii	0x18931f0	0x18947f0	c:\mcc\release\h2a\shared\engine\source\blofeld\scenario\scenario_named_location_volumes.cpp
+sapien_play.exe	runtime_command	.rdata	ascii	0x1893850	0x1894e50	init.txt
+sapien_play.exe	tag_subsystem	.rdata	ascii	0x189e150	0x189f750	c:\mcc\release\h2a\shared\engine\source\blofeld\scenario\scenario_decorator_definitions.cpp
+sapien_play.exe	assertion_text	.rdata	ascii	0x18a5568	0x18a6b68	### ASSERTION FAILED:
+sapien_play.exe	tag_subsystem	.rdata	ascii	0x18aa4c0	0x18abac0	c:\mcc\release\h2a\shared\engine\source\blofeld\scenario\scenario_resource_definitions.cpp
+sapien_play.exe	tag_subsystem	.rdata	ascii	0x18aae30	0x18ac430	c:\mcc\release\h2a\shared\engine\source\blofeld\scenario\scenario_scripting.cpp
+sapien_play.exe	tag_subsystem	.rdata	ascii	0x18aba90	0x18ad090	c:\mcc\release\h2a\shared\engine\source\blofeld\scenario\scenario_pvs_builder.cpp
+sapien_play.exe	tag_subsystem	.rdata	ascii	0x18abe50	0x18ad450	c:\mcc\release\h2a\shared\engine\source\blofeld\scenario\scenario_cubemap_definitions.cpp
+sapien_play.exe	tag_subsystem	.rdata	ascii	0x18ac4d0	0x18adad0	c:\mcc\release\h2a\shared\engine\source\blofeld\scenario\scenario_object_definitions.cpp
+sapien_play.exe	tag_subsystem	.rdata	ascii	0x18baf50	0x18bc550	c:\mcc\release\h2a\shared\engine\source\blofeld\scenario\scenario_designer_zones_definitions.cpp
+sapien_play.exe	tag_subsystem	.rdata	ascii	0x192c4a0	0x192daa0	c:\mcc\release\h2a\shared\engine\source\blofeld\scenario\scenario_lightmap_definitions.cpp
+sapien_play.exe	tool_link	.rdata	ascii	0x192d8a0	0x192eea0	scenario_lightmap need to be updated by 'link to scenario lightmap', and try force-xsync with the latest tool.exe
+sapien_play.exe	tag_subsystem	.rdata	ascii	0x1935200	0x1936800	c:\mcc\release\h2a\shared\engine\source\blofeld\scenario\scenario_interpolators.cpp
+sapien_play.exe	tag_subsystem	.rdata	ascii	0x193ebd0	0x19401d0	c:\mcc\release\h2a\shared\engine\source\blofeld\cache\cache_file_builder_tag_resource_manager.cpp
+sapien_play.exe	tag_subsystem	.rdata	ascii	0x193f920	0x1940f20	c:\mcc\release\h2a\shared\engine\source\blofeld\cache\cache_file_builder.h
+sapien_play.exe	tag_subsystem	.rdata	ascii	0x19403e0	0x19419e0	c:\mcc\release\h2a\shared\engine\source\blofeld\cache\cache_file_builder_sharing_optimizer.cpp
+sapien_play.exe	tag_subsystem	.rdata	ascii	0x194d720	0x194ed20	c:\mcc\release\h2a\shared\engine\source\blofeld\tag_files\tag_dependency_definitions.cpp
+sapien_play.exe	tag_subsystem	.rdata	ascii	0x194e320	0x194f920	c:\mcc\release\h2a\shared\engine\source\blofeld\scenario\scenario_zone_set_streaming_cache.cpp
+sapien_play.exe	tag_subsystem	.rdata	ascii	0x1953160	0x1954760	c:\mcc\release\h2a\shared\engine\source\blofeld\tag_files\tag_groups_sync.cpp
+sapien_play.exe	tag_subsystem	.rdata	ascii	0x19579e0	0x1958fe0	c:\mcc\release\h2a\shared\engine\source\blofeld\tag_files\tag_file_index.cpp
+sapien_play.exe	tool_command	.rdata	ascii	0x1981b88	0x1983188	net_build_map_variant
+sapien_play.exe	tag_subsystem	.rdata	ascii	0x1990da0	0x19923a0	c:\mcc\release\h2a\shared\engine\source\blofeld\scenario\scenario_map_variant.cpp
+sapien_play.exe	tool_link	.rdata	ascii	0x1994c80	0x1996280	\tool.exe
+sapien_play.exe	tag_subsystem	.rdata	ascii	0x199f8e0	0x19a0ee0	c:\mcc\release\h2a\shared\engine\source\blofeld\cache\cache_files.cpp
+sapien_play.exe	tag_subsystem	.rdata	ascii	0x19a0b80	0x19a2180	c:\mcc\release\h2a\shared\engine\source\blofeld\scenario\scenario_zone_resource_set.cpp
+sapien_play.exe	tag_subsystem	.rdata	ascii	0x19a1270	0x19a2870	c:\mcc\release\h2a\shared\engine\source\blofeld\scenario\scenario_zone_resources.cpp
+sapien_play.exe	tag_subsystem	.rdata	ascii	0x19a1980	0x19a2f80	c:\mcc\release\h2a\shared\engine\source\blofeld\scenario\scenario_mostly_guaranteed_allocator.cpp
+sapien_play.exe	tag_subsystem	.rdata	ascii	0x19a1b30	0x19a3130	c:\mcc\release\h2a\shared\engine\source\blofeld\scenario\scenario_content_status.cpp
+sapien_play.exe	tag_subsystem	.rdata	ascii	0x19a41c0	0x19a57c0	c:\mcc\release\h2a\shared\engine\source\blofeld\scenario\scenario_pvs.cpp
+sapien_play.exe	tag_subsystem	.rdata	ascii	0x19a4cc0	0x19a62c0	c:\mcc\release\h2a\shared\engine\source\blofeld\scenario\scenario_audibility_builder.cpp
+sapien_play.exe	tag_subsystem	.rdata	ascii	0x19a5320	0x19a6920	c:\mcc\release\h2a\shared\engine\source\blofeld\scenario\scenario_load_parameters.cpp
+sapien_play.exe	tag_subsystem	.rdata	ascii	0x19a6330	0x19a7930	c:\mcc\release\h2a\shared\engine\source\blofeld\scenario\scenario_geometry.cpp
+sapien_play.exe	tag_subsystem	.rdata	ascii	0x19ba490	0x19bba90	c:\mcc\release\h2a\shared\engine\source\blofeld\scenario\scenario_merger.cpp
+sapien_play.exe	tag_subsystem	.rdata	ascii	0x19bf180	0x19c0780	c:\mcc\release\h2a\shared\engine\source\blofeld\scenario\scenario_map_variant_definitions.cpp
+sapien_play.exe	tag_subsystem	.rdata	ascii	0x19c18c0	0x19c2ec0	c:\mcc\release\h2a\shared\engine\source\blofeld\scenario\scenario_soft_ceilings.cpp
+sapien_play.exe	tag_subsystem	.rdata	ascii	0x19c1e90	0x19c3490	c:\mcc\release\h2a\shared\engine\source\blofeld\scenario\scenario_map_variant.h
+sapien_play.exe	tag_subsystem	.rdata	ascii	0x19d9a40	0x19db040	c:\mcc\release\h2a\shared\engine\source\blofeld\scenario\scenario_kill_trigger_volumes.cpp
+sapien_play.exe	tag_subsystem	.rdata	ascii	0x19d9e80	0x19db480	c:\mcc\release\h2a\shared\engine\source\blofeld\scenario\scenario_sky.cpp
+sapien_play.exe	tag_subsystem	.rdata	ascii	0x19dd270	0x19de870	c:\mcc\release\h2a\shared\engine\source\blofeld\cache\cache_files_windows.cpp
+sapien_play.exe	tag_subsystem	.rdata	ascii	0x19eda90	0x19ef090	c:\mcc\release\h2a\shared\engine\source\blofeld\cache\cache_file_builder_caching.cpp
+sapien_play.exe	tag_subsystem	.rdata	ascii	0x19f3c40	0x19f5240	c:\mcc\release\h2a\shared\engine\source\blofeld\tag_files\tag_files_sync_pc.cpp
+sapien_play.exe	tag_subsystem	.rdata	ascii	0x19fa900	0x19fbf00	c:\mcc\release\h2a\shared\engine\source\blofeld\cache\cache_file_tag_api_interop.cpp
+sapien_play.exe	tag_subsystem	.rdata	ascii	0x1a06390	0x1a07990	c:\mcc\release\h2a\shared\engine\source\blofeld\scenario\scenario_placement.cpp
+sapien_play.exe	tag_subsystem	.rdata	ascii	0x1a15790	0x1a16d90	c:\mcc\release\h2a\shared\engine\source\blofeld\cache\cache_file_tag_builder_copy.h
+sapien_play.exe	tag_subsystem	.rdata	ascii	0x1a15b40	0x1a17140	c:\mcc\release\h2a\shared\engine\source\blofeld\cache\cache_file_builder_stream.cpp
+sapien_play.exe	tag_subsystem	.rdata	ascii	0x1a23580	0x1a24b80	c:\mcc\release\h2a\shared\engine\source\blofeld\cache\cache_file_builder_budgeting.cpp
+sapien_play.exe	tag_subsystem	.rdata	ascii	0x1a24540	0x1a25b40	c:\mcc\release\h2a\shared\engine\source\blofeld\tag_files\tag_file_index_builders.cpp
+sapien_play.exe	tag_subsystem	.rdata	ascii	0x1a25880	0x1a26e80	c:\mcc\release\h2a\shared\engine\source\blofeld\cache\cache_file_builder_output.cpp
+sapien_play.exe	tag_subsystem	.rdata	ascii	0x1a26380	0x1a27980	c:\mcc\release\h2a\shared\engine\source\blofeld\cache\cache_file_builder_reports.cpp
+sapien_play.exe	tag_subsystem	.rdata	ascii	0x1a27360	0x1a28960	c:\mcc\release\h2a\shared\engine\source\blofeld\tag_files\tag_file_interface.cpp
+sapien_play.exe	tool_command	.rdata	ascii	0x1a2bf18	0x1a2d518	tag_build_cache
+sapien_play.exe	tag_subsystem	.rdata	ascii	0x1a2d330	0x1a2e930	c:\mcc\release\h2a\shared\engine\source\blofeld\tag_files\tag_file_layout_persist.cpp
+sapien_play.exe	tool_command	.rdata	ascii	0x1a35d68	0x1a37368	ai_verify_tags
+sapien_play.exe	tag_subsystem	.rdata	ascii	0x1a3d700	0x1a3ed00	c:\mcc\release\h2a\shared\engine\source\blofeld\scenario\scenario_map_variant_blf.cpp
+sapien_play.exe	tag_subsystem	.rdata	ascii	0x1a42440	0x1a43a40	c:\mcc\release\h2a\shared\engine\source\blofeld\scenario\scenario_zone_resource_attachment.cpp
+sapien_play.exe	tag_subsystem	.rdata	ascii	0x1a426f0	0x1a43cf0	c:\mcc\release\h2a\shared\engine\source\blofeld\scenario\scenario_zone_set_multi_bsp.cpp
+sapien_play.exe	tag_subsystem	.rdata	ascii	0x1a44960	0x1a45f60	c:\mcc\release\h2a\shared\engine\source\blofeld\tag_files\tag_file_remote_backend.cpp
+sapien_play.exe	tag_subsystem	.rdata	ascii	0x1a58aa0	0x1a5a0a0	c:\mcc\release\h2a\shared\engine\source\blofeld\cache\cache_file_builder_output_persist_streams.cpp
+sapien_play.exe	tag_subsystem	.rdata	ascii	0x1a58f10	0x1a5a510	c:\mcc\release\h2a\shared\engine\source\blofeld\cache\cache_file_tag_resource_checksum.cpp
+sapien_play.exe	tag_subsystem	.rdata	ascii	0x1a59690	0x1a5ac90	c:\mcc\release\h2a\shared\engine\source\blofeld\cache\cache_file_codec_helpers.h
+sapien_play.exe	tag_subsystem	.rdata	ascii	0x1a597f0	0x1a5adf0	c:\mcc\release\h2a\shared\engine\source\blofeld\cache\cache_file_eslib_codec.cpp
+sapien_play.exe	tag_subsystem	.rdata	ascii	0x1a59b90	0x1a5b190	c:\mcc\release\h2a\shared\engine\source\blofeld\cache\cache_file_xdkcompress_codec.cpp
+sapien_play.exe	tag_subsystem	.rdata	ascii	0x1a59df0	0x1a5b3f0	c:\mcc\release\h2a\shared\engine\source\blofeld\cache\cache_file_lzmalib_codec.cpp
+sapien_play.exe	tag_subsystem	.rdata	ascii	0x1a5a280	0x1a5b880	c:\mcc\release\h2a\shared\engine\source\blofeld\cache\cache_file_trans_eslib_codec.cpp
+sapien_play.exe	tag_subsystem	.rdata	ascii	0x1a5cb60	0x1a5e160	c:\mcc\release\h2a\shared\engine\source\blofeld\tag_files\tag_dependency_index.cpp
+sapien_play.exe	tag_subsystem	.rdata	ascii	0x1a5ce30	0x1a5e430	c:\mcc\release\h2a\shared\engine\source\blofeld\tag_files\tag_file_load_predictor_windows.cpp
+sapien_play.exe	tag_subsystem	.rdata	ascii	0x1a5d040	0x1a5e640	c:\mcc\release\h2a\shared\engine\source\blofeld\tag_files\tag_file_group_instance_cache.cpp
+sapien_play.exe	tag_subsystem	.rdata	ascii	0x1a5dfb0	0x1a5f5b0	c:\mcc\release\h2a\shared\engine\source\blofeld\tag_files\tag_file_backend_resource_manager.cpp
+sapien_play.exe	tag_subsystem	.rdata	ascii	0x1a5ee40	0x1a60440	c:\mcc\release\h2a\shared\engine\source\blofeld\cache\cache_file_bulk_reader.cpp
+sapien_play.exe	tag_subsystem	.rdata	ascii	0x1a60590	0x1a61b90	c:\mcc\release\h2a\shared\engine\source\blofeld\cache\cache_file_uncompressed_codec.cpp
+sapien_play.exe	tag_subsystem	.rdata	ascii	0x1a60890	0x1a61e90	c:\mcc\release\h2a\shared\engine\source\blofeld\cache\cache_file_codec_work.cpp
+sapien_play.exe	tag_subsystem	.rdata	ascii	0x1a64990	0x1a65f90	c:\mcc\release\h2a\shared\engine\source\blofeld\cache\cache_file_io_failure.cpp
+sapien_play.exe	tag_subsystem	.rdata	ascii	0x1a65930	0x1a66f30	c:\mcc\release\h2a\shared\engine\source\blofeld\cache\cache_file_codec_helpers.cpp
+sapien_play.exe	tag_subsystem	.rdata	ascii	0x1a65bc0	0x1a671c0	c:\mcc\release\h2a\shared\engine\source\blofeld\cache\cache_file_codec_transforms.h
+sapien_play.exe	tag_subsystem	.rdata	ascii	0x1a65d80	0x1a67380	c:\mcc\release\h2a\shared\engine\source\blofeld\cache\cache_file_codec_transforms.cpp
+sapien_play.exe	tag_subsystem	.rdata	ascii	0x1a66b40	0x1a68140	c:\mcc\release\h2a\shared\engine\source\blofeld\cache\cache_file_xor_codec.cpp
+sapien_play.exe	assertion_text	.rdata	ascii	0x1c598df	0x1c5aedf	### ASSERTION FAILED:  at %s,#%d
+sapien_play.exe	assertion_text	.rdata	ascii	0x1c599f8	0x1c5aff8	### ASSERTION FAILED: at %s,#%d
+sapien_play.exe	tag_subsystem	.rdata	ascii	0x1c5ea10	0x1c60010	c:\mcc\release\h2a\shared\engine\source\blofeld\scenario\scenario_map_variant_utilities.cpp
+sapien_play.exe	tool_link	.rdata	ascii	0x1f00f9a	0x1f0259a	sapien_play.exe
+sapien_play.exe	tool_link	.rsrc	utf16le	0x25c1a5c	0x4ca885c	sapien.exe
+tool.exe	assertion_text	.rdata	ascii	0x1d08990	0x1d09f90	Assertion failed
+tool.exe	tool_link	.rdata	ascii	0x1d0cbb8	0x1d0e1b8	.\bin\pcatool.exe
+tool.exe	tool_command	.rdata	ascii	0x1d193d8	0x1d1a9d8	count-import-bitmaps
+tool.exe	tool_command	.rdata	ascii	0x1d19428	0x1d1aa28	erase-import-bitmaps
+tool.exe	tag_subsystem	.rdata	ascii	0x1d330f0	0x1d346f0	c:\mcc\release\h2a\shared\engine\source\blofeld\tool\tag_file_index_analyze.cpp
+tool.exe	tool_link	.rdata	ascii	0x1da9aa8	0x1dab0a8	tool.exe
+tool.exe	tool_link	.rdata	ascii	0x1db3280	0x1db4880	ERROR: build_all_object_imposters() could not find any files matching '%s' to generate imposter tags from. Did you run 'tool.exe process-imposters <path>' first? Exiting.
+tool.exe	tag_subsystem	.rdata	ascii	0x1db7650	0x1db8c50	c:\mcc\release\h2a\shared\engine\source\blofeld\tool\scenario_analyzer.cpp
+tool.exe	tag_subsystem	.rdata	ascii	0x1db7b50	0x1db9150	c:\mcc\release\h2a\shared\engine\source\blofeld\tool\scenario_merge.cpp
+tool.exe	tool_link	.rdata	ascii	0x1db90e0	0x1dba6e0	# OBJ file auto-generated by tool.exe
+tool.exe	tag_subsystem	.rdata	ascii	0x1e15680	0x1e16c80	c:\mcc\release\h2a\shared\engine\source\blofeld\scenario\scenario_definitions.h
+tool.exe	tag_subsystem	.rdata	ascii	0x1e854e0	0x1e86ae0	c:\mcc\release\h2a\shared\engine\source\blofeld\tag_files\tag_groups.cpp
+tool.exe	tag_subsystem	.rdata	ascii	0x1e8d880	0x1e8ee80	c:\mcc\release\h2a\shared\engine\source\blofeld\tag_files\tag_file_index.cpp
+tool.exe	runtime_command	.rdata	ascii	0x1e9b508	0x1e9cb08	map_name
+tool.exe	runtime_command	.rdata	ascii	0x1ec1070	0x1ec2670	game_start
+tool.exe	runtime_command	.rdata	ascii	0x1ee8578	0x1ee9b78	game_variant
+tool.exe	tag_subsystem	.rdata	ascii	0x1ef04e0	0x1ef1ae0	c:\mcc\release\h2a\shared\engine\source\blofeld\tag_files\tag_file_index_builders.cpp
+tool.exe	tag_subsystem	.rdata	ascii	0x1ef11a0	0x1ef27a0	c:\mcc\release\h2a\shared\engine\source\blofeld\tag_files\tag_files.cpp
+tool.exe	tag_subsystem	.rdata	ascii	0x1f01860	0x1f02e60	c:\mcc\release\h2a\shared\engine\source\blofeld\tag_files\tag_groups_allocation_counters.h
+tool.exe	tag_subsystem	.rdata	ascii	0x1f01980	0x1f02f80	c:\mcc\release\h2a\shared\engine\source\blofeld\scenario\scenario.cpp
+tool.exe	runtime_command	.rdata	ascii	0x1f02aa0	0x1f040a0	scenario_load
+tool.exe	tag_subsystem	.rdata	ascii	0x1f042a0	0x1f058a0	c:\mcc\release\h2a\shared\engine\source\blofeld\scenario\scenario_tree.cpp
+tool.exe	tag_subsystem	.rdata	ascii	0x1f05b10	0x1f07110	c:\mcc\release\h2a\shared\engine\source\blofeld\scenario\scenario_decorator_definitions.cpp
+tool.exe	tag_subsystem	.rdata	ascii	0x1f0a360	0x1f0b960	c:\mcc\release\h2a\shared\engine\source\blofeld\scenario\scenario_zone_set_streaming_cache.cpp
+tool.exe	assertion_text	.rdata	ascii	0x1f0d928	0x1f0ef28	### ASSERTION FAILED:
+tool.exe	tag_subsystem	.rdata	ascii	0x1f24100	0x1f25700	c:\mcc\release\h2a\shared\engine\source\blofeld\tag_files\tag_dependency_definitions.cpp
+tool.exe	tag_subsystem	.rdata	ascii	0x1f2aea0	0x1f2c4a0	c:\mcc\release\h2a\shared\engine\source\blofeld\scenario\scenario_placement.cpp
+tool.exe	tag_subsystem	.rdata	ascii	0x1f2b440	0x1f2ca40	c:\mcc\release\h2a\shared\engine\source\blofeld\cache\cache_file_builder_reports.cpp
+tool.exe	tag_subsystem	.rdata	ascii	0x1f2c590	0x1f2db90	c:\mcc\release\h2a\shared\engine\source\blofeld\tag_files\tag_files_legacy.cpp
+tool.exe	tag_subsystem	.rdata	ascii	0x1f40f40	0x1f42540	c:\mcc\release\h2a\shared\engine\source\blofeld\scenario\scenario_resource_definitions.cpp
+tool.exe	tag_subsystem	.rdata	ascii	0x1f44e20	0x1f46420	c:\mcc\release\h2a\shared\engine\source\blofeld\scenario\scenario_definitions.cpp
+tool.exe	tool_command	.rdata	ascii	0x1f7b5a8	0x1f7cba8	net_build_map_variant
+tool.exe	tool_link	.rdata	ascii	0x1f943f8	0x1f959f8	\tool.exe
+tool.exe	runtime_command	.rdata	ascii	0x1f94cc0	0x1f962c0	init.txt
+tool.exe	tag_subsystem	.rdata	ascii	0x1f97190	0x1f98790	c:\mcc\release\h2a\shared\engine\source\blofeld\tag_files\tag_files_sync_host_target.cpp
+tool.exe	runtime_command	.rdata	ascii	0x1f97610	0x1f98c10	debug_menu_init.txt
+tool.exe	tag_subsystem	.rdata	ascii	0x1fa1b60	0x1fa3160	c:\mcc\release\h2a\shared\engine\source\blofeld\tag_files\tag_file_interface.cpp
+tool.exe	tag_subsystem	.rdata	ascii	0x1fa33b0	0x1fa49b0	c:\mcc\release\h2a\shared\engine\source\blofeld\tag_files\tag_file_layout_persist.cpp
+tool.exe	tag_subsystem	.rdata	ascii	0x1fa5540	0x1fa6b40	c:\mcc\release\h2a\shared\engine\source\blofeld\cache\cache_file_builder.cpp
+tool.exe	tool_command	.rdata	ascii	0x1fa76a0	0x1fa8ca0	build_cache_file_initialize_cache_file_gestalt_observer
+tool.exe	tool_command	.rdata	ascii	0x1fa79d8	0x1fa8fd8	build_cache_file_process_zone_set_lightmaps
+tool.exe	tool_command	.rdata	ascii	0x1fa7ad0	0x1fa90d0	build_cache_file_cull_tags
+tool.exe	tool_command	.rdata	ascii	0x1fa7c38	0x1fa9238	build_cache_file_record_max_shader_gpr_usage
+tool.exe	tool_command	.rdata	ascii	0x1fa7ca8	0x1fa92a8	build_cache_file_strip_debug_geometry
+tool.exe	tool_command	.rdata	ascii	0x1fa7d20	0x1fa9320	build_cache_file_strip_unused_collision_model_physics
+tool.exe	tool_command	.rdata	ascii	0x1fa7d90	0x1fa9390	build_cache_file_optimize_tags
+tool.exe	tool_command	.rdata	ascii	0x1fa7ec8	0x1fa94c8	build_cache_file_create_and_register_resources
+tool.exe	tool_command	.rdata	ascii	0x1fa7f48	0x1fa9548	build_cache_file_remove_content_for_dvd_build
+tool.exe	tool_command	.rdata	ascii	0x1fa7fc0	0x1fa95c0	build_cache_file_attach_resources_to_zones
+tool.exe	tool_command	.rdata	ascii	0x1fa8088	0x1fa9688	build_cache_file_add_tag_resources
+tool.exe	tool_command	.rdata	ascii	0x1fa8ca8	0x1faa2a8	build_cache_file_get_used_shared_files
+tool.exe	tool_command	.rdata	ascii	0x1fa8d08	0x1faa308	build_cache_file_begin_sharing
+tool.exe	tool_command	.rdata	ascii	0x1fa8da0	0x1faa3a0	build_cache_file_shader_optimize
+tool.exe	tool_command	.rdata	ascii	0x1fa8e18	0x1faa418	build_cache_file_create_tag_group_name_string_ids
+tool.exe	tool_command	.rdata	ascii	0x1fa9238	0x1faa838	build_cache_file_compute_content_hashes
+tool.exe	tool_command	.rdata	ascii	0x1fa9298	0x1faa898	build_cache_file_write_tags
+tool.exe	tool_command	.rdata	ascii	0x1fa92f0	0x1faa8f0	build_cache_file_add_string_ids
+tool.exe	tool_command	.rdata	ascii	0x1fa9350	0x1faa950	build_cache_file_add_debug_tag_names
+tool.exe	tool_command	.rdata	ascii	0x1fa93c0	0x1faa9c0	build_cache_file_add_additional_debug_info
+tool.exe	tool_command	.rdata	ascii	0x1fa9500	0x1faab00	build_cache_file_end_sharing
+tool.exe	tool_command	.rdata	ascii	0x1fa9568	0x1faab68	build_cache_file_finalize_and_byte_swap_header
+tool.exe	tool_command	.rdata	ascii	0x1fa95d0	0x1faabd0	build_cache_file_sign_header
+tool.exe	tool_command	.rdata	ascii	0x1fa9728	0x1faad28	build_cache_file_generate_resource_report
+tool.exe	tag_subsystem	.rdata	ascii	0x1fab5f0	0x1facbf0	c:\mcc\release\h2a\shared\engine\source\blofeld\cache\cache_file_builder.h
+tool.exe	tag_subsystem	.rdata	ascii	0x1fab950	0x1facf50	c:\mcc\release\h2a\shared\engine\source\blofeld\cache\cache_file_definitions.h
+tool.exe	tag_subsystem	.rdata	ascii	0x1fac1a0	0x1fad7a0	c:\mcc\release\h2a\shared\engine\source\blofeld\cache\cache_file_builder_sectioned.cpp
+tool.exe	tag_subsystem	.rdata	ascii	0x1faeae0	0x1fb00e0	c:\mcc\release\h2a\shared\engine\source\blofeld\cache\cache_file_builder_tag_resource_manager.cpp
+tool.exe	tag_subsystem	.rdata	ascii	0x1fb48d0	0x1fb5ed0	c:\mcc\release\h2a\shared\engine\source\blofeld\cache\cache_file_builder_sharing_optimizer.cpp
+tool.exe	tag_subsystem	.rdata	ascii	0x1fb5250	0x1fb6850	c:\mcc\release\h2a\shared\engine\source\blofeld\cache\cache_file_builder_layout_optimizer.h
+tool.exe	tag_subsystem	.rdata	ascii	0x1fb5520	0x1fb6b20	c:\mcc\release\h2a\shared\engine\source\blofeld\cache\cache_file_builder_map_usage_key.h
+tool.exe	tag_subsystem	.rdata	ascii	0x1fc05e0	0x1fc1be0	c:\mcc\release\h2a\shared\engine\source\blofeld\cache\cache_file_lzmalib_codec.cpp
+tool.exe	tag_subsystem	.rdata	ascii	0x1fc09f0	0x1fc1ff0	c:\mcc\release\h2a\shared\engine\source\blofeld\cache\cache_file_codec_helpers.h
+tool.exe	tag_subsystem	.rdata	ascii	0x1fc1500	0x1fc2b00	c:\mcc\release\h2a\shared\engine\source\blofeld\scenario\scenario_map_variant.cpp
+tool.exe	tag_subsystem	.rdata	ascii	0x1fda1e0	0x1fdb7e0	c:\mcc\release\h2a\shared\engine\source\blofeld\tag_files\tag_groups_tool.cpp
+tool.exe	tag_subsystem	.rdata	ascii	0x1fe3780	0x1fe4d80	c:\mcc\release\h2a\shared\engine\source\blofeld\scenario\scenario_kill_trigger_volumes.cpp
+tool.exe	tag_subsystem	.rdata	ascii	0x1ff4e00	0x1ff6400	c:\mcc\release\h2a\shared\engine\source\blofeld\scenario\scenario_lightmap_definitions.cpp
+tool.exe	tool_link	.rdata	ascii	0x1ff6cb0	0x1ff82b0	scenario_lightmap need to be updated by 'link to scenario lightmap', and try force-xsync with the latest tool.exe
+tool.exe	tag_subsystem	.rdata	ascii	0x1ffdb50	0x1fff150	c:\mcc\release\h2a\shared\engine\source\blofeld\scenario\scenario_merger.cpp
+tool.exe	tag_subsystem	.rdata	ascii	0x2020cd0	0x20222d0	c:\mcc\release\h2a\shared\engine\source\blofeld\scenario\scenario_designer_zones_definitions.cpp
+tool.exe	tag_subsystem	.rdata	ascii	0x2035e00	0x2037400	c:\mcc\release\h2a\shared\engine\source\blofeld\scenario\scenario_object_definitions.cpp
+tool.exe	tag_subsystem	.rdata	ascii	0x203f180	0x2040780	c:\mcc\release\h2a\shared\engine\source\blofeld\scenario\scenario_trigger_volumes.cpp
+tool.exe	tag_subsystem	.rdata	ascii	0x204b230	0x204c830	c:\mcc\release\h2a\shared\engine\source\blofeld\scenario\scenario_pvs_builder.cpp
+tool.exe	tag_subsystem	.rdata	ascii	0x205f880	0x2060e80	c:\mcc\release\h2a\shared\engine\source\blofeld\scenario\scenario_interpolators.cpp
+tool.exe	tag_subsystem	.rdata	ascii	0x2074ff0	0x20765f0	c:\mcc\release\h2a\shared\engine\source\blofeld\cache\cache_file_tag_package_definitions.cpp
+tool.exe	tag_subsystem	.rdata	ascii	0x20796b0	0x207acb0	c:\mcc\release\h2a\shared\engine\source\blofeld\tag_files\tag_groups_sync.cpp
+tool.exe	tag_subsystem	.rdata	ascii	0x20861c0	0x20877c0	c:\mcc\release\h2a\shared\engine\source\blofeld\scenario\scenario_soft_ceilings.cpp
+tool.exe	tag_subsystem	.rdata	ascii	0x2087cd0	0x20892d0	c:\mcc\release\h2a\shared\engine\source\blofeld\tag_files\tag_files_sync_pc.cpp
+tool.exe	tag_subsystem	.rdata	ascii	0x208b560	0x208cb60	c:\mcc\release\h2a\shared\engine\source\blofeld\scenario\scenario_zone_resource_set.cpp
+tool.exe	tag_subsystem	.rdata	ascii	0x208bf80	0x208d580	c:\mcc\release\h2a\shared\engine\source\blofeld\scenario\scenario_load_parameters.cpp
+tool.exe	tag_subsystem	.rdata	ascii	0x208c400	0x208da00	c:\mcc\release\h2a\shared\engine\source\blofeld\scenario\scenario_pvs.cpp
+tool.exe	tag_subsystem	.rdata	ascii	0x208cc00	0x208e200	c:\mcc\release\h2a\shared\engine\source\blofeld\scenario\scenario_content_status.cpp
+tool.exe	tag_subsystem	.rdata	ascii	0x208f990	0x2090f90	c:\mcc\release\h2a\shared\engine\source\blofeld\scenario\scenario_zone_resources.cpp
+tool.exe	tag_subsystem	.rdata	ascii	0x20908f0	0x2091ef0	c:\mcc\release\h2a\shared\engine\source\blofeld\scenario\scenario_audibility_builder.cpp
+tool.exe	tag_subsystem	.rdata	ascii	0x2090f90	0x2092590	c:\mcc\release\h2a\shared\engine\source\blofeld\scenario\scenario_geometry.cpp
+tool.exe	tag_subsystem	.rdata	ascii	0x20911c0	0x20927c0	c:\mcc\release\h2a\shared\engine\source\blofeld\scenario\scenario_mostly_guaranteed_allocator.cpp
+tool.exe	tag_subsystem	.rdata	ascii	0x20988c0	0x2099ec0	c:\mcc\release\h2a\shared\engine\source\blofeld\scenario\scenario_cubemap_definitions.cpp
+tool.exe	tag_subsystem	.rdata	ascii	0x2098f50	0x209a550	c:\mcc\release\h2a\shared\engine\source\blofeld\cache\cache_file_builder_caching.cpp
+tool.exe	tag_subsystem	.rdata	ascii	0x20b6340	0x20b7940	c:\mcc\release\h2a\shared\engine\source\blofeld\scenario\scenario_dumplings.cpp
+tool.exe	tag_subsystem	.rdata	ascii	0x20b6690	0x20b7c90	c:\mcc\release\h2a\shared\engine\source\blofeld\scenario\scenario_named_location_volumes.cpp
+tool.exe	tag_subsystem	.rdata	ascii	0x20b6950	0x20b7f50	c:\mcc\release\h2a\shared\engine\source\blofeld\scenario\scenario_zone_debugger_definitions.cpp
+tool.exe	tag_subsystem	.rdata	ascii	0x20b6a60	0x20b8060	c:\mcc\release\h2a\shared\engine\source\blofeld\scenario\scenario_map_variant_definitions.cpp
+tool.exe	tool_command	.rdata	ascii	0x20c27e8	0x20c3de8	ai_verify_tags
+tool.exe	tag_subsystem	.rdata	ascii	0x20cbf40	0x20cd540	c:\mcc\release\h2a\shared\engine\source\blofeld\cache\cache_files.cpp
+tool.exe	tag_subsystem	.rdata	ascii	0x20db1f0	0x20dc7f0	c:\mcc\release\h2a\shared\engine\source\blofeld\scenario\scenario_sky.cpp
+tool.exe	tag_subsystem	.rdata	ascii	0x20e3e60	0x20e5460	c:\mcc\release\h2a\shared\engine\source\blofeld\tag_files\tag_file_remote_backend.cpp
+tool.exe	tool_command	.rdata	ascii	0x20e74a0	0x20e8aa0	tag_build_cache
+tool.exe	tag_subsystem	.rdata	ascii	0x20eb9b0	0x20ecfb0	c:\mcc\release\h2a\shared\engine\source\blofeld\cache\cache_files_windows.cpp
+tool.exe	tag_subsystem	.rdata	ascii	0x20ec050	0x20ed650	c:\mcc\release\h2a\shared\engine\source\blofeld\cache\cache_file_builder_output.cpp
+tool.exe	tag_subsystem	.rdata	ascii	0x20ec9b0	0x20edfb0	c:\mcc\release\h2a\shared\engine\source\blofeld\cache\cache_file_builder_global_tag_registry.cpp
+tool.exe	tag_subsystem	.rdata	ascii	0x20ecbe0	0x20ee1e0	c:\mcc\release\h2a\shared\engine\source\blofeld\cache\cache_file_builder_game_resource_registrar.cpp
+tool.exe	tag_subsystem	.rdata	ascii	0x20ece90	0x20ee490	c:\mcc\release\h2a\shared\engine\source\blofeld\cache\cache_file_tag_builder_copy.h
+tool.exe	tag_subsystem	.rdata	ascii	0x20ecf80	0x20ee580	c:\mcc\release\h2a\shared\engine\source\blofeld\cache\cache_file_builder_stream.cpp
+tool.exe	tag_subsystem	.rdata	ascii	0x20ee0d0	0x20ef6d0	c:\mcc\release\h2a\shared\engine\source\blofeld\cache\cache_file_future_development.h
+tool.exe	tag_subsystem	.rdata	ascii	0x20ee2e0	0x20ef8e0	c:\mcc\release\h2a\shared\engine\source\blofeld\cache\cache_file_builder_windows.cpp
+tool.exe	tag_subsystem	.rdata	ascii	0x20ee960	0x20eff60	c:\mcc\release\h2a\shared\engine\source\blofeld\cache\cache_file_builder_resource_library.cpp
+tool.exe	tag_subsystem	.rdata	ascii	0x20eef70	0x20f0570	c:\mcc\release\h2a\shared\engine\source\blofeld\cache\cache_file_builder_tracer.cpp
+tool.exe	tag_subsystem	.rdata	ascii	0x20ef6b0	0x20f0cb0	c:\mcc\release\h2a\shared\engine\source\blofeld\cache\cache_file_builder_allocator.cpp
+tool.exe	tag_subsystem	.rdata	ascii	0x20f03d0	0x20f19d0	c:\mcc\release\h2a\shared\engine\source\blofeld\cache\cache_file_builder_memory_override.cpp
+tool.exe	tag_subsystem	.rdata	ascii	0x20f0690	0x20f1c90	c:\mcc\release\h2a\shared\engine\source\blofeld\cache\cache_file_builder_security.cpp
+tool.exe	tag_subsystem	.rdata	ascii	0x20f0bf0	0x20f21f0	c:\mcc\release\h2a\shared\engine\source\blofeld\cache\cache_file_shaders.cpp
+tool.exe	tag_subsystem	.rdata	ascii	0x20f1250	0x20f2850	c:\mcc\release\h2a\shared\engine\source\blofeld\cache\cache_file_builder_layout_optimizer.cpp
+tool.exe	tag_subsystem	.rdata	ascii	0x20f2ba0	0x20f41a0	c:\mcc\release\h2a\shared\engine\source\blofeld\cache\cache_file_builder_resource_layout_optimizer.cpp
+tool.exe	tag_subsystem	.rdata	ascii	0x20f3090	0x20f4690	c:\mcc\release\h2a\shared\engine\source\blofeld\cache\cache_file_bulk_reader.cpp
+tool.exe	tag_subsystem	.rdata	ascii	0x20f46b0	0x20f5cb0	c:\mcc\release\h2a\shared\engine\source\blofeld\tag_files\tag_file_backend_resource_manager.cpp
+tool.exe	tag_subsystem	.rdata	ascii	0x20f5640	0x20f6c40	c:\mcc\release\h2a\shared\engine\source\blofeld\cache\cache_file_builder_budgeting.cpp
+tool.exe	tag_subsystem	.rdata	ascii	0x20f5700	0x20f6d00	c:\mcc\release\h2a\shared\engine\source\blofeld\cache\cache_file_tag_api_interop.cpp
+tool.exe	tag_subsystem	.rdata	ascii	0x20f6cf0	0x20f82f0	c:\mcc\release\h2a\shared\engine\source\blofeld\cache\cache_file_builder_tag_resource_redirectors.cpp
+tool.exe	tag_subsystem	.rdata	ascii	0x20f6fa0	0x20f85a0	c:\mcc\release\h2a\shared\engine\source\blofeld\cache\cache_file_builder_map_usage_key.cpp
+tool.exe	tag_subsystem	.rdata	ascii	0x2104190	0x2105790	c:\mcc\release\h2a\shared\engine\source\blofeld\cache\cache_file_eslib_codec.cpp
+tool.exe	tag_subsystem	.rdata	ascii	0x2104660	0x2105c60	c:\mcc\release\h2a\shared\engine\source\blofeld\cache\cache_file_trans_eslib_codec.cpp
+tool.exe	tag_subsystem	.rdata	ascii	0x2104d40	0x2106340	c:\mcc\release\h2a\shared\engine\source\blofeld\cache\cache_file_xdkcompress_codec.cpp
+tool.exe	tag_subsystem	.rdata	ascii	0x2105170	0x2106770	c:\mcc\release\h2a\shared\engine\source\blofeld\cache\cache_file_codec_helpers.cpp
+tool.exe	tag_subsystem	.rdata	ascii	0x2105990	0x2106f90	c:\mcc\release\h2a\shared\engine\source\blofeld\scenario\scenario_map_variant_blf.cpp
+tool.exe	tag_subsystem	.rdata	ascii	0x21063b0	0x21079b0	c:\mcc\release\h2a\shared\engine\source\blofeld\scenario\scenario_map_variant.h
+tool.exe	tag_subsystem	.rdata	ascii	0x211de60	0x211f460	c:\mcc\release\h2a\shared\engine\source\blofeld\scenario\scenario_map_variant_utilities.cpp
+tool.exe	tag_subsystem	.rdata	ascii	0x214b3d0	0x214c9d0	c:\mcc\release\h2a\shared\engine\source\blofeld\scenario\scenario_zone_resource_attachment.cpp
+tool.exe	tag_subsystem	.rdata	ascii	0x214b4b0	0x214cab0	c:\mcc\release\h2a\shared\engine\source\blofeld\scenario\scenario_zone_set_multi_bsp.cpp
+tool.exe	tag_subsystem	.rdata	ascii	0x2160950	0x2161f50	c:\mcc\release\h2a\shared\engine\source\blofeld\tag_files\tag_dependency_index.cpp
+tool.exe	tag_subsystem	.rdata	ascii	0x21623b0	0x21639b0	c:\mcc\release\h2a\shared\engine\source\blofeld\tag_files\tag_file_load_predictor_windows.cpp
+tool.exe	tag_subsystem	.rdata	ascii	0x21634b0	0x2164ab0	c:\mcc\release\h2a\shared\engine\source\blofeld\tag_files\tag_file_group_instance_cache.cpp
+tool.exe	tag_subsystem	.rdata	ascii	0x2163e20	0x2165420	c:\mcc\release\h2a\shared\engine\source\blofeld\cache\cache_file_builder_output_persist_streams.cpp
+tool.exe	tag_subsystem	.rdata	ascii	0x2164e70	0x2166470	c:\mcc\release\h2a\shared\engine\source\blofeld\cache\cache_file_tag_resource_checksum.cpp
+tool.exe	tag_subsystem	.rdata	ascii	0x2165740	0x2166d40	c:\mcc\release\h2a\shared\engine\source\blofeld\cache\cache_file_codec_work.cpp
+tool.exe	tag_subsystem	.rdata	ascii	0x2166450	0x2167a50	c:\mcc\release\h2a\shared\engine\source\blofeld\cache\cache_file_io_failure.cpp
+tool.exe	tag_subsystem	.rdata	ascii	0x21664f0	0x2167af0	c:\mcc\release\h2a\shared\engine\source\blofeld\cache\cache_file_uncompressed_codec.cpp
+tool.exe	tag_subsystem	.rdata	ascii	0x216ac50	0x216c250	c:\mcc\release\h2a\shared\engine\source\blofeld\cache\cache_file_codec_transforms.h
+tool.exe	tag_subsystem	.rdata	ascii	0x216ad90	0x216c390	c:\mcc\release\h2a\shared\engine\source\blofeld\cache\cache_file_codec_transforms.cpp
+tool.exe	tag_subsystem	.rdata	ascii	0x216b700	0x216cd00	c:\mcc\release\h2a\shared\engine\source\blofeld\scenario\scenario_map_variant_action.cpp
+tool.exe	tag_subsystem	.rdata	ascii	0x21748a0	0x2175ea0	c:\mcc\release\h2a\shared\engine\source\blofeld\cache\cache_file_xor_codec.cpp
+tool.exe	assertion_text	.rdata	ascii	0x2480910	0x2481f10	assertion failed: ctx->cipher->block_size == 1 || ctx->cipher->block_size == 8 || ctx->cipher->block_size == 16
+tool.exe	assertion_text	.rdata	ascii	0x2480980	0x2481f80	assertion failed: EVP_CIPHER_CTX_iv_length(ctx) <= (int)sizeof(ctx->iv)
+tool.exe	assertion_text	.rdata	ascii	0x24809c8	0x2481fc8	assertion failed: bl <= (int)sizeof(ctx->buf)
+tool.exe	assertion_text	.rdata	ascii	0x24809f8	0x2481ff8	assertion failed: b <= sizeof(ctx->buf)
+tool.exe	assertion_text	.rdata	ascii	0x2480a20	0x2482020	assertion failed: b <= sizeof(ctx->final)
+tool.exe	assertion_text	.rdata	ascii	0x24818c0	0x2482ec0	assertion failed: l <= sizeof(c->iv)
+tool.exe	assertion_text	.rdata	ascii	0x24818e8	0x2482ee8	assertion failed: j <= sizeof(c->iv)
+tool.exe	assertion_text	.rdata	ascii	0x24ac4c8	0x24adac8	assertion failed: ctx->digest->md_size <= EVP_MAX_MD_SIZE
+tool.exe	assertion_text	.rdata	ascii	0x24acb40	0x24ae140	assertion failed: keylen <= sizeof(key)
+tool.exe	assertion_text	.rdata	ascii	0x24b8ea0	0x24ba4a0	assertion failed: EVP_CIPHER_key_length(cipher) <= (int)sizeof(md_tmp)
+tool.exe	assertion_text	.rdata	ascii	0x24b8ee8	0x24ba4e8	assertion failed: EVP_CIPHER_iv_length(cipher) <= 16
+tool.exe	assertion_text	.rdata	ascii	0x24ba030	0x24bb630	assertion failed: l <= sizeof(iv)
+tool.exe	assertion_text	.rdata	ascii	0x24e4c98	0x24e6298	assertion failed: nkey <= EVP_MAX_KEY_LENGTH
+tool.exe	assertion_text	.rdata	ascii	0x24e4cc8	0x24e62c8	assertion failed: niv <= EVP_MAX_IV_LENGTH
+tool.exe	assertion_text	.rdata	ascii	0x24e4eb8	0x24e64b8	assertion failed: ctx->length <= (int)sizeof(ctx->enc_data)
+tool.exe	assertion_text	.rdata	ascii	0x24e5068	0x24e6668	assertion failed: ctx->buf_len >= ctx->buf_off
+tool.exe	assertion_text	.rdata	ascii	0x24e5098	0x24e6698	assertion failed: ctx->buf_off + i < (int)sizeof(ctx->buf)
+tool.exe	assertion_text	.rdata	ascii	0x24e50d8	0x24e66d8	assertion failed: ctx->buf_off < (int)sizeof(ctx->buf)
+tool.exe	assertion_text	.rdata	ascii	0x24e5110	0x24e6710	assertion failed: ctx->buf_len <= (int)sizeof(ctx->buf)
+tool.exe	assertion_text	.rdata	ascii	0x24e5148	0x24e6748	assertion failed: i <= n
+tool.exe	assertion_text	.rdata	ascii	0x24e5168	0x24e6768	assertion failed: ctx->buf_off <= (int)sizeof(ctx->buf)
+tool.exe	assertion_text	.rdata	ascii	0x24e51a0	0x24e67a0	assertion failed: ctx->tmp_len <= 3
+tool.exe	assertion_text	.rdata	ascii	0x24e5ae8	0x24e70e8	### ASSERTION FAILED: at %s,#%d
+tool.exe	assertion_text	.rdata	ascii	0x24e5b0f	0x24e710f	### ASSERTION FAILED:  at %s,#%d
+tool.exe	tool_link	.rdata	ascii	0x27d2b4a	0x27d414a	tool.exe
+tool_fast.exe	assertion_text	.rdata	ascii	0x18db990	0x18dd390	assertion failed: ctx->cipher->block_size == 1 || ctx->cipher->block_size == 8 || ctx->cipher->block_size == 16
+tool_fast.exe	assertion_text	.rdata	ascii	0x18dba00	0x18dd400	assertion failed: EVP_CIPHER_CTX_iv_length(ctx) <= (int)sizeof(ctx->iv)
+tool_fast.exe	assertion_text	.rdata	ascii	0x18dba48	0x18dd448	assertion failed: bl <= (int)sizeof(ctx->buf)
+tool_fast.exe	assertion_text	.rdata	ascii	0x18dba78	0x18dd478	assertion failed: b <= sizeof(ctx->buf)
+tool_fast.exe	assertion_text	.rdata	ascii	0x18dbaa0	0x18dd4a0	assertion failed: b <= sizeof(ctx->final)
+tool_fast.exe	assertion_text	.rdata	ascii	0x18dc940	0x18de340	assertion failed: l <= sizeof(c->iv)
+tool_fast.exe	assertion_text	.rdata	ascii	0x18dc968	0x18de368	assertion failed: j <= sizeof(c->iv)
+tool_fast.exe	assertion_text	.rdata	ascii	0x1907558	0x1908f58	assertion failed: ctx->digest->md_size <= EVP_MAX_MD_SIZE
+tool_fast.exe	assertion_text	.rdata	ascii	0x1907bd0	0x19095d0	assertion failed: keylen <= sizeof(key)
+tool_fast.exe	assertion_text	.rdata	ascii	0x1913f40	0x1915940	assertion failed: EVP_CIPHER_key_length(cipher) <= (int)sizeof(md_tmp)
+tool_fast.exe	assertion_text	.rdata	ascii	0x1913f88	0x1915988	assertion failed: EVP_CIPHER_iv_length(cipher) <= 16
+tool_fast.exe	assertion_text	.rdata	ascii	0x19150d0	0x1916ad0	assertion failed: l <= sizeof(iv)
+tool_fast.exe	assertion_text	.rdata	ascii	0x193fd48	0x1941748	assertion failed: nkey <= EVP_MAX_KEY_LENGTH
+tool_fast.exe	assertion_text	.rdata	ascii	0x193fd78	0x1941778	assertion failed: niv <= EVP_MAX_IV_LENGTH
+tool_fast.exe	assertion_text	.rdata	ascii	0x193ff68	0x1941968	assertion failed: ctx->length <= (int)sizeof(ctx->enc_data)
+tool_fast.exe	assertion_text	.rdata	ascii	0x1940118	0x1941b18	assertion failed: ctx->buf_len >= ctx->buf_off
+tool_fast.exe	assertion_text	.rdata	ascii	0x1940148	0x1941b48	assertion failed: ctx->buf_off + i < (int)sizeof(ctx->buf)
+tool_fast.exe	assertion_text	.rdata	ascii	0x1940188	0x1941b88	assertion failed: ctx->buf_off < (int)sizeof(ctx->buf)
+tool_fast.exe	assertion_text	.rdata	ascii	0x19401c0	0x1941bc0	assertion failed: ctx->buf_len <= (int)sizeof(ctx->buf)
+tool_fast.exe	assertion_text	.rdata	ascii	0x19401f8	0x1941bf8	assertion failed: i <= n
+tool_fast.exe	assertion_text	.rdata	ascii	0x1940218	0x1941c18	assertion failed: ctx->buf_off <= (int)sizeof(ctx->buf)
+tool_fast.exe	assertion_text	.rdata	ascii	0x1940250	0x1941c50	assertion failed: ctx->tmp_len <= 3
+tool_fast.exe	assertion_text	.rdata	ascii	0x19481d0	0x1949bd0	Assertion failed
+tool_fast.exe	tool_link	.rdata	ascii	0x194b2d0	0x194ccd0	.\bin\pcatool.exe
+tool_fast.exe	tool_command	.rdata	ascii	0x1953ae0	0x19554e0	count-import-bitmaps
+tool_fast.exe	tool_command	.rdata	ascii	0x1953bd0	0x19555d0	erase-import-bitmaps
+tool_fast.exe	tag_subsystem	.rdata	ascii	0x196b7d0	0x196d1d0	c:\mcc\release\h2a\shared\engine\source\blofeld\tool\tag_file_index_analyze.cpp
+tool_fast.exe	tool_link	.rdata	ascii	0x19cd018	0x19cea18	tool_fast.exe
+tool_fast.exe	tool_link	.rdata	ascii	0x19d3ac0	0x19d54c0	ERROR: build_all_object_imposters() could not find any files matching '%s' to generate imposter tags from. Did you run 'tool.exe process-imposters <path>' first? Exiting.
+tool_fast.exe	tag_subsystem	.rdata	ascii	0x19d7080	0x19d8a80	c:\mcc\release\h2a\shared\engine\source\blofeld\tool\scenario_analyzer.cpp
+tool_fast.exe	tag_subsystem	.rdata	ascii	0x19d74b0	0x19d8eb0	c:\mcc\release\h2a\shared\engine\source\blofeld\tool\scenario_merge.cpp
+tool_fast.exe	tool_link	.rdata	ascii	0x19d82b8	0x19d9cb8	# OBJ file auto-generated by tool.exe
+tool_fast.exe	tag_subsystem	.rdata	ascii	0x19edbf0	0x19ef5f0	c:\mcc\release\h2a\shared\engine\source\blofeld\scenario\scenario_definitions.h
+tool_fast.exe	tag_subsystem	.rdata	ascii	0x1a43a20	0x1a45420	c:\mcc\release\h2a\shared\engine\source\blofeld\tag_files\tag_groups.cpp
+tool_fast.exe	tag_subsystem	.rdata	ascii	0x1a49c80	0x1a4b680	c:\mcc\release\h2a\shared\engine\source\blofeld\tag_files\tag_file_index.cpp
+tool_fast.exe	runtime_command	.rdata	ascii	0x1a76120	0x1a77b20	game_start
+tool_fast.exe	runtime_command	.rdata	ascii	0x1a77fe0	0x1a799e0	game_variant
+tool_fast.exe	runtime_command	.rdata	ascii	0x1a82030	0x1a83a30	map_name
+tool_fast.exe	tag_subsystem	.rdata	ascii	0x1aab100	0x1aacb00	c:\mcc\release\h2a\shared\engine\source\blofeld\tag_files\tag_files.cpp
+tool_fast.exe	tag_subsystem	.rdata	ascii	0x1aac560	0x1aadf60	c:\mcc\release\h2a\shared\engine\source\blofeld\tag_files\tag_file_index_builders.cpp
+tool_fast.exe	tag_subsystem	.rdata	ascii	0x1ab79b0	0x1ab93b0	c:\mcc\release\h2a\shared\engine\source\blofeld\scenario\scenario_decorator_definitions.cpp
+tool_fast.exe	tag_subsystem	.rdata	ascii	0x1abc970	0x1abe370	c:\mcc\release\h2a\shared\engine\source\blofeld\scenario\scenario_tree.cpp
+tool_fast.exe	tag_subsystem	.rdata	ascii	0x1abe2f0	0x1abfcf0	c:\mcc\release\h2a\shared\engine\source\blofeld\tag_files\tag_groups_allocation_counters.h
+tool_fast.exe	tag_subsystem	.rdata	ascii	0x1abe390	0x1abfd90	c:\mcc\release\h2a\shared\engine\source\blofeld\scenario\scenario.cpp
+tool_fast.exe	runtime_command	.rdata	ascii	0x1abed60	0x1ac0760	scenario_load
+tool_fast.exe	tag_subsystem	.rdata	ascii	0x1ac01a0	0x1ac1ba0	c:\mcc\release\h2a\shared\engine\source\blofeld\scenario\scenario_zone_set_streaming_cache.cpp
+tool_fast.exe	assertion_text	.rdata	ascii	0x1ac2e50	0x1ac4850	### ASSERTION FAILED:
+tool_fast.exe	tag_subsystem	.rdata	ascii	0x1acf970	0x1ad1370	c:\mcc\release\h2a\shared\engine\source\blofeld\cache\cache_file_builder_reports.cpp
+tool_fast.exe	tag_subsystem	.rdata	ascii	0x1ad7b40	0x1ad9540	c:\mcc\release\h2a\shared\engine\source\blofeld\scenario\scenario_placement.cpp
+tool_fast.exe	tag_subsystem	.rdata	ascii	0x1ae2ac0	0x1ae44c0	c:\mcc\release\h2a\shared\engine\source\blofeld\tag_files\tag_dependency_definitions.cpp
+tool_fast.exe	tag_subsystem	.rdata	ascii	0x1af0a40	0x1af2440	c:\mcc\release\h2a\shared\engine\source\blofeld\scenario\scenario_definitions.cpp
+tool_fast.exe	tag_subsystem	.rdata	ascii	0x1b001f0	0x1b01bf0	c:\mcc\release\h2a\shared\engine\source\blofeld\scenario\scenario_resource_definitions.cpp
+tool_fast.exe	tool_command	.rdata	ascii	0x1b21ae8	0x1b234e8	net_build_map_variant
+tool_fast.exe	tool_link	.rdata	ascii	0x1b39350	0x1b3ad50	\tool.exe
+tool_fast.exe	runtime_command	.rdata	ascii	0x1b39b80	0x1b3b580	init.txt
+tool_fast.exe	tag_subsystem	.rdata	ascii	0x1b39fe0	0x1b3b9e0	c:\mcc\release\h2a\shared\engine\source\blofeld\tag_files\tag_files_sync_host_target.cpp
+tool_fast.exe	runtime_command	.rdata	ascii	0x1b3a378	0x1b3bd78	debug_menu_init.txt
+tool_fast.exe	tag_subsystem	.rdata	ascii	0x1b44200	0x1b45c00	c:\mcc\release\h2a\shared\engine\source\blofeld\tag_files\tag_file_interface.cpp
+tool_fast.exe	tag_subsystem	.rdata	ascii	0x1b45f10	0x1b47910	c:\mcc\release\h2a\shared\engine\source\blofeld\tag_files\tag_file_layout_persist.cpp
+tool_fast.exe	tool_command	.rdata	ascii	0x1b48838	0x1b4a238	tag_build_cache
+tool_fast.exe	tag_subsystem	.rdata	ascii	0x1b4ab90	0x1b4c590	c:\mcc\release\h2a\shared\engine\source\blofeld\cache\cache_file_builder.cpp
+tool_fast.exe	tool_command	.rdata	ascii	0x1b4b140	0x1b4cb40	build_cache_file_initialize_cache_file_gestalt_observer
+tool_fast.exe	tool_command	.rdata	ascii	0x1b4b238	0x1b4cc38	build_cache_file_cull_tags
+tool_fast.exe	tool_command	.rdata	ascii	0x1b4b338	0x1b4cd38	build_cache_file_process_zone_set_lightmaps
+tool_fast.exe	tool_command	.rdata	ascii	0x1b4b3b8	0x1b4cdb8	build_cache_file_record_max_shader_gpr_usage
+tool_fast.exe	tool_command	.rdata	ascii	0x1b4b668	0x1b4d068	build_cache_file_add_tag_resources
+tool_fast.exe	tool_command	.rdata	ascii	0x1b4b8f0	0x1b4d2f0	build_cache_file_optimize_tags
+tool_fast.exe	tool_command	.rdata	ascii	0x1b4b960	0x1b4d360	build_cache_file_strip_unused_collision_model_physics
+tool_fast.exe	tool_command	.rdata	ascii	0x1b4b9d8	0x1b4d3d8	build_cache_file_strip_debug_geometry
+tool_fast.exe	tool_command	.rdata	ascii	0x1b4ba40	0x1b4d440	build_cache_file_attach_resources_to_zones
+tool_fast.exe	tool_command	.rdata	ascii	0x1b4bab8	0x1b4d4b8	build_cache_file_remove_content_for_dvd_build
+tool_fast.exe	tool_command	.rdata	ascii	0x1b4bb38	0x1b4d538	build_cache_file_create_and_register_resources
+tool_fast.exe	tool_command	.rdata	ascii	0x1b4bd60	0x1b4d760	build_cache_file_begin_sharing
+tool_fast.exe	tool_command	.rdata	ascii	0x1b4bda8	0x1b4d7a8	build_cache_file_get_used_shared_files
+tool_fast.exe	tool_command	.rdata	ascii	0x1b4c4a0	0x1b4dea0	build_cache_file_compute_content_hashes
+tool_fast.exe	tool_command	.rdata	ascii	0x1b4c5f0	0x1b4dff0	build_cache_file_create_tag_group_name_string_ids
+tool_fast.exe	tool_command	.rdata	ascii	0x1b4c668	0x1b4e068	build_cache_file_shader_optimize
+tool_fast.exe	tool_command	.rdata	ascii	0x1b4c9a8	0x1b4e3a8	build_cache_file_sign_header
+tool_fast.exe	tool_command	.rdata	ascii	0x1b4cab8	0x1b4e4b8	build_cache_file_generate_resource_report
+tool_fast.exe	tool_command	.rdata	ascii	0x1b4cb18	0x1b4e518	build_cache_file_add_additional_debug_info
+tool_fast.exe	tool_command	.rdata	ascii	0x1b4cb80	0x1b4e580	build_cache_file_add_debug_tag_names
+tool_fast.exe	tool_command	.rdata	ascii	0x1b4cbf0	0x1b4e5f0	build_cache_file_add_string_ids
+tool_fast.exe	tool_command	.rdata	ascii	0x1b4cc50	0x1b4e650	build_cache_file_write_tags
+tool_fast.exe	tool_command	.rdata	ascii	0x1b4cca8	0x1b4e6a8	build_cache_file_finalize_and_byte_swap_header
+tool_fast.exe	tool_command	.rdata	ascii	0x1b4cd10	0x1b4e710	build_cache_file_end_sharing
+tool_fast.exe	tag_subsystem	.rdata	ascii	0x1b4e420	0x1b4fe20	c:\mcc\release\h2a\shared\engine\source\blofeld\cache\cache_file_definitions.h
+tool_fast.exe	tag_subsystem	.rdata	ascii	0x1b4e560	0x1b4ff60	c:\mcc\release\h2a\shared\engine\source\blofeld\cache\cache_file_builder.h
+tool_fast.exe	tag_subsystem	.rdata	ascii	0x1b4fc40	0x1b51640	c:\mcc\release\h2a\shared\engine\source\blofeld\cache\cache_file_builder_sectioned.cpp
+tool_fast.exe	tag_subsystem	.rdata	ascii	0x1b53530	0x1b54f30	c:\mcc\release\h2a\shared\engine\source\blofeld\cache\cache_file_builder_tag_resource_manager.cpp
+tool_fast.exe	tag_subsystem	.rdata	ascii	0x1b56460	0x1b57e60	c:\mcc\release\h2a\shared\engine\source\blofeld\cache\cache_file_builder_map_usage_key.h
+tool_fast.exe	tag_subsystem	.rdata	ascii	0x1b56650	0x1b58050	c:\mcc\release\h2a\shared\engine\source\blofeld\cache\cache_file_builder_layout_optimizer.h
+tool_fast.exe	tag_subsystem	.rdata	ascii	0x1b56c00	0x1b58600	c:\mcc\release\h2a\shared\engine\source\blofeld\cache\cache_file_builder_sharing_optimizer.cpp
+tool_fast.exe	tag_subsystem	.rdata	ascii	0x1b611d0	0x1b62bd0	c:\mcc\release\h2a\shared\engine\source\blofeld\cache\cache_file_lzmalib_codec.cpp
+tool_fast.exe	tag_subsystem	.rdata	ascii	0x1b61440	0x1b62e40	c:\mcc\release\h2a\shared\engine\source\blofeld\cache\cache_file_codec_helpers.h
+tool_fast.exe	tag_subsystem	.rdata	ascii	0x1b61ff0	0x1b639f0	c:\mcc\release\h2a\shared\engine\source\blofeld\scenario\scenario_map_variant.cpp
+tool_fast.exe	tag_subsystem	.rdata	ascii	0x1b75d50	0x1b77750	c:\mcc\release\h2a\shared\engine\source\blofeld\tag_files\tag_groups_tool.cpp
+tool_fast.exe	tag_subsystem	.rdata	ascii	0x1b7e4c0	0x1b7fec0	c:\mcc\release\h2a\shared\engine\source\blofeld\scenario\scenario_kill_trigger_volumes.cpp
+tool_fast.exe	tag_subsystem	.rdata	ascii	0x1b8c390	0x1b8dd90	c:\mcc\release\h2a\shared\engine\source\blofeld\scenario\scenario_lightmap_definitions.cpp
+tool_fast.exe	tool_link	.rdata	ascii	0x1b8db90	0x1b8f590	scenario_lightmap need to be updated by 'link to scenario lightmap', and try force-xsync with the latest tool.exe
+tool_fast.exe	tag_subsystem	.rdata	ascii	0x1b945b0	0x1b95fb0	c:\mcc\release\h2a\shared\engine\source\blofeld\scenario\scenario_merger.cpp
+tool_fast.exe	tag_subsystem	.rdata	ascii	0x1bae5b0	0x1baffb0	c:\mcc\release\h2a\shared\engine\source\blofeld\scenario\scenario_designer_zones_definitions.cpp
+tool_fast.exe	tag_subsystem	.rdata	ascii	0x1bbfd80	0x1bc1780	c:\mcc\release\h2a\shared\engine\source\blofeld\scenario\scenario_object_definitions.cpp
+tool_fast.exe	tag_subsystem	.rdata	ascii	0x1bcba10	0x1bcd410	c:\mcc\release\h2a\shared\engine\source\blofeld\scenario\scenario_trigger_volumes.cpp
+tool_fast.exe	tag_subsystem	.rdata	ascii	0x1bd4130	0x1bd5b30	c:\mcc\release\h2a\shared\engine\source\blofeld\scenario\scenario_pvs_builder.cpp
+tool_fast.exe	tag_subsystem	.rdata	ascii	0x1bd8520	0x1bd9f20	c:\mcc\release\h2a\shared\engine\source\blofeld\scenario\scenario_soft_ceilings.cpp
+tool_fast.exe	tag_subsystem	.rdata	ascii	0x1bf07d0	0x1bf21d0	c:\mcc\release\h2a\shared\engine\source\blofeld\scenario\scenario_interpolators.cpp
+tool_fast.exe	tag_subsystem	.rdata	ascii	0x1c048f0	0x1c062f0	c:\mcc\release\h2a\shared\engine\source\blofeld\tag_files\tag_groups_sync.cpp
+tool_fast.exe	tag_subsystem	.rdata	ascii	0x1c08f20	0x1c0a920	c:\mcc\release\h2a\shared\engine\source\blofeld\tag_files\tag_files_sync_pc.cpp
+tool_fast.exe	tag_subsystem	.rdata	ascii	0x1c0bf90	0x1c0d990	c:\mcc\release\h2a\shared\engine\source\blofeld\scenario\scenario_zone_resource_set.cpp
+tool_fast.exe	tag_subsystem	.rdata	ascii	0x1c0c9a0	0x1c0e3a0	c:\mcc\release\h2a\shared\engine\source\blofeld\scenario\scenario_zone_resources.cpp
+tool_fast.exe	tag_subsystem	.rdata	ascii	0x1c0d1a0	0x1c0eba0	c:\mcc\release\h2a\shared\engine\source\blofeld\scenario\scenario_mostly_guaranteed_allocator.cpp
+tool_fast.exe	tag_subsystem	.rdata	ascii	0x1c0d5a0	0x1c0efa0	c:\mcc\release\h2a\shared\engine\source\blofeld\scenario\scenario_content_status.cpp
+tool_fast.exe	tag_subsystem	.rdata	ascii	0x1c0f5b0	0x1c10fb0	c:\mcc\release\h2a\shared\engine\source\blofeld\scenario\scenario_pvs.cpp
+tool_fast.exe	tag_subsystem	.rdata	ascii	0x1c10340	0x1c11d40	c:\mcc\release\h2a\shared\engine\source\blofeld\scenario\scenario_audibility_builder.cpp
+tool_fast.exe	tag_subsystem	.rdata	ascii	0x1c10890	0x1c12290	c:\mcc\release\h2a\shared\engine\source\blofeld\scenario\scenario_load_parameters.cpp
+tool_fast.exe	tag_subsystem	.rdata	ascii	0x1c10c60	0x1c12660	c:\mcc\release\h2a\shared\engine\source\blofeld\scenario\scenario_geometry.cpp
+tool_fast.exe	tag_subsystem	.rdata	ascii	0x1c15c20	0x1c17620	c:\mcc\release\h2a\shared\engine\source\blofeld\cache\cache_file_builder_caching.cpp
+tool_fast.exe	tag_subsystem	.rdata	ascii	0x1c16990	0x1c18390	c:\mcc\release\h2a\shared\engine\source\blofeld\scenario\scenario_cubemap_definitions.cpp
+tool_fast.exe	tag_subsystem	.rdata	ascii	0x1c1eab0	0x1c204b0	c:\mcc\release\h2a\shared\engine\source\blofeld\scenario\scenario_named_location_volumes.cpp
+tool_fast.exe	tag_subsystem	.rdata	ascii	0x1c1fef0	0x1c218f0	c:\mcc\release\h2a\shared\engine\source\blofeld\scenario\scenario_map_variant_definitions.cpp
+tool_fast.exe	tag_subsystem	.rdata	ascii	0x1c35140	0x1c36b40	c:\mcc\release\h2a\shared\engine\source\blofeld\scenario\scenario_sky.cpp
+tool_fast.exe	tool_command	.rdata	ascii	0x1c3a120	0x1c3bb20	ai_verify_tags
+tool_fast.exe	tag_subsystem	.rdata	ascii	0x1c4df20	0x1c4f920	c:\mcc\release\h2a\shared\engine\source\blofeld\cache\cache_files.cpp
+tool_fast.exe	tag_subsystem	.rdata	ascii	0x1c50530	0x1c51f30	c:\mcc\release\h2a\shared\engine\source\blofeld\tag_files\tag_file_remote_backend.cpp
+tool_fast.exe	tag_subsystem	.rdata	ascii	0x1c54f70	0x1c56970	c:\mcc\release\h2a\shared\engine\source\blofeld\tag_files\tag_dependency_index.cpp
+tool_fast.exe	tag_subsystem	.rdata	ascii	0x1c55400	0x1c56e00	c:\mcc\release\h2a\shared\engine\source\blofeld\tag_files\tag_file_load_predictor_windows.cpp
+tool_fast.exe	tag_subsystem	.rdata	ascii	0x1c555e0	0x1c56fe0	c:\mcc\release\h2a\shared\engine\source\blofeld\tag_files\tag_file_group_instance_cache.cpp
+tool_fast.exe	tag_subsystem	.rdata	ascii	0x1c566e0	0x1c580e0	c:\mcc\release\h2a\shared\engine\source\blofeld\tag_files\tag_file_backend_resource_manager.cpp
+tool_fast.exe	tag_subsystem	.rdata	ascii	0x1c56f00	0x1c58900	c:\mcc\release\h2a\shared\engine\source\blofeld\cache\cache_file_bulk_reader.cpp
+tool_fast.exe	tag_subsystem	.rdata	ascii	0x1c593a0	0x1c5ada0	c:\mcc\release\h2a\shared\engine\source\blofeld\cache\cache_file_builder_windows.cpp
+tool_fast.exe	tag_subsystem	.rdata	ascii	0x1c59aa0	0x1c5b4a0	c:\mcc\release\h2a\shared\engine\source\blofeld\cache\cache_file_builder_output.cpp
+tool_fast.exe	tag_subsystem	.rdata	ascii	0x1c5a380	0x1c5bd80	c:\mcc\release\h2a\shared\engine\source\blofeld\cache\cache_file_builder_game_resource_registrar.cpp
+tool_fast.exe	tag_subsystem	.rdata	ascii	0x1c5a710	0x1c5c110	c:\mcc\release\h2a\shared\engine\source\blofeld\cache\cache_file_future_development.h
+tool_fast.exe	tag_subsystem	.rdata	ascii	0x1c5aaf0	0x1c5c4f0	c:\mcc\release\h2a\shared\engine\source\blofeld\cache\cache_file_builder_global_tag_registry.cpp
+tool_fast.exe	tag_subsystem	.rdata	ascii	0x1c5ab70	0x1c5c570	c:\mcc\release\h2a\shared\engine\source\blofeld\cache\cache_file_builder_security.cpp
+tool_fast.exe	tag_subsystem	.rdata	ascii	0x1c5b100	0x1c5cb00	c:\mcc\release\h2a\shared\engine\source\blofeld\cache\cache_file_shaders.cpp
+tool_fast.exe	tag_subsystem	.rdata	ascii	0x1c5b3d0	0x1c5cdd0	c:\mcc\release\h2a\shared\engine\source\blofeld\cache\cache_file_builder_tracer.cpp
+tool_fast.exe	tag_subsystem	.rdata	ascii	0x1c5b910	0x1c5d310	c:\mcc\release\h2a\shared\engine\source\blofeld\cache\cache_file_builder_resource_library.cpp
+tool_fast.exe	tag_subsystem	.rdata	ascii	0x1c5bd10	0x1c5d710	c:\mcc\release\h2a\shared\engine\source\blofeld\cache\cache_file_builder_allocator.cpp
+tool_fast.exe	tag_subsystem	.rdata	ascii	0x1c5cd40	0x1c5e740	c:\mcc\release\h2a\shared\engine\source\blofeld\cache\cache_files_windows.cpp
+tool_fast.exe	tag_subsystem	.rdata	ascii	0x1c5ce50	0x1c5e850	c:\mcc\release\h2a\shared\engine\source\blofeld\cache\cache_file_builder_memory_override.cpp
+tool_fast.exe	tag_subsystem	.rdata	ascii	0x1c5cef0	0x1c5e8f0	c:\mcc\release\h2a\shared\engine\source\blofeld\cache\cache_file_tag_builder_copy.h
+tool_fast.exe	tag_subsystem	.rdata	ascii	0x1c5d300	0x1c5ed00	c:\mcc\release\h2a\shared\engine\source\blofeld\cache\cache_file_builder_stream.cpp
+tool_fast.exe	tag_subsystem	.rdata	ascii	0x1c5dba0	0x1c5f5a0	c:\mcc\release\h2a\shared\engine\source\blofeld\cache\cache_file_builder_resource_layout_optimizer.cpp
+tool_fast.exe	tag_subsystem	.rdata	ascii	0x1c5e3c0	0x1c5fdc0	c:\mcc\release\h2a\shared\engine\source\blofeld\cache\cache_file_builder_layout_optimizer.cpp
+tool_fast.exe	tag_subsystem	.rdata	ascii	0x1c5fdf0	0x1c617f0	c:\mcc\release\h2a\shared\engine\source\blofeld\cache\cache_file_builder_budgeting.cpp
+tool_fast.exe	tag_subsystem	.rdata	ascii	0x1c5ff70	0x1c61970	c:\mcc\release\h2a\shared\engine\source\blofeld\cache\cache_file_tag_api_interop.cpp
+tool_fast.exe	tag_subsystem	.rdata	ascii	0x1c60f30	0x1c62930	c:\mcc\release\h2a\shared\engine\source\blofeld\cache\cache_file_builder_tag_resource_redirectors.cpp
+tool_fast.exe	tag_subsystem	.rdata	ascii	0x1c611c0	0x1c62bc0	c:\mcc\release\h2a\shared\engine\source\blofeld\cache\cache_file_builder_map_usage_key.cpp
+tool_fast.exe	tag_subsystem	.rdata	ascii	0x1c63730	0x1c65130	c:\mcc\release\h2a\shared\engine\source\blofeld\cache\cache_file_eslib_codec.cpp
+tool_fast.exe	tag_subsystem	.rdata	ascii	0x1c63a50	0x1c65450	c:\mcc\release\h2a\shared\engine\source\blofeld\cache\cache_file_xdkcompress_codec.cpp
+tool_fast.exe	tag_subsystem	.rdata	ascii	0x1c63c30	0x1c65630	c:\mcc\release\h2a\shared\engine\source\blofeld\cache\cache_file_trans_eslib_codec.cpp
+tool_fast.exe	tag_subsystem	.rdata	ascii	0x1c6b150	0x1c6cb50	c:\mcc\release\h2a\shared\engine\source\blofeld\cache\cache_file_codec_helpers.cpp
+tool_fast.exe	tag_subsystem	.rdata	ascii	0x1c6b970	0x1c6d370	c:\mcc\release\h2a\shared\engine\source\blofeld\scenario\scenario_map_variant_blf.cpp
+tool_fast.exe	tag_subsystem	.rdata	ascii	0x1c6c930	0x1c6e330	c:\mcc\release\h2a\shared\engine\source\blofeld\scenario\scenario_map_variant.h
+tool_fast.exe	tag_subsystem	.rdata	ascii	0x1c7bb90	0x1c7d590	c:\mcc\release\h2a\shared\engine\source\blofeld\scenario\scenario_map_variant_utilities.cpp
+tool_fast.exe	tag_subsystem	.rdata	ascii	0x1c9d350	0x1c9ed50	c:\mcc\release\h2a\shared\engine\source\blofeld\scenario\scenario_zone_resource_attachment.cpp
+tool_fast.exe	tag_subsystem	.rdata	ascii	0x1c9d500	0x1c9ef00	c:\mcc\release\h2a\shared\engine\source\blofeld\scenario\scenario_zone_set_multi_bsp.cpp
+tool_fast.exe	tag_subsystem	.rdata	ascii	0x1cadf40	0x1caf940	c:\mcc\release\h2a\shared\engine\source\blofeld\cache\cache_file_uncompressed_codec.cpp
+tool_fast.exe	tag_subsystem	.rdata	ascii	0x1cae2d0	0x1cafcd0	c:\mcc\release\h2a\shared\engine\source\blofeld\cache\cache_file_io_failure.cpp
+tool_fast.exe	tag_subsystem	.rdata	ascii	0x1cae5b0	0x1caffb0	c:\mcc\release\h2a\shared\engine\source\blofeld\cache\cache_file_codec_work.cpp
+tool_fast.exe	tag_subsystem	.rdata	ascii	0x1caf3b0	0x1cb0db0	c:\mcc\release\h2a\shared\engine\source\blofeld\cache\cache_file_builder_output_persist_streams.cpp
+tool_fast.exe	tag_subsystem	.rdata	ascii	0x1cb0130	0x1cb1b30	c:\mcc\release\h2a\shared\engine\source\blofeld\cache\cache_file_tag_resource_checksum.cpp
+tool_fast.exe	tag_subsystem	.rdata	ascii	0x1cb32c0	0x1cb4cc0	c:\mcc\release\h2a\shared\engine\source\blofeld\cache\cache_file_codec_transforms.cpp
+tool_fast.exe	tag_subsystem	.rdata	ascii	0x1cb3360	0x1cb4d60	c:\mcc\release\h2a\shared\engine\source\blofeld\cache\cache_file_codec_transforms.h
+tool_fast.exe	tag_subsystem	.rdata	ascii	0x1cbb760	0x1cbd160	c:\mcc\release\h2a\shared\engine\source\blofeld\cache\cache_file_xor_codec.cpp
+tool_fast.exe	assertion_text	.rdata	ascii	0x1ea1538	0x1ea2f38	### ASSERTION FAILED: at %s,#%d
+tool_fast.exe	assertion_text	.rdata	ascii	0x1ea155f	0x1ea2f5f	### ASSERTION FAILED:  at %s,#%d
+tool_fast.exe	tool_link	.rdata	ascii	0x2152cfa	0x21546fa	tool_fast.exe

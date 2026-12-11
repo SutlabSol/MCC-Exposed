@@ -1,0 +1,140 @@
+executable	category	section	encoding	file_offset	rva	value
+guerilla.exe	assertion_text	.rdata	ascii	0x2b7720	0x2b8520	assertion failed: ctx->cipher->block_size == 1 || ctx->cipher->block_size == 8 || ctx->cipher->block_size == 16
+guerilla.exe	assertion_text	.rdata	ascii	0x2b7790	0x2b8590	assertion failed: EVP_CIPHER_CTX_iv_length(ctx) <= (int)sizeof(ctx->iv)
+guerilla.exe	assertion_text	.rdata	ascii	0x2b77d8	0x2b85d8	assertion failed: bl <= (int)sizeof(ctx->buf)
+guerilla.exe	assertion_text	.rdata	ascii	0x2b7808	0x2b8608	assertion failed: b <= sizeof(ctx->buf)
+guerilla.exe	assertion_text	.rdata	ascii	0x2b7830	0x2b8630	assertion failed: b <= sizeof(ctx->final)
+guerilla.exe	assertion_text	.rdata	ascii	0x2b8040	0x2b8e40	assertion failed: l <= sizeof(c->iv)
+guerilla.exe	assertion_text	.rdata	ascii	0x2b8068	0x2b8e68	assertion failed: j <= sizeof(c->iv)
+guerilla.exe	assertion_text	.rdata	ascii	0x2d9d20	0x2dab20	assertion failed: ctx->digest->md_size <= EVP_MAX_MD_SIZE
+guerilla.exe	assertion_text	.rdata	ascii	0x2da1b0	0x2dafb0	assertion failed: keylen <= sizeof(key)
+guerilla.exe	assertion_text	.rdata	ascii	0x2e5260	0x2e6060	assertion failed: EVP_CIPHER_key_length(cipher) <= (int)sizeof(md_tmp)
+guerilla.exe	assertion_text	.rdata	ascii	0x2e52a8	0x2e60a8	assertion failed: EVP_CIPHER_iv_length(cipher) <= 16
+guerilla.exe	assertion_text	.rdata	ascii	0x2e5d1c	0x2e6b1c	assertion failed: l <= sizeof(iv)
+guerilla.exe	assertion_text	.rdata	ascii	0x309340	0x30a140	assertion failed: nkey <= EVP_MAX_KEY_LENGTH
+guerilla.exe	assertion_text	.rdata	ascii	0x309370	0x30a170	assertion failed: niv <= EVP_MAX_IV_LENGTH
+guerilla.exe	assertion_text	.rdata	ascii	0x309544	0x30a344	assertion failed: ctx->length <= (int)sizeof(ctx->enc_data)
+guerilla.exe	assertion_text	.rdata	ascii	0x309660	0x30a460	assertion failed: ctx->buf_len >= ctx->buf_off
+guerilla.exe	assertion_text	.rdata	ascii	0x309690	0x30a490	assertion failed: ctx->buf_off + i < (int)sizeof(ctx->buf)
+guerilla.exe	assertion_text	.rdata	ascii	0x3096cc	0x30a4cc	assertion failed: ctx->buf_off < (int)sizeof(ctx->buf)
+guerilla.exe	assertion_text	.rdata	ascii	0x309704	0x30a504	assertion failed: ctx->buf_len <= (int)sizeof(ctx->buf)
+guerilla.exe	assertion_text	.rdata	ascii	0x30973c	0x30a53c	assertion failed: i <= n
+guerilla.exe	assertion_text	.rdata	ascii	0x309758	0x30a558	assertion failed: ctx->buf_off <= (int)sizeof(ctx->buf)
+guerilla.exe	assertion_text	.rdata	ascii	0x309790	0x30a590	assertion failed: ctx->tmp_len <= 3
+guerilla.exe	runtime_command	.rdata	ascii	0x30e984	0x30f784	-tags_dir
+guerilla.exe	tag_subsystem	.rdata	ascii	0x3161d8	0x316fd8	c:\mcc\qfe1\h1\code\h1a2\sources\tag_files\tag_groups.c
+guerilla.exe	tag_subsystem	.rdata	ascii	0x3199e0	0x31a7e0	c:\mcc\qfe1\h1\code\h1a2\sources\scenario\scenario.c
+guerilla.exe	runtime_command	.rdata	ascii	0x31cf7c	0x31dd7c	game_variant
+guerilla.exe	runtime_command	.rdata	ascii	0x31ee0c	0x31fc0c	map_name
+guerilla.exe	tag_subsystem	.rdata	ascii	0x31fef8	0x320cf8	c:\mcc\qfe1\h1\code\h1a2\sources\tag_files\tag_files.c
+guerilla.exe	tag_subsystem	.rdata	ascii	0x32a7f4	0x32b5f4	c:\mcc\qfe1\h1\code\h1a2\sources\tag_files\tag_files_pc.c
+guerilla.exe	tag_subsystem	.rdata	ascii	0x3462d0	0x3470d0	c:\mcc\qfe1\h1\code\h1a2\sources\scenario\scenario_definitions.c
+guerilla.exe	tag_subsystem	.rdata	ascii	0x388aa8	0x3898a8	c:\mcc\qfe1\h1\code\h1a2\sources\cache\cache_files_windows.c
+guerilla.exe	tool_link	.rsrc	utf16le	0x4e209c	0x4c4bc9c	guerilla.exe
+halo_tag_test.exe	tag_subsystem	.rdata	ascii	0x6446c0	0x645ac0	c:\mcc\qfe1\h1\code\h1a2\sources\cache\cache_files.c
+halo_tag_test.exe	tag_subsystem	.rdata	ascii	0x6448c4	0x645cc4	c:\mcc\qfe1\h1\code\h1a2\sources\cache\cache_files_windows.c
+halo_tag_test.exe	runtime_command	.rdata	ascii	0x653dc0	0x6551c0	game_variant
+halo_tag_test.exe	runtime_command	.rdata	ascii	0x656f5c	0x65835c	map_name
+halo_tag_test.exe	runtime_command	.rdata	ascii	0x695e8c	0x69728c	init.txt
+halo_tag_test.exe	tag_subsystem	.rdata	ascii	0x73cce8	0x73e0e8	c:\mcc\qfe1\h1\code\h1a2\sources\scenario\scenario.c
+halo_tag_test.exe	tag_subsystem	.rdata	ascii	0x73f358	0x740758	c:\mcc\qfe1\h1\code\h1a2\sources\scenario\scenario_definitions.c
+halo_tag_test.exe	tag_subsystem	.rdata	ascii	0x74e3a0	0x74f7a0	c:\mcc\qfe1\h1\code\h1a2\sources\tag_files\tag_files.c
+halo_tag_test.exe	tag_subsystem	.rdata	ascii	0x74e8c0	0x74fcc0	c:\mcc\qfe1\h1\code\h1a2\sources\tag_files\tag_files_pc.c
+halo_tag_test.exe	tag_subsystem	.rdata	ascii	0x74ee30	0x750230	c:\mcc\qfe1\h1\code\h1a2\sources\tag_files\tag_groups.c
+halo_tag_test.exe	assertion_text	.rdata	ascii	0x76a478	0x76b878	assertion failed: ctx->cipher->block_size == 1 || ctx->cipher->block_size == 8 || ctx->cipher->block_size == 16
+halo_tag_test.exe	assertion_text	.rdata	ascii	0x76a4e8	0x76b8e8	assertion failed: EVP_CIPHER_CTX_iv_length(ctx) <= (int)sizeof(ctx->iv)
+halo_tag_test.exe	assertion_text	.rdata	ascii	0x76a530	0x76b930	assertion failed: bl <= (int)sizeof(ctx->buf)
+halo_tag_test.exe	assertion_text	.rdata	ascii	0x76a560	0x76b960	assertion failed: b <= sizeof(ctx->buf)
+halo_tag_test.exe	assertion_text	.rdata	ascii	0x76a588	0x76b988	assertion failed: b <= sizeof(ctx->final)
+halo_tag_test.exe	assertion_text	.rdata	ascii	0x76ad98	0x76c198	assertion failed: l <= sizeof(c->iv)
+halo_tag_test.exe	assertion_text	.rdata	ascii	0x76adc0	0x76c1c0	assertion failed: j <= sizeof(c->iv)
+halo_tag_test.exe	assertion_text	.rdata	ascii	0x78cda4	0x78e1a4	assertion failed: ctx->digest->md_size <= EVP_MAX_MD_SIZE
+halo_tag_test.exe	assertion_text	.rdata	ascii	0x78d290	0x78e690	assertion failed: keylen <= sizeof(key)
+halo_tag_test.exe	assertion_text	.rdata	ascii	0x798690	0x799a90	assertion failed: EVP_CIPHER_key_length(cipher) <= (int)sizeof(md_tmp)
+halo_tag_test.exe	assertion_text	.rdata	ascii	0x7986d8	0x799ad8	assertion failed: EVP_CIPHER_iv_length(cipher) <= 16
+halo_tag_test.exe	assertion_text	.rdata	ascii	0x79917c	0x79a57c	assertion failed: l <= sizeof(iv)
+halo_tag_test.exe	assertion_text	.rdata	ascii	0x7bcf20	0x7be320	assertion failed: nkey <= EVP_MAX_KEY_LENGTH
+halo_tag_test.exe	assertion_text	.rdata	ascii	0x7bcf50	0x7be350	assertion failed: niv <= EVP_MAX_IV_LENGTH
+halo_tag_test.exe	assertion_text	.rdata	ascii	0x7bd124	0x7be524	assertion failed: ctx->length <= (int)sizeof(ctx->enc_data)
+halo_tag_test.exe	assertion_text	.rdata	ascii	0x7bd2b8	0x7be6b8	assertion failed: ctx->buf_len >= ctx->buf_off
+halo_tag_test.exe	assertion_text	.rdata	ascii	0x7bd2e8	0x7be6e8	assertion failed: ctx->buf_off + i < (int)sizeof(ctx->buf)
+halo_tag_test.exe	assertion_text	.rdata	ascii	0x7bd324	0x7be724	assertion failed: ctx->buf_off < (int)sizeof(ctx->buf)
+halo_tag_test.exe	assertion_text	.rdata	ascii	0x7bd35c	0x7be75c	assertion failed: ctx->buf_len <= (int)sizeof(ctx->buf)
+halo_tag_test.exe	assertion_text	.rdata	ascii	0x7bd394	0x7be794	assertion failed: i <= n
+halo_tag_test.exe	assertion_text	.rdata	ascii	0x7bd3b0	0x7be7b0	assertion failed: ctx->buf_off <= (int)sizeof(ctx->buf)
+halo_tag_test.exe	assertion_text	.rdata	ascii	0x7bd3e8	0x7be7e8	assertion failed: ctx->tmp_len <= 3
+halo_tag_test.exe	runtime_command	.rdata	ascii	0x7bda1c	0x7bee1c	-tags_dir
+halo_tag_test.exe	runtime_command	.rdata	ascii	0x7bda28	0x7bee28	-data_dir
+sapien.exe	assertion_text	.rdata	ascii	0x49fca0	0x4a14a0	assertion failed: ctx->cipher->block_size == 1 || ctx->cipher->block_size == 8 || ctx->cipher->block_size == 16
+sapien.exe	assertion_text	.rdata	ascii	0x49fd10	0x4a1510	assertion failed: EVP_CIPHER_CTX_iv_length(ctx) <= (int)sizeof(ctx->iv)
+sapien.exe	assertion_text	.rdata	ascii	0x49fd58	0x4a1558	assertion failed: bl <= (int)sizeof(ctx->buf)
+sapien.exe	assertion_text	.rdata	ascii	0x49fd88	0x4a1588	assertion failed: b <= sizeof(ctx->buf)
+sapien.exe	assertion_text	.rdata	ascii	0x49fdb0	0x4a15b0	assertion failed: b <= sizeof(ctx->final)
+sapien.exe	assertion_text	.rdata	ascii	0x4a05c0	0x4a1dc0	assertion failed: l <= sizeof(c->iv)
+sapien.exe	assertion_text	.rdata	ascii	0x4a05e8	0x4a1de8	assertion failed: j <= sizeof(c->iv)
+sapien.exe	assertion_text	.rdata	ascii	0x4c2298	0x4c3a98	assertion failed: ctx->digest->md_size <= EVP_MAX_MD_SIZE
+sapien.exe	assertion_text	.rdata	ascii	0x4c2730	0x4c3f30	assertion failed: keylen <= sizeof(key)
+sapien.exe	assertion_text	.rdata	ascii	0x4cd7e0	0x4cefe0	assertion failed: EVP_CIPHER_key_length(cipher) <= (int)sizeof(md_tmp)
+sapien.exe	assertion_text	.rdata	ascii	0x4cd828	0x4cf028	assertion failed: EVP_CIPHER_iv_length(cipher) <= 16
+sapien.exe	assertion_text	.rdata	ascii	0x4ce29c	0x4cfa9c	assertion failed: l <= sizeof(iv)
+sapien.exe	assertion_text	.rdata	ascii	0x4f18b8	0x4f30b8	assertion failed: nkey <= EVP_MAX_KEY_LENGTH
+sapien.exe	assertion_text	.rdata	ascii	0x4f18e8	0x4f30e8	assertion failed: niv <= EVP_MAX_IV_LENGTH
+sapien.exe	assertion_text	.rdata	ascii	0x4f1abc	0x4f32bc	assertion failed: ctx->length <= (int)sizeof(ctx->enc_data)
+sapien.exe	assertion_text	.rdata	ascii	0x4f1bd8	0x4f33d8	assertion failed: ctx->buf_len >= ctx->buf_off
+sapien.exe	assertion_text	.rdata	ascii	0x4f1c08	0x4f3408	assertion failed: ctx->buf_off + i < (int)sizeof(ctx->buf)
+sapien.exe	assertion_text	.rdata	ascii	0x4f1c44	0x4f3444	assertion failed: ctx->buf_off < (int)sizeof(ctx->buf)
+sapien.exe	assertion_text	.rdata	ascii	0x4f1c7c	0x4f347c	assertion failed: ctx->buf_len <= (int)sizeof(ctx->buf)
+sapien.exe	assertion_text	.rdata	ascii	0x4f1cb4	0x4f34b4	assertion failed: i <= n
+sapien.exe	assertion_text	.rdata	ascii	0x4f1cd0	0x4f34d0	assertion failed: ctx->buf_off <= (int)sizeof(ctx->buf)
+sapien.exe	assertion_text	.rdata	ascii	0x4f1d08	0x4f3508	assertion failed: ctx->tmp_len <= 3
+sapien.exe	runtime_command	.rdata	ascii	0x4f79b4	0x4f91b4	-tags_dir
+sapien.exe	runtime_command	.rdata	ascii	0x4f79c0	0x4f91c0	-data_dir
+sapien.exe	tag_subsystem	.rdata	ascii	0x4fb380	0x4fcb80	c:\mcc\qfe1\h1\code\h1a2\sources\sapien\scenario_type_list_dlg.h
+sapien.exe	tag_subsystem	.rdata	ascii	0x4fe9dc	0x5001dc	c:\mcc\qfe1\h1\code\h1a2\sources\tag_files\tag_files.c
+sapien.exe	tag_subsystem	.rdata	ascii	0x4fef08	0x500708	c:\mcc\qfe1\h1\code\h1a2\sources\tag_files\tag_groups.c
+sapien.exe	tag_subsystem	.rdata	ascii	0x503504	0x504d04	c:\mcc\qfe1\h1\code\h1a2\sources\scenario\scenario.c
+sapien.exe	runtime_command	.rdata	ascii	0x50bd80	0x50d580	game_variant
+sapien.exe	runtime_command	.rdata	ascii	0x50e7f8	0x50fff8	map_name
+sapien.exe	runtime_command	.rdata	ascii	0x51caf0	0x51e2f0	init.txt
+sapien.exe	tag_subsystem	.rdata	ascii	0x53cc58	0x53e458	c:\mcc\qfe1\h1\code\h1a2\sources\tag_files\tag_files_pc.c
+sapien.exe	tag_subsystem	.rdata	ascii	0x53d070	0x53e870	c:\mcc\qfe1\h1\code\h1a2\sources\scenario\scenario_placement.c
+sapien.exe	tag_subsystem	.rdata	ascii	0x5b1d8c	0x5b358c	c:\mcc\qfe1\h1\code\h1a2\sources\cache\cache_files_windows.c
+sapien.exe	tool_link	.rsrc	utf16le	0x724ed0	0x4f3b0d0	sapien.exe
+tool.exe	assertion_text	.rdata	ascii	0x46c628	0x46d628	assertion failed: ctx->cipher->block_size == 1 || ctx->cipher->block_size == 8 || ctx->cipher->block_size == 16
+tool.exe	assertion_text	.rdata	ascii	0x46c698	0x46d698	assertion failed: EVP_CIPHER_CTX_iv_length(ctx) <= (int)sizeof(ctx->iv)
+tool.exe	assertion_text	.rdata	ascii	0x46c6e0	0x46d6e0	assertion failed: bl <= (int)sizeof(ctx->buf)
+tool.exe	assertion_text	.rdata	ascii	0x46c710	0x46d710	assertion failed: b <= sizeof(ctx->buf)
+tool.exe	assertion_text	.rdata	ascii	0x46c738	0x46d738	assertion failed: b <= sizeof(ctx->final)
+tool.exe	assertion_text	.rdata	ascii	0x46cf48	0x46df48	assertion failed: l <= sizeof(c->iv)
+tool.exe	assertion_text	.rdata	ascii	0x46cf70	0x46df70	assertion failed: j <= sizeof(c->iv)
+tool.exe	assertion_text	.rdata	ascii	0x48ec08	0x48fc08	assertion failed: ctx->digest->md_size <= EVP_MAX_MD_SIZE
+tool.exe	assertion_text	.rdata	ascii	0x48f0a0	0x4900a0	assertion failed: keylen <= sizeof(key)
+tool.exe	assertion_text	.rdata	ascii	0x49a148	0x49b148	assertion failed: EVP_CIPHER_key_length(cipher) <= (int)sizeof(md_tmp)
+tool.exe	assertion_text	.rdata	ascii	0x49a190	0x49b190	assertion failed: EVP_CIPHER_iv_length(cipher) <= 16
+tool.exe	assertion_text	.rdata	ascii	0x49ac0c	0x49bc0c	assertion failed: l <= sizeof(iv)
+tool.exe	assertion_text	.rdata	ascii	0x4be208	0x4bf208	assertion failed: nkey <= EVP_MAX_KEY_LENGTH
+tool.exe	assertion_text	.rdata	ascii	0x4be238	0x4bf238	assertion failed: niv <= EVP_MAX_IV_LENGTH
+tool.exe	assertion_text	.rdata	ascii	0x4be40c	0x4bf40c	assertion failed: ctx->length <= (int)sizeof(ctx->enc_data)
+tool.exe	assertion_text	.rdata	ascii	0x4be528	0x4bf528	assertion failed: ctx->buf_len >= ctx->buf_off
+tool.exe	assertion_text	.rdata	ascii	0x4be558	0x4bf558	assertion failed: ctx->buf_off + i < (int)sizeof(ctx->buf)
+tool.exe	assertion_text	.rdata	ascii	0x4be594	0x4bf594	assertion failed: ctx->buf_off < (int)sizeof(ctx->buf)
+tool.exe	assertion_text	.rdata	ascii	0x4be5cc	0x4bf5cc	assertion failed: ctx->buf_len <= (int)sizeof(ctx->buf)
+tool.exe	assertion_text	.rdata	ascii	0x4be604	0x4bf604	assertion failed: i <= n
+tool.exe	assertion_text	.rdata	ascii	0x4be620	0x4bf620	assertion failed: ctx->buf_off <= (int)sizeof(ctx->buf)
+tool.exe	assertion_text	.rdata	ascii	0x4be658	0x4bf658	assertion failed: ctx->tmp_len <= 3
+tool.exe	tag_subsystem	.rdata	ascii	0x4be680	0x4bf680	c:\mcc\qfe1\h1\code\h1a2\sources\cache\cache_file_builder.c
+tool.exe	tag_subsystem	.rdata	ascii	0x4bf6b0	0x4c06b0	c:\mcc\qfe1\h1\code\h1a2\sources\cache\cache_file_builder_patching.c
+tool.exe	tag_subsystem	.rdata	ascii	0x4bf9d0	0x4c09d0	c:\mcc\qfe1\h1\code\h1a2\sources\cache\cache_file_builder_s3d.c
+tool.exe	tool_command	.rdata	ascii	0x4c9220	0x4ca220	build-cache-file
+tool.exe	runtime_command	.rdata	ascii	0x4cf028	0x4d0028	-tags_dir
+tool.exe	runtime_command	.rdata	ascii	0x4cf034	0x4d0034	-data_dir
+tool.exe	tag_subsystem	.rdata	ascii	0x4d06cf	0x4d16cf	?c:\mcc\qfe1\h1\code\h1a2\sources\tag_files\tag_groups.c
+tool.exe	tag_subsystem	.rdata	ascii	0x4d1978	0x4d2978	c:\mcc\qfe1\h1\code\h1a2\sources\tag_files\tag_files.c
+tool.exe	runtime_command	.rdata	ascii	0x4dc248	0x4dd248	game_variant
+tool.exe	runtime_command	.rdata	ascii	0x4dfeb0	0x4e0eb0	map_name
+tool.exe	tag_subsystem	.rdata	ascii	0x4e2434	0x4e3434	c:\mcc\qfe1\h1\code\h1a2\sources\scenario\scenario.c
+tool.exe	tag_subsystem	.rdata	ascii	0x4e26c4	0x4e36c4	c:\mcc\qfe1\h1\code\h1a2\sources\cache\cache_files_windows.c
+tool.exe	tag_subsystem	.rdata	ascii	0x4eca88	0x4eda88	c:\mcc\qfe1\h1\code\h1a2\sources\cache\cache_files.c
+tool.exe	tag_subsystem	.rdata	ascii	0x4f9ed8	0x4faed8	c:\mcc\qfe1\h1\code\h1a2\sources\scenario\scenario_definitions.c
+tool.exe	tag_subsystem	.rdata	ascii	0x5118ab	0x5128ab	sc:\mcc\qfe1\h1\code\h1a2\sources\tag_files\tag_files_pc.c
+tool.exe	tool_link	.rsrc	utf16le	0x6e17d8	0x5a143d8	tool.exe

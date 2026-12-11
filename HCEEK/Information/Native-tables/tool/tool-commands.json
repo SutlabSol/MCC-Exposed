@@ -1,0 +1,268 @@
+[
+  {
+    "name": "model",
+    "handler_va": "0x0042B740",
+    "required_args": 1,
+    "args_help": "model <source-directory> [use-halo2-permutation-lod-selection-logic?]",
+    "max_args": 2
+  },
+  {
+    "name": "fbx-to-jms",
+    "handler_va": "0x00414540",
+    "required_args": 2,
+    "args_help": "fbx-to-jms <in-file> <out-file>",
+    "max_args": 2
+  },
+  {
+    "name": "fbx-to-jma",
+    "handler_va": "0x004147E0",
+    "required_args": 2,
+    "args_help": "fbx-to-jma <in-file> <out-file> [animation-start-keyframe] [animation-end-keyframe]",
+    "max_args": 4
+  },
+  {
+    "name": "plate",
+    "handler_va": "0x0042D050",
+    "required_args": 4,
+    "args_help": "plate <source-path> <scale[2,8]> <alpha[0.0,1.0]> <desired_sequence_count>",
+    "max_args": 4
+  },
+  {
+    "name": "animations",
+    "handler_va": "0x00424820",
+    "required_args": 1,
+    "args_help": "animations <source-directory>",
+    "max_args": 1
+  },
+  {
+    "name": "unicode-strings",
+    "handler_va": "0x0042FD30",
+    "required_args": 1,
+    "args_help": "unicode-strings <source-directory>",
+    "max_args": 1
+  },
+  {
+    "name": "bitmaps",
+    "handler_va": "0x00427FE0",
+    "required_args": 1,
+    "args_help": "bitmaps <source-directory> [2d|3d|cubemaps|sprites|interface] [debug-plate?]",
+    "max_args": 3
+  },
+  {
+    "name": "bitmap",
+    "handler_va": "0x00427C90",
+    "required_args": 1,
+    "args_help": "bitmap <source-file> [2d|3d|cubemaps|sprites|interface] [debug-plate?]",
+    "max_args": 3
+  },
+  {
+    "name": "structure",
+    "handler_va": "0x0044DE90",
+    "required_args": 2,
+    "args_help": "structure <scenario-directory> <bsp-name> [fix-phantom-bsp]",
+    "max_args": 3
+  },
+  {
+    "name": "structure-lens-flares",
+    "handler_va": "0x0044EA90",
+    "required_args": 1,
+    "args_help": "structure-lens-flares <bsp-name>",
+    "max_args": 1
+  },
+  {
+    "name": "structure-breakable-surfaces",
+    "handler_va": "0x0044D9C0",
+    "required_args": 1,
+    "args_help": "structure-breakable-surfaces <bsp-name>",
+    "max_args": 1
+  },
+  {
+    "name": "collision-geometry",
+    "handler_va": "0x00428950",
+    "required_args": 1,
+    "args_help": "collision-geometry <source-directory> [fix-phantom-bsp]",
+    "max_args": 2
+  },
+  {
+    "name": "physics",
+    "handler_va": "0x0042CAF0",
+    "required_args": 1,
+    "args_help": "physics <source-directory>",
+    "max_args": 1
+  },
+  {
+    "name": "sounds",
+    "handler_va": "0x0042DD90",
+    "required_args": 2,
+    "args_help": "sounds <directory-name> <xbox|wav|ogg> [ogg_only_value_flag<quality or bitrate>]",
+    "max_args": 3
+  },
+  {
+    "name": "sounds-by-type",
+    "handler_va": "0x0042E030",
+    "required_args": 3,
+    "args_help": "sounds-by-type <directory-name> <type> <round to 64 samples?>",
+    "max_args": 3
+  },
+  {
+    "name": "fix-tags",
+    "handler_va": "0x00423DA0",
+    "required_args": 1,
+    "args_help": "fix-tags",
+    "max_args": 1
+  },
+  {
+    "name": "check-shaders",
+    "handler_va": "0x004143C0",
+    "required_args": 1,
+    "args_help": "check-shaders <root-directory>",
+    "max_args": 1
+  },
+  {
+    "name": "check-map",
+    "handler_va": "0x004105C0",
+    "required_args": 1,
+    "args_help": "check-map <scenario-name>",
+    "max_args": 1
+  },
+  {
+    "name": "build-resource-list",
+    "handler_va": "0x0040D050",
+    "required_args": 1,
+    "args_help": "build-resource-list <scenario-name>",
+    "max_args": 1
+  },
+  {
+    "name": "camera-track",
+    "handler_va": "0x00428670",
+    "required_args": 1,
+    "args_help": "camera-track <jma-file>",
+    "max_args": 1
+  },
+  {
+    "name": "build-cache-file",
+    "handler_va": "0x004090A0",
+    "required_args": 2,
+    "args_help": "build-cache-file <scenario-name> <classic|remastered> [resource-map-usage<none|read|read_write>] [log-tag-loads]",
+    "max_args": 4
+  },
+  {
+    "name": "windows-font",
+    "handler_va": "0x00431EC0",
+    "required_args": 0,
+    "args_help": "windows-font",
+    "max_args": 0
+  },
+  {
+    "name": "hud-messages",
+    "handler_va": "0x0042A6E0",
+    "required_args": 1,
+    "args_help": "hud-messages <path> [scenario-name]",
+    "max_args": 2
+  },
+  {
+    "name": "lightmaps",
+    "handler_va": "0x00440D80",
+    "required_args": 4,
+    "args_help": "lightmaps <scenario-name> <bsp-name|all> <quality> <stop threshhold>",
+    "max_args": 4
+  },
+  {
+    "name": "find-dialogue",
+    "handler_va": "0x0042A220",
+    "required_args": 2,
+    "args_help": "find-dialogue <dialogue tag> <directory>",
+    "max_args": 2
+  },
+  {
+    "name": "process-sounds",
+    "handler_va": "0x0043C7E0",
+    "required_args": 4,
+    "args_help": "process-sounds <root path> <substring> <gain+|gain-|gain=|maximum-distance|minimum-distance> <value>",
+    "max_args": 4
+  },
+  {
+    "name": "export-sounds-to-fsb",
+    "handler_va": "0x0043CB40",
+    "required_args": 1,
+    "args_help": "export-sounds-to-fsb sound\\sfx",
+    "max_args": 1
+  },
+  {
+    "name": "copy-detail-objects",
+    "handler_va": "0x00414A40",
+    "required_args": 2,
+    "args_help": "copy-detail-objects <source scenario> <destination scenario>",
+    "max_args": 2
+  },
+  {
+    "name": "merge-scenery",
+    "handler_va": "0x00414CB0",
+    "required_args": 2,
+    "args_help": "merge-scenery <source scenario> <destination scenario>",
+    "max_args": 2
+  },
+  {
+    "name": "import-device-defaults",
+    "handler_va": "0x00429FD0",
+    "required_args": 2,
+    "args_help": "import-device-defaults <defaults|profiles> <savegame path>",
+    "max_args": 2
+  },
+  {
+    "name": "dump-metagame-info",
+    "handler_va": "0x0043C400",
+    "required_args": 0,
+    "args_help": "dump-metagame-info",
+    "max_args": 0
+  },
+  {
+    "name": "export-tag-to-xml",
+    "handler_va": "0x0041FCD0",
+    "required_args": 2,
+    "args_help": "export-tag-to-xml <tag file> <output file>",
+    "max_args": 2
+  },
+  {
+    "name": "export-tags-to-xml",
+    "handler_va": "0x0041FEF0",
+    "required_args": 1,
+    "args_help": "export-tags-to-xml <params listing file> [ignore-structure-bsps?]",
+    "max_args": 2
+  },
+  {
+    "name": "print-tag-to-xml",
+    "handler_va": "0x0041FC70",
+    "required_args": 1,
+    "args_help": "print-tag-to-xml <tag file>",
+    "max_args": 2
+  },
+  {
+    "name": "compile-shaders",
+    "handler_va": "0x00430850",
+    "required_args": 2,
+    "args_help": "compile-shaders <xbox1|xbox1_debug|dx11|dx11_debug> <fx|psh|vsh|all>",
+    "max_args": 2
+  },
+  {
+    "name": "script-doc",
+    "handler_va": "0x00440A10",
+    "required_args": 0,
+    "args_help": "script-doc [function|global name]",
+    "max_args": 1
+  },
+  {
+    "name": "export-scenario-script-data-to-debug-text",
+    "handler_va": "0x00422950",
+    "required_args": 2,
+    "args_help": "export-scenario-script-data-to-debug-text <scenario tag> <output file>",
+    "max_args": 2
+  },
+  {
+    "name": "export-structure-mesh-obj",
+    "handler_va": "0x0044F340",
+    "required_args": 0,
+    "args_help": "export-structure-mesh-obj [tag]",
+    "max_args": 1
+  }
+]

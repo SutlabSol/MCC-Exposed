@@ -1,0 +1,27 @@
+# Exclude generated decompiler dumps, raw disassembly traces, binaries, and temp work
+*/Decompiler/
+*/Information/traces/
+H2EK/Information/cache-builder-*.txt
+HCEEK/Information/game-variant-*.txt
+HCEEK/Information/map-name-*.txt
+
+# Disassembly / C / C# exports & proprietary binaries
+*.c
+*.cs
+*.exe
+*.dll
+*.pdb
+*.map
+*.gpr
+*.rep/
+*.zip
+*.7z
+*.rar
+
+# Python / OS / Scratch
+__pycache__/
+*.pyc
+*.tmp
+work/
+.DS_Store
+Thumbs.db

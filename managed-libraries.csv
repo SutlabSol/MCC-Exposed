@@ -1,0 +1,27 @@
+kit,library,relative_path,bytes,sha256,architecture,clr,csharp_files,status
+H3EK,ManagedBlam.dll,bin/ManagedBlam.dll,21244352,74fb79949c7038d503f2314a8dc1c27ae48e44b9fd6ddbb019d71dbab056abfe,x64,True,491,491 C# files
+H3ODSTEK,ManagedBlam.dll,bin/ManagedBlam.dll,22069488,db71470b67f723d5109683291bdce173a221f3a77a2143a01780703c985802d4,x64,True,497,497 C# files
+HREK,ManagedBlam.dll,bin/ManagedBlam.dll,32048880,2d09f01a8edd63feeb8b58d257ae2d3f0739341213f0cf08955c0e841285d131,x64,True,708,708 C# files
+HREK,ManagedMegalo.dll,bin/ManagedMegalo.dll,1017584,4035145872578daae43d0fe704706869d58da10fcbaf58e65651a67b7fd11c99,x64,True,601,601 C# files
+HREK,BlamPlugin.dll,bin/tools/bonobo/BlamPlugin/BlamPlugin.dll,2619632,7b829d87307dfdceb0adcfeabfe0aeb1a72244468b356b876a773d4b133cc468,x64,True,758,758 C# files
+HREK,BonoboManagedBlamInterfaces.dll,bin/tools/bonobo/BonoboManagedBlamInterfaces/BonoboManagedBlamInterfaces.dll,40176,2ee10c5d22d0db3ed70745f836153a58e2e1e5534b110b1d512311a9cd6f574d,x64,True,53,53 C# files
+HREK,TAE.Shared.Tags.dll,bin/tools/bonobo/TAE.Shared.Tags.dll,60656,e36af5a1b2564af7827dbb3f64cc0e3ea5e8c7c3ff7dc8066ce675ea60468c6d,x64,True,127,127 C# files
+HREK,TAE.Shared.Tags.ManagedBlam.dll,bin/tools/bonobo/TAE.Shared.Tags.ManagedBlam.dll,69872,361afb525ba90434c414428159a6cbcdd3e14d92bde1b0119e7303bff11a93f5,x64,True,80,80 C# files
+HREK,Bungie.Schema.Blam.dll,bin/tools/bonobo/Bungie.Schema.Blam.dll,148208,9f54ea4e1f33daa5aaea7ed678224aa8a7c9d3df1e3d3ddbd0fb5f02304ea30c,x64,True,84,84 C# files
+HREK,Bungie.Blam.dll,bin/tools/bonobo/Bungie.Blam.dll,44784,b5111fc84d0fbfd11d19bab75e044f347362c9f013bcfdf51fdb3d756c863618,x64,True,17,17 C# files
+H4EK,ManagedBlam.dll,bin/ManagedBlam.dll,55305968,d2048a593399da022bfc930d52a5cba22b9197663f6416c20522e2b5235810cc,x64,True,1095,1095 C# files
+H4EK,ManagedMegalo.dll,bin/ManagedMegalo.dll,1509616,43cbab8ebf32f5dab72994c54866c046cbb6b2cb5eee4e0bbb7ee3a537d31a2a,x64,True,823,823 C# files
+H4EK,BlamPlugin.dll,bin/tools/bonobo/BlamPlugin/BlamPlugin.dll,2491632,c7e97793b0546022c8e7e490d5c5b959eeecd6b05263f9c36b72c072f702b3a2,x64,True,743,743 C# files
+H4EK,BonoboManagedBlamInterfaces.dll,bin/tools/bonobo/BonoboManagedBlamInterfaces/BonoboManagedBlamInterfaces.dll,39152,60022f3a251afcb5531f3d08fae910af7ba6c02c662dc350fe9a808c4e0e9c24,x64,True,57,57 C# files
+H4EK,TAE.Shared.Tags.dll,bin/tools/bonobo/TAE.Shared.Tags.dll,62192,49c9f3afeedd79d2766b79f5a8f2cc067b79a9ddb37e68edbdd6259fb2b7c5b6,x64,True,133,133 C# files
+H4EK,TAE.Shared.Tags.ManagedBlam.dll,bin/tools/bonobo/TAE.Shared.Tags.ManagedBlam.dll,73968,c841da90a35414f8e3424e91243c41db3fe65e9af307d1a071754d4faa84f268,x64,True,83,83 C# files
+H4EK,Corinth.Schema.Blam.dll,bin/tools/bonobo/Corinth.Schema.Blam.dll,133872,c3fd1c4a1bae2bddc8a62eeeebc90ba37eb48068b1472d5a1d52b530c03f5baf,x64,True,93,93 C# files
+H4EK,Corinth.Blam.dll,bin/tools/bonobo/Corinth.Blam.dll,40688,1bc164a8607aef6acec5d731c6c3e38cdf61d2e97f2c9ba9d82c76ebd921df59,x64,True,17,17 C# files
+H2AMPEK,ManagedBlam.dll,bin/ManagedBlam.dll,55327184,d9cea540c14d0d2949e99dbeb9bf0944480cd8ac0747d55de0a1ba49cf34e94a,x64,True,1100,1100 C# files
+H2AMPEK,ManagedMegalo.dll,bin/ManagedMegalo.dll,1524784,fe3ee6e6a17f92b968735d7aa94b1666b300007ea8fbf01c3f69d397f734b500,x64,True,830,830 C# files
+H2AMPEK,BlamPlugin.dll,bin/tools/bonobo/BlamPlugin/BlamPlugin.dll,2496056,fffa442946d1c89fb9014e19257611fd218e29c8eaa7be6606028a61bccdc5a0,x64,True,743,743 C# files
+H2AMPEK,BonoboManagedBlamInterfaces.dll,bin/tools/bonobo/BonoboManagedBlamInterfaces/BonoboManagedBlamInterfaces.dll,41016,94a66298528ca2f803ec2f9fd142d13589afbd46ad2a64b9d0bbe3bc737ba04a,x64,True,57,57 C# files
+H2AMPEK,TAE.Shared.Tags.dll,bin/tools/bonobo/TAE.Shared.Tags.dll,64568,8a001712600e8f7e9f8c4760465dd9abbca5d0204cf36022f593ff619c8ebd64,x64,True,133,133 C# files
+H2AMPEK,TAE.Shared.Tags.ManagedBlam.dll,bin/tools/bonobo/TAE.Shared.Tags.ManagedBlam.dll,75832,00676e53ee6735347456305032892d6ef1e4841169a9ea3c96f0664ea7e8fa03,x64,True,83,83 C# files
+H2AMPEK,Corinth.Schema.Blam.dll,bin/tools/bonobo/Corinth.Schema.Blam.dll,135728,b2cbbc0ea0c5fb40c325a6a771e46d38f172d7fa421ceec9b8e73263a08ac7e4,x64,True,93,93 C# files
+H2AMPEK,Corinth.Blam.dll,bin/tools/bonobo/Corinth.Blam.dll,42944,e0b4e7d7531e6b40e22fc9349c2b96d855f518c21d7172b78e251e3e6f9d08b9,x64,True,17,17 C# files

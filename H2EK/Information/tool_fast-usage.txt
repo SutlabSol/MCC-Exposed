@@ -1,0 +1,6 @@
+tool_fast.exe in isolated directory
+usage: tool_fast.exe verb <required options..> [non-required options]
+  structure-from-jms <jms-file> [verbose?]
+  structure-new-from-ass <ass-file> [verbose?]
+
+Exit status 0x1

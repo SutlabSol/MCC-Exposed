@@ -1,0 +1,928 @@
+executable	category	section	encoding	file_offset	rva	value
+Foundation.exe	tool_link	.text	ascii	0x6f6a	0x8d6a	ProjectManagedBlamVersionAttribute
+Foundation.exe	tool_link	.text	ascii	0x712d	0x8f2d	Foundation.exe
+Foundation.exe	tool_link	.text	ascii	0x72b6	0x90b6	FindAndConsumeManagedBlamRemapArg
+Foundation.exe	tool_link	.text	ascii	0x73af	0x91af	managedBlamAssemblyPath
+Foundation.exe	tool_link	.text	ascii	0x76df	0x94df	VerifyManagedBlamVersion
+Foundation.exe	tool_link	.text	ascii	0x7a1d	0x981d	dontCheckManagedBlamVersionNumber
+Foundation.exe	tool_link	.text	ascii	0xb76b	0xd56b	20Sync both your bin directory and Foundation.exe.
+Foundation.exe	tool_link	.text	utf16le	0x99f8	0xb7f8	BlamPlugin\ManagedBlam.dll
+Foundation.exe	tool_link	.rsrc	utf16le	0x1730c	0x1ab0c	Foundation.exe
+Foundation.exe	tool_link	.rsrc	utf16le	0x17400	0x1ac00	Foundation.exe
+MegaloEdit.exe	tool_link	.text	ascii	0xf5e1	0x113e1	<ManagedBlamSystem_Crash>b__0
+MegaloEdit.exe	tool_link	.text	ascii	0x10e38	0x12c38	get_ManagedMegaloCrashed
+MegaloEdit.exe	tool_link	.text	ascii	0x10e51	0x12c51	set_ManagedMegaloCrashed
+MegaloEdit.exe	tool_link	.text	ascii	0x11036	0x12e36	<ManagedMegaloCrashed>k__BackingField
+MegaloEdit.exe	tool_link	.text	ascii	0x11bec	0x139ec	MegaloEdit.exe
+MegaloEdit.exe	tool_link	.text	ascii	0x11ec5	0x13cc5	ManagedBlamSystem_Crash
+MegaloEdit.exe	tool_link	.text	ascii	0x1203d	0x13e3d	ManagedBlamCrashCallback
+MegaloEdit.exe	tool_link	.text	ascii	0x12e0e	0x14c0e	ManagedMegaloSystem
+MegaloEdit.exe	tool_link	.text	ascii	0x13538	0x15338	ManagedBlamCrashInfo
+MegaloEdit.exe	tool_link	.text	ascii	0x135a0	0x153a0	managedmegalo
+MegaloEdit.exe	tool_link	.text	ascii	0x137dc	0x155dc	ManagedMegaloSystemAutoInitAndDisposer
+MegaloEdit.exe	tool_link	.text	utf16le	0x1511a	0x16f1a	ManagedMegalo Version: {0}
+MegaloEdit.exe	tool_link	.text	utf16le	0x152da	0x170da	managedmegalo version
+MegaloEdit.exe	assertion_text	.text	utf16le	0x17447	0x19247	Engine assertion failed: {0} at {1}:{2}
+MegaloEdit.exe	assertion_text	.text	utf16le	0x17ada	0x198da	Engine assertion failed
+MegaloEdit.exe	tool_link	.rsrc	utf16le	0x2d63c	0x2fc3c	MegaloEdit.exe
+MegaloEdit.exe	tool_link	.rsrc	utf16le	0x2d730	0x2fd30	MegaloEdit.exe
+reach_tag_play.exe	assertion_text	.rdata	ascii	0xf3fb70	0xf41370	assertion failed: ctx->cipher->block_size == 1 || ctx->cipher->block_size == 8 || ctx->cipher->block_size == 16
+reach_tag_play.exe	assertion_text	.rdata	ascii	0xf3fbe0	0xf413e0	assertion failed: EVP_CIPHER_CTX_iv_length(ctx) <= (int)sizeof(ctx->iv)
+reach_tag_play.exe	assertion_text	.rdata	ascii	0xf3fc28	0xf41428	assertion failed: bl <= (int)sizeof(ctx->buf)
+reach_tag_play.exe	assertion_text	.rdata	ascii	0xf3fc58	0xf41458	assertion failed: b <= sizeof(ctx->buf)
+reach_tag_play.exe	assertion_text	.rdata	ascii	0xf3fc80	0xf41480	assertion failed: b <= sizeof(ctx->final)
+reach_tag_play.exe	assertion_text	.rdata	ascii	0xf40b20	0xf42320	assertion failed: l <= sizeof(c->iv)
+reach_tag_play.exe	assertion_text	.rdata	ascii	0xf40b48	0xf42348	assertion failed: j <= sizeof(c->iv)
+reach_tag_play.exe	assertion_text	.rdata	ascii	0xf6b788	0xf6cf88	assertion failed: ctx->digest->md_size <= EVP_MAX_MD_SIZE
+reach_tag_play.exe	assertion_text	.rdata	ascii	0xf6be00	0xf6d600	assertion failed: keylen <= sizeof(key)
+reach_tag_play.exe	assertion_text	.rdata	ascii	0xf78160	0xf79960	assertion failed: EVP_CIPHER_key_length(cipher) <= (int)sizeof(md_tmp)
+reach_tag_play.exe	assertion_text	.rdata	ascii	0xf781a8	0xf799a8	assertion failed: EVP_CIPHER_iv_length(cipher) <= 16
+reach_tag_play.exe	assertion_text	.rdata	ascii	0xf79300	0xf7ab00	assertion failed: l <= sizeof(iv)
+reach_tag_play.exe	assertion_text	.rdata	ascii	0xfa3f98	0xfa5798	assertion failed: nkey <= EVP_MAX_KEY_LENGTH
+reach_tag_play.exe	assertion_text	.rdata	ascii	0xfa3fc8	0xfa57c8	assertion failed: niv <= EVP_MAX_IV_LENGTH
+reach_tag_play.exe	assertion_text	.rdata	ascii	0xfa41b8	0xfa59b8	assertion failed: ctx->length <= (int)sizeof(ctx->enc_data)
+reach_tag_play.exe	assertion_text	.rdata	ascii	0xfa4368	0xfa5b68	assertion failed: ctx->buf_len >= ctx->buf_off
+reach_tag_play.exe	assertion_text	.rdata	ascii	0xfa4398	0xfa5b98	assertion failed: ctx->buf_off + i < (int)sizeof(ctx->buf)
+reach_tag_play.exe	assertion_text	.rdata	ascii	0xfa43d8	0xfa5bd8	assertion failed: ctx->buf_off < (int)sizeof(ctx->buf)
+reach_tag_play.exe	assertion_text	.rdata	ascii	0xfa4410	0xfa5c10	assertion failed: ctx->buf_len <= (int)sizeof(ctx->buf)
+reach_tag_play.exe	assertion_text	.rdata	ascii	0xfa4448	0xfa5c48	assertion failed: i <= n
+reach_tag_play.exe	assertion_text	.rdata	ascii	0xfa4468	0xfa5c68	assertion failed: ctx->buf_off <= (int)sizeof(ctx->buf)
+reach_tag_play.exe	assertion_text	.rdata	ascii	0xfa44a0	0xfa5ca0	assertion failed: ctx->tmp_len <= 3
+reach_tag_play.exe	tag_subsystem	.rdata	ascii	0xfaf660	0xfb0e60	c:\mcc\qfe1\reach\shared\engine\source\omaha\scenario\scenario.cpp
+reach_tag_play.exe	runtime_command	.rdata	ascii	0xfb0388	0xfb1b88	scenario_load
+reach_tag_play.exe	runtime_command	.rdata	ascii	0xfbb9f0	0xfbd1f0	game_variant
+reach_tag_play.exe	tag_subsystem	.rdata	ascii	0xfbf4c0	0xfc0cc0	c:\mcc\qfe1\reach\shared\engine\source\omaha\tag_files\tag_files.cpp
+reach_tag_play.exe	assertion_text	.rdata	ascii	0xfc08f0	0xfc20f0	### ASSERTION FAILED:
+reach_tag_play.exe	tag_subsystem	.rdata	ascii	0xfc2bb0	0xfc43b0	c:\mcc\qfe1\reach\shared\engine\source\omaha\tag_files\tag_groups.cpp
+reach_tag_play.exe	tag_subsystem	.rdata	ascii	0xfcd710	0xfcef10	c:\mcc\qfe1\reach\shared\engine\source\omaha\scenario\scenario_zone_resource_set.cpp
+reach_tag_play.exe	tag_subsystem	.rdata	ascii	0xfcfb60	0xfd1360	c:\mcc\qfe1\reach\shared\engine\source\omaha\scenario\scenario_resource_definitions.cpp
+reach_tag_play.exe	tag_subsystem	.rdata	ascii	0xfd0740	0xfd1f40	c:\mcc\qfe1\reach\shared\engine\source\omaha\scenario\scenario_zone_resources.cpp
+reach_tag_play.exe	tag_subsystem	.rdata	ascii	0xfd0ff0	0xfd27f0	c:\mcc\qfe1\reach\shared\engine\source\omaha\scenario\scenario_mostly_guaranteed_allocator.cpp
+reach_tag_play.exe	tag_subsystem	.rdata	ascii	0xfd11d0	0xfd29d0	c:\mcc\qfe1\reach\shared\engine\source\omaha\scenario\scenario_content_status.cpp
+reach_tag_play.exe	runtime_command	.rdata	ascii	0xfd2a10	0xfd4210	init.txt
+reach_tag_play.exe	runtime_command	.rdata	ascii	0xfd4510	0xfd5d10	game_start
+reach_tag_play.exe	runtime_command	.rdata	ascii	0xfde070	0xfdf870	map_name
+reach_tag_play.exe	tag_subsystem	.rdata	ascii	0x1012a50	0x1014250	c:\mcc\qfe1\reach\shared\engine\source\omaha\scenario\scenario_pvs.cpp
+reach_tag_play.exe	tag_subsystem	.rdata	ascii	0x1023a90	0x1025290	c:\mcc\qfe1\reach\shared\engine\source\omaha\scenario\scenario_audibility_builder.cpp
+reach_tag_play.exe	tag_subsystem	.rdata	ascii	0x102b680	0x102ce80	c:\mcc\qfe1\reach\shared\engine\source\omaha\scenario\scenario_definitions.cpp
+reach_tag_play.exe	tag_subsystem	.rdata	ascii	0x1032450	0x1033c50	c:\mcc\qfe1\reach\shared\engine\source\omaha\scenario\scenario_lightmap_definitions.cpp
+reach_tag_play.exe	tool_link	.rdata	ascii	0x1033590	0x1034d90	inspection: scenario_lightmap need to be updated by 'link to scenario lightmap', and try force-xsync with the latest tool.exe
+reach_tag_play.exe	tag_subsystem	.rdata	ascii	0x1035220	0x1036a20	c:\mcc\qfe1\reach\shared\engine\source\omaha\scenario\scenario_load_parameters.cpp
+reach_tag_play.exe	tag_subsystem	.rdata	ascii	0x1038f40	0x103a740	c:\mcc\qfe1\reach\shared\engine\source\omaha\scenario\scenario_pvs_builder.cpp
+reach_tag_play.exe	tag_subsystem	.rdata	ascii	0x1039ed0	0x103b6d0	c:\mcc\qfe1\reach\shared\engine\source\omaha\scenario\scenario_trigger_volumes.h
+reach_tag_play.exe	tag_subsystem	.rdata	ascii	0x1039f90	0x103b790	c:\mcc\qfe1\reach\shared\engine\source\omaha\scenario\scenario_trigger_volumes.cpp
+reach_tag_play.exe	tag_subsystem	.rdata	ascii	0x103d540	0x103ed40	c:\mcc\qfe1\reach\shared\engine\source\omaha\scenario\scenario_map_variant.cpp
+reach_tag_play.exe	tag_subsystem	.rdata	ascii	0x1045ec0	0x10476c0	c:\mcc\qfe1\reach\shared\engine\source\omaha\tag_files\tag_groups_sync.cpp
+reach_tag_play.exe	tool_link	.rdata	ascii	0x1049d40	0x104b540	\tool.exe
+reach_tag_play.exe	tag_subsystem	.rdata	ascii	0x106a8e0	0x106c0e0	c:\mcc\qfe1\reach\shared\engine\source\omaha\cache\cache_file_tag_api_interop.cpp
+reach_tag_play.exe	tag_subsystem	.rdata	ascii	0x108a8d0	0x108c0d0	c:\mcc\qfe1\reach\shared\engine\source\omaha\scenario\scenario_interpolators.cpp
+reach_tag_play.exe	tag_subsystem	.rdata	ascii	0x109e8b0	0x10a00b0	c:\mcc\qfe1\reach\shared\engine\source\omaha\cache\cache_file_builder_tag_resource_manager.cpp
+reach_tag_play.exe	tag_subsystem	.rdata	ascii	0x109f9b0	0x10a11b0	c:\mcc\qfe1\reach\shared\engine\source\omaha\cache\cache_file_builder.h
+reach_tag_play.exe	tag_subsystem	.rdata	ascii	0x10a0690	0x10a1e90	c:\mcc\qfe1\reach\shared\engine\source\omaha\cache\cache_file_builder_sharing_optimizer.cpp
+reach_tag_play.exe	tag_subsystem	.rdata	ascii	0x10ab1b0	0x10ac9b0	c:\mcc\qfe1\reach\shared\engine\source\omaha\tag_files\tag_dependency_definitions.cpp
+reach_tag_play.exe	tag_subsystem	.rdata	ascii	0x10ae810	0x10b0010	c:\mcc\qfe1\reach\shared\engine\source\omaha\tag_files\tag_file_index.cpp
+reach_tag_play.exe	tag_subsystem	.rdata	ascii	0x10b57a0	0x10b6fa0	c:\mcc\qfe1\reach\shared\engine\source\omaha\scenario\scenario_object_definitions.cpp
+reach_tag_play.exe	tag_subsystem	.rdata	ascii	0x10b87f0	0x10b9ff0	c:\mcc\qfe1\reach\shared\engine\source\omaha\scenario\scenario_named_location_volumes.cpp
+reach_tag_play.exe	tag_subsystem	.rdata	ascii	0x10b8f40	0x10ba740	c:\mcc\qfe1\reach\shared\engine\source\omaha\scenario\scenario_cubemap_definitions.cpp
+reach_tag_play.exe	tag_subsystem	.rdata	ascii	0x10b9f10	0x10bb710	c:\mcc\qfe1\reach\shared\engine\source\omaha\scenario\scenario_decorator_definitions.cpp
+reach_tag_play.exe	tag_subsystem	.rdata	ascii	0x10ba6f0	0x10bbef0	c:\mcc\qfe1\reach\shared\engine\source\omaha\scenario\scenario_designer_zones_definitions.cpp
+reach_tag_play.exe	tag_subsystem	.rdata	ascii	0x10bba90	0x10bd290	c:\mcc\qfe1\reach\shared\engine\source\omaha\scenario\scenario_zone_resource_attachment.cpp
+reach_tag_play.exe	tag_subsystem	.rdata	ascii	0x10c4460	0x10c5c60	c:\mcc\qfe1\reach\shared\engine\source\omaha\scenario\scenario_kill_trigger_volumes.cpp
+reach_tag_play.exe	tag_subsystem	.rdata	ascii	0x10c4890	0x10c6090	c:\mcc\qfe1\reach\shared\engine\source\omaha\scenario\scenario_sky.cpp
+reach_tag_play.exe	tag_subsystem	.rdata	ascii	0x10c49b0	0x10c61b0	c:\mcc\qfe1\reach\shared\engine\source\omaha\scenario\scenario_soft_ceilings.cpp
+reach_tag_play.exe	tag_subsystem	.rdata	ascii	0x10d0f90	0x10d2790	c:\mcc\qfe1\reach\shared\engine\source\omaha\cache\cache_files_windows.cpp
+reach_tag_play.exe	tag_subsystem	.rdata	ascii	0x10e84b0	0x10e9cb0	c:\mcc\qfe1\reach\shared\engine\source\omaha\scenario\scenario_zone_set_multi_bsp.cpp
+reach_tag_play.exe	tag_subsystem	.rdata	ascii	0x10ec780	0x10edf80	c:\mcc\qfe1\reach\shared\engine\source\omaha\scenario\scenario_map_variant.h
+reach_tag_play.exe	tag_subsystem	.rdata	ascii	0x1100410	0x1101c10	c:\mcc\qfe1\reach\shared\engine\source\omaha\scenario\scenario_map_variant_blf.cpp
+reach_tag_play.exe	tag_subsystem	.rdata	ascii	0x110dba0	0x110f3a0	c:\mcc\qfe1\reach\shared\engine\source\omaha\cache\cache_file_bulk_reader.cpp
+reach_tag_play.exe	tag_subsystem	.rdata	ascii	0x110fb60	0x1111360	c:\mcc\qfe1\reach\shared\engine\source\omaha\tag_files\tag_groups_tool.cpp
+reach_tag_play.exe	tag_subsystem	.rdata	ascii	0x1113080	0x1114880	c:\mcc\qfe1\reach\shared\engine\source\omaha\tag_files\tag_files_sync_pc.cpp
+reach_tag_play.exe	tool_command	.rdata	ascii	0x1114880	0x1116080	tag_build_cache
+reach_tag_play.exe	tag_subsystem	.rdata	ascii	0x1115b90	0x1117390	c:\mcc\qfe1\reach\shared\engine\source\omaha\tag_files\tag_file_layout_persist.cpp
+reach_tag_play.exe	tag_subsystem	.rdata	ascii	0x1122d10	0x1124510	c:\mcc\qfe1\reach\shared\engine\source\omaha\cache\cache_file_builder_budgeting.cpp
+reach_tag_play.exe	tag_subsystem	.rdata	ascii	0x1123800	0x1125000	c:\mcc\qfe1\reach\shared\engine\source\omaha\cache\cache_file_builder_reports.cpp
+reach_tag_play.exe	tag_subsystem	.rdata	ascii	0x1123960	0x1125160	c:\mcc\qfe1\reach\shared\engine\source\omaha\tag_files\tag_file_index_builders.cpp
+reach_tag_play.exe	tag_subsystem	.rdata	ascii	0x1123c10	0x1125410	c:\mcc\qfe1\reach\shared\engine\source\omaha\cache\cache_file_codec_helpers.h
+reach_tag_play.exe	tag_subsystem	.rdata	ascii	0x1123d60	0x1125560	c:\mcc\qfe1\reach\shared\engine\source\omaha\cache\cache_file_eslib_codec.cpp
+reach_tag_play.exe	tag_subsystem	.rdata	ascii	0x1124fd0	0x11267d0	c:\mcc\qfe1\reach\shared\engine\source\omaha\cache\cache_file_builder_output.cpp
+reach_tag_play.exe	tag_subsystem	.rdata	ascii	0x1125cb0	0x11274b0	c:\mcc\qfe1\reach\shared\engine\source\omaha\cache\cache_file_builder_stream.cpp
+reach_tag_play.exe	tag_subsystem	.rdata	ascii	0x1125ea0	0x11276a0	c:\mcc\qfe1\reach\shared\engine\source\omaha\cache\cache_file_tag_builder_copy.h
+reach_tag_play.exe	tag_subsystem	.rdata	ascii	0x1127ec0	0x11296c0	c:\mcc\qfe1\reach\shared\engine\source\omaha\cache\cache_file_xor_codec.cpp
+reach_tag_play.exe	tag_subsystem	.rdata	ascii	0x11280b0	0x11298b0	c:\mcc\qfe1\reach\shared\engine\source\omaha\cache\cache_file_trans_eslib_codec.cpp
+reach_tag_play.exe	tag_subsystem	.rdata	ascii	0x1128610	0x1129e10	c:\mcc\qfe1\reach\shared\engine\source\omaha\tag_files\tag_file_interface.cpp
+reach_tag_play.exe	tool_command	.rdata	ascii	0x11506d0	0x1151ed0	ai_verify_tags
+reach_tag_play.exe	tool_command	.rdata	ascii	0x11657a8	0x1166fa8	net_build_map_variant
+reach_tag_play.exe	tag_subsystem	.rdata	ascii	0x1198820	0x119a020	c:\mcc\qfe1\reach\shared\engine\source\omaha\scenario\scenario_map_variant_action.cpp
+reach_tag_play.exe	tag_subsystem	.rdata	ascii	0x119ae00	0x119c600	c:\mcc\qfe1\reach\shared\engine\source\omaha\cache\cache_file_uncompressed_codec.cpp
+reach_tag_play.exe	tag_subsystem	.rdata	ascii	0x119b0d0	0x119c8d0	c:\mcc\qfe1\reach\shared\engine\source\omaha\cache\cache_file_codec_work.cpp
+reach_tag_play.exe	tag_subsystem	.rdata	ascii	0x11a3d00	0x11a5500	c:\mcc\qfe1\reach\shared\engine\source\omaha\tag_files\tag_dependency_index.cpp
+reach_tag_play.exe	tag_subsystem	.rdata	ascii	0x11a3fe0	0x11a57e0	c:\mcc\qfe1\reach\shared\engine\source\omaha\tag_files\tag_file_remote_backend.cpp
+reach_tag_play.exe	tag_subsystem	.rdata	ascii	0x11a44b0	0x11a5cb0	c:\mcc\qfe1\reach\shared\engine\source\omaha\tag_files\tag_file_load_predictor_windows.cpp
+reach_tag_play.exe	tag_subsystem	.rdata	ascii	0x11a4610	0x11a5e10	c:\mcc\qfe1\reach\shared\engine\source\omaha\tag_files\tag_file_group_instance_cache.cpp
+reach_tag_play.exe	tag_subsystem	.rdata	ascii	0x11a5290	0x11a6a90	c:\mcc\qfe1\reach\shared\engine\source\omaha\tag_files\tag_file_backend_resource_manager.cpp
+reach_tag_play.exe	tag_subsystem	.rdata	ascii	0x11a69f0	0x11a81f0	c:\mcc\qfe1\reach\shared\engine\source\omaha\cache\cache_file_builder_output_persist_streams.cpp
+reach_tag_play.exe	tag_subsystem	.rdata	ascii	0x11a6f90	0x11a8790	c:\mcc\qfe1\reach\shared\engine\source\omaha\cache\cache_file_tag_resource_checksum.cpp
+reach_tag_play.exe	tag_subsystem	.rdata	ascii	0x11a7530	0x11a8d30	c:\mcc\qfe1\reach\shared\engine\source\omaha\cache\cache_file_codec_helpers.cpp
+reach_tag_play.exe	tag_subsystem	.rdata	ascii	0x11aa9f0	0x11ac1f0	c:\mcc\qfe1\reach\shared\engine\source\omaha\cache\cache_file_codec_transforms.h
+reach_tag_play.exe	tag_subsystem	.rdata	ascii	0x11aab90	0x11ac390	c:\mcc\qfe1\reach\shared\engine\source\omaha\cache\cache_file_codec_transforms.cpp
+reach_tag_play.exe	tag_subsystem	.rdata	ascii	0x11ad220	0x11aea20	c:\mcc\qfe1\reach\shared\engine\source\omaha\cache\cache_file_io_failure.cpp
+reach_tag_play.exe	assertion_text	.rdata	ascii	0x1373690	0x1374e90	### ASSERTION FAILED: at %s,#%d
+reach_tag_play.exe	assertion_text	.rdata	ascii	0x13736b7	0x1374eb7	### ASSERTION FAILED:  at %s,#%d
+reach_tag_play.exe	tag_subsystem	.rdata	ascii	0x13c32c0	0x13c4ac0	c:\mcc\qfe1\reach\shared\engine\source\omaha\scenario\scenario_placement.cpp
+reach_tag_test.exe	tag_subsystem	.rdata	ascii	0x1581e50	0x1582a50	c:\mcc\qfe1\reach\shared\engine\source\omaha\scenario\scenario.cpp
+reach_tag_test.exe	runtime_command	.rdata	ascii	0x1583048	0x1583c48	scenario_load
+reach_tag_test.exe	tag_subsystem	.rdata	ascii	0x15890b0	0x1589cb0	c:\mcc\qfe1\reach\shared\engine\source\omaha\tag_files\tag_files.cpp
+reach_tag_test.exe	runtime_command	.rdata	ascii	0x158d4b0	0x158e0b0	game_variant
+reach_tag_test.exe	assertion_text	.rdata	ascii	0x15996f0	0x159a2f0	### ASSERTION FAILED:
+reach_tag_test.exe	tag_subsystem	.rdata	ascii	0x159cd70	0x159d970	c:\mcc\qfe1\reach\shared\engine\source\omaha\scenario\scenario_zone_resource_set.cpp
+reach_tag_test.exe	tag_subsystem	.rdata	ascii	0x159dbb0	0x159e7b0	c:\mcc\qfe1\reach\shared\engine\source\omaha\tag_files\tag_groups.cpp
+reach_tag_test.exe	tag_subsystem	.rdata	ascii	0x15aa840	0x15ab440	c:\mcc\qfe1\reach\shared\engine\source\omaha\scenario\scenario_definitions.cpp
+reach_tag_test.exe	tag_subsystem	.rdata	ascii	0x15b0ab0	0x15b16b0	c:\mcc\qfe1\reach\shared\engine\source\omaha\scenario\scenario_resource_definitions.cpp
+reach_tag_test.exe	tag_subsystem	.rdata	ascii	0x15b3050	0x15b3c50	c:\mcc\qfe1\reach\shared\engine\source\omaha\scenario\scenario_load_parameters.cpp
+reach_tag_test.exe	tag_subsystem	.rdata	ascii	0x15b3490	0x15b4090	c:\mcc\qfe1\reach\shared\engine\source\omaha\scenario\scenario_pvs.cpp
+reach_tag_test.exe	tag_subsystem	.rdata	ascii	0x15b4160	0x15b4d60	c:\mcc\qfe1\reach\shared\engine\source\omaha\scenario\scenario_pvs_builder.cpp
+reach_tag_test.exe	tag_subsystem	.rdata	ascii	0x15b4d80	0x15b5980	c:\mcc\qfe1\reach\shared\engine\source\omaha\scenario\scenario_content_status.cpp
+reach_tag_test.exe	tag_subsystem	.rdata	ascii	0x15cfbc0	0x15d07c0	c:\mcc\qfe1\reach\shared\engine\source\omaha\scenario\scenario_lightmap_definitions.cpp
+reach_tag_test.exe	tool_link	.rdata	ascii	0x15d1120	0x15d1d20	inspection: scenario_lightmap need to be updated by 'link to scenario lightmap', and try force-xsync with the latest tool.exe
+reach_tag_test.exe	tag_subsystem	.rdata	ascii	0x15d1c90	0x15d2890	c:\mcc\qfe1\reach\shared\engine\source\omaha\scenario\scenario_trigger_volumes.h
+reach_tag_test.exe	tag_subsystem	.rdata	ascii	0x15d1e60	0x15d2a60	c:\mcc\qfe1\reach\shared\engine\source\omaha\scenario\scenario_trigger_volumes.cpp
+reach_tag_test.exe	tag_subsystem	.rdata	ascii	0x15d3860	0x15d4460	c:\mcc\qfe1\reach\shared\engine\source\omaha\scenario\scenario_zone_resources.cpp
+reach_tag_test.exe	runtime_command	.rdata	ascii	0x15d4710	0x15d5310	init.txt
+reach_tag_test.exe	tag_subsystem	.rdata	ascii	0x15d4cc0	0x15d58c0	c:\mcc\qfe1\reach\shared\engine\source\omaha\scenario\scenario_audibility_builder.cpp
+reach_tag_test.exe	runtime_command	.rdata	ascii	0x15e1850	0x15e2450	map_name
+reach_tag_test.exe	runtime_command	.rdata	ascii	0x15f9b90	0x15fa790	game_start
+reach_tag_test.exe	tag_subsystem	.rdata	ascii	0x1619ff0	0x161abf0	c:\mcc\qfe1\reach\shared\engine\source\omaha\scenario\scenario_mostly_guaranteed_allocator.cpp
+reach_tag_test.exe	tool_link	.rdata	ascii	0x16291c8	0x1629dc8	\tool.exe
+reach_tag_test.exe	tag_subsystem	.rdata	ascii	0x1637000	0x1637c00	c:\mcc\qfe1\reach\shared\engine\source\omaha\scenario\scenario_map_variant.cpp
+reach_tag_test.exe	tag_subsystem	.rdata	ascii	0x163ac70	0x163b870	c:\mcc\qfe1\reach\shared\engine\source\omaha\tag_files\tag_groups_sync.cpp
+reach_tag_test.exe	tag_subsystem	.rdata	ascii	0x163ff60	0x1640b60	c:\mcc\qfe1\reach\shared\engine\source\omaha\cache\cache_files.cpp
+reach_tag_test.exe	tag_subsystem	.rdata	ascii	0x1679d00	0x167a900	c:\mcc\qfe1\reach\shared\engine\source\omaha\scenario\scenario_faux_data_definitions.cpp
+reach_tag_test.exe	tag_subsystem	.rdata	ascii	0x1680240	0x1680e40	c:\mcc\qfe1\reach\shared\engine\source\omaha\scenario\scenario_interpolators.cpp
+reach_tag_test.exe	tag_subsystem	.rdata	ascii	0x16974e0	0x16980e0	c:\mcc\qfe1\reach\shared\engine\source\omaha\cache\cache_file_builder_tag_resource_manager.cpp
+reach_tag_test.exe	tag_subsystem	.rdata	ascii	0x169a040	0x169ac40	c:\mcc\qfe1\reach\shared\engine\source\omaha\cache\cache_file_builder.h
+reach_tag_test.exe	tag_subsystem	.rdata	ascii	0x169ab40	0x169b740	c:\mcc\qfe1\reach\shared\engine\source\omaha\cache\cache_file_builder_sharing_optimizer.cpp
+reach_tag_test.exe	tag_subsystem	.rdata	ascii	0x169bec0	0x169cac0	c:\mcc\qfe1\reach\shared\engine\source\omaha\cache\cache_file_builder_layout_optimizer.h
+reach_tag_test.exe	tag_subsystem	.rdata	ascii	0x16a8bc0	0x16a97c0	c:\mcc\qfe1\reach\shared\engine\source\omaha\cache\cache_file_tag_package_definitions.cpp
+reach_tag_test.exe	tag_subsystem	.rdata	ascii	0x16a95b0	0x16aa1b0	c:\mcc\qfe1\reach\shared\engine\source\omaha\tag_files\tag_dependency_definitions.cpp
+reach_tag_test.exe	tag_subsystem	.rdata	ascii	0x16b2340	0x16b2f40	c:\mcc\qfe1\reach\shared\engine\source\omaha\cache\cache_file_builder.cpp
+reach_tag_test.exe	tool_command	.rdata	ascii	0x16b37d0	0x16b43d0	build_cache_file_initialize_cache_file_gestalt_observer
+reach_tag_test.exe	tool_command	.rdata	ascii	0x16b3a18	0x16b4618	build_cache_file_mark_sampled_bitmaps
+reach_tag_test.exe	tool_command	.rdata	ascii	0x16b3bc8	0x16b47c8	build_cache_file_process_zone_set_lightmaps
+reach_tag_test.exe	tool_command	.rdata	ascii	0x16b3cf8	0x16b48f8	build_cache_file_cull_tags
+reach_tag_test.exe	tool_command	.rdata	ascii	0x16b3db8	0x16b49b8	build_cache_file_record_max_shader_gpr_usage
+reach_tag_test.exe	tool_command	.rdata	ascii	0x16b3e28	0x16b4a28	build_cache_file_strip_debug_geometry
+reach_tag_test.exe	tool_command	.rdata	ascii	0x16b3ea0	0x16b4aa0	build_cache_file_strip_unused_collision_model_physics
+reach_tag_test.exe	tool_command	.rdata	ascii	0x16b3f10	0x16b4b10	build_cache_file_optimize_tags
+reach_tag_test.exe	tool_command	.rdata	ascii	0x16b4038	0x16b4c38	build_cache_file_add_additional_music
+reach_tag_test.exe	tool_command	.rdata	ascii	0x16b40a8	0x16b4ca8	build_cache_file_create_and_register_resources
+reach_tag_test.exe	tool_command	.rdata	ascii	0x16b4128	0x16b4d28	build_cache_file_remove_content_for_dvd_build
+reach_tag_test.exe	tool_command	.rdata	ascii	0x16b41a0	0x16b4da0	build_cache_file_attach_resources_to_zones
+reach_tag_test.exe	tool_command	.rdata	ascii	0x16b4210	0x16b4e10	build_cache_file_tag_resources_names
+reach_tag_test.exe	tool_command	.rdata	ascii	0x16b42a0	0x16b4ea0	build_cache_file_add_tag_resources
+reach_tag_test.exe	tool_command	.rdata	ascii	0x16b4e58	0x16b5a58	build_cache_file_get_used_shared_files
+reach_tag_test.exe	tool_command	.rdata	ascii	0x16b4eb8	0x16b5ab8	build_cache_file_begin_sharing
+reach_tag_test.exe	tool_command	.rdata	ascii	0x16b4f58	0x16b5b58	build_cache_file_count_sound_samples
+reach_tag_test.exe	tool_command	.rdata	ascii	0x16b4fb8	0x16b5bb8	build_cache_file_sound_gestalt
+reach_tag_test.exe	tool_command	.rdata	ascii	0x16b5010	0x16b5c10	build_cache_file_shader_optimize
+reach_tag_test.exe	tool_command	.rdata	ascii	0x16b5088	0x16b5c88	build_cache_file_create_tag_group_name_string_ids
+reach_tag_test.exe	tool_command	.rdata	ascii	0x16b5108	0x16b5d08	build_cache_file_stream_tag_physical_sections
+reach_tag_test.exe	tool_command	.rdata	ascii	0x16b53b8	0x16b5fb8	build_cache_file_compute_content_hashes
+reach_tag_test.exe	tool_command	.rdata	ascii	0x16b5418	0x16b6018	build_cache_file_write_tags
+reach_tag_test.exe	tool_command	.rdata	ascii	0x16b5470	0x16b6070	build_cache_file_add_string_ids
+reach_tag_test.exe	tool_command	.rdata	ascii	0x16b54d0	0x16b60d0	build_cache_file_add_debug_tag_names
+reach_tag_test.exe	tool_command	.rdata	ascii	0x16b5540	0x16b6140	build_cache_file_add_additional_debug_info
+reach_tag_test.exe	tool_command	.rdata	ascii	0x16b55a8	0x16b61a8	build_cache_file_end_sharing
+reach_tag_test.exe	tool_command	.rdata	ascii	0x16b5618	0x16b6218	build_cache_file_finalize_and_byte_swap_header
+reach_tag_test.exe	tool_command	.rdata	ascii	0x16b5680	0x16b6280	build_cache_file_sign_header
+reach_tag_test.exe	tool_command	.rdata	ascii	0x16b56e0	0x16b62e0	build_cache_file_write_header_and_compress
+reach_tag_test.exe	tool_command	.rdata	ascii	0x16b57b8	0x16b63b8	build_cache_file_generate_resource_report
+reach_tag_test.exe	tag_subsystem	.rdata	ascii	0x16b9020	0x16b9c20	c:\mcc\qfe1\reach\shared\engine\source\omaha\cache\cache_file_definitions.h
+reach_tag_test.exe	tag_subsystem	.rdata	ascii	0x16b9390	0x16b9f90	c:\mcc\qfe1\reach\shared\engine\source\omaha\cache\cache_file_future_development.h
+reach_tag_test.exe	tag_subsystem	.rdata	ascii	0x16b9e30	0x16baa30	c:\mcc\qfe1\reach\shared\engine\source\omaha\tag_files\tag_file_index.cpp
+reach_tag_test.exe	tag_subsystem	.rdata	ascii	0x16ba7d0	0x16bb3d0	c:\mcc\qfe1\reach\shared\engine\source\omaha\cache\cache_file_tag_api_interop.cpp
+reach_tag_test.exe	tag_subsystem	.rdata	ascii	0x16bc110	0x16bcd10	c:\mcc\qfe1\reach\shared\engine\source\omaha\scenario\scenario_named_location_volumes.cpp
+reach_tag_test.exe	tag_subsystem	.rdata	ascii	0x16be580	0x16bf180	c:\mcc\qfe1\reach\shared\engine\source\omaha\scenario\scenario_object_definitions.cpp
+reach_tag_test.exe	tag_subsystem	.rdata	ascii	0x16c3d60	0x16c4960	c:\mcc\qfe1\reach\shared\engine\source\omaha\scenario\scenario_decorator_definitions.cpp
+reach_tag_test.exe	tag_subsystem	.rdata	ascii	0x16c4b10	0x16c5710	c:\mcc\qfe1\reach\shared\engine\source\omaha\scenario\scenario_dumplings.cpp
+reach_tag_test.exe	tag_subsystem	.rdata	ascii	0x16c4e70	0x16c5a70	c:\mcc\qfe1\reach\shared\engine\source\omaha\scenario\scenario_designer_zones_definitions.cpp
+reach_tag_test.exe	tag_subsystem	.rdata	ascii	0x16c5740	0x16c6340	c:\mcc\qfe1\reach\shared\engine\source\omaha\scenario\scenario_zone_debugger_definitions.cpp
+reach_tag_test.exe	tag_subsystem	.rdata	ascii	0x16c5880	0x16c6480	c:\mcc\qfe1\reach\shared\engine\source\omaha\scenario\scenario_map_variant_definitions.cpp
+reach_tag_test.exe	tag_subsystem	.rdata	ascii	0x16c5c80	0x16c6880	c:\mcc\qfe1\reach\shared\engine\source\omaha\scenario\scenario_cubemap_definitions.cpp
+reach_tag_test.exe	tag_subsystem	.rdata	ascii	0x16cd470	0x16ce070	c:\mcc\qfe1\reach\shared\engine\source\omaha\scenario\scenario_sky.cpp
+reach_tag_test.exe	tag_subsystem	.rdata	ascii	0x16d4010	0x16d4c10	c:\mcc\qfe1\reach\shared\engine\source\omaha\scenario\scenario_kill_trigger_volumes.cpp
+reach_tag_test.exe	tag_subsystem	.rdata	ascii	0x16d5be0	0x16d67e0	c:\mcc\qfe1\reach\shared\engine\source\omaha\scenario\scenario_soft_ceilings.cpp
+reach_tag_test.exe	tag_subsystem	.rdata	ascii	0x16e4ed0	0x16e5ad0	c:\mcc\qfe1\reach\shared\engine\source\omaha\cache\cache_files_windows.cpp
+reach_tag_test.exe	tag_subsystem	.rdata	ascii	0x170cac0	0x170d6c0	c:\mcc\qfe1\reach\shared\engine\source\omaha\scenario\scenario_map_variant.h
+reach_tag_test.exe	tag_subsystem	.rdata	ascii	0x170e450	0x170f050	c:\mcc\qfe1\reach\shared\engine\source\omaha\scenario\scenario_zone_resource_attachment.cpp
+reach_tag_test.exe	tag_subsystem	.rdata	ascii	0x170fe00	0x1710a00	c:\mcc\qfe1\reach\shared\engine\source\omaha\scenario\scenario_zone_set_multi_bsp.cpp
+reach_tag_test.exe	tool_command	.rdata	ascii	0x1731b50	0x1732750	tag_build_cache
+reach_tag_test.exe	tag_subsystem	.rdata	ascii	0x1733df0	0x17349f0	c:\mcc\qfe1\reach\shared\engine\source\omaha\tag_files\tag_file_layout_persist.cpp
+reach_tag_test.exe	tag_subsystem	.rdata	ascii	0x173ee50	0x173fa50	c:\mcc\qfe1\reach\shared\engine\source\omaha\scenario\scenario_map_variant_blf.cpp
+reach_tag_test.exe	tag_subsystem	.rdata	ascii	0x173f8c0	0x17404c0	c:\mcc\qfe1\reach\shared\engine\source\omaha\cache\cache_file_tag_resource_runtime.cpp
+reach_tag_test.exe	tag_subsystem	.rdata	ascii	0x1748e10	0x1749a10	c:\mcc\qfe1\reach\shared\engine\source\omaha\cache\cache_file_builder_sectioned.cpp
+reach_tag_test.exe	tag_subsystem	.rdata	ascii	0x1764e10	0x1765a10	c:\mcc\qfe1\reach\shared\engine\source\omaha\cache\cache_file_bulk_reader.cpp
+reach_tag_test.exe	tag_subsystem	.rdata	ascii	0x1767430	0x1768030	c:\mcc\qfe1\reach\shared\engine\source\omaha\tag_files\tag_groups_tool.cpp
+reach_tag_test.exe	tag_subsystem	.rdata	ascii	0x176b340	0x176bf40	c:\mcc\qfe1\reach\shared\engine\source\omaha\tag_files\tag_files_sync_pc.cpp
+reach_tag_test.exe	tag_subsystem	.rdata	ascii	0x177b780	0x177c380	c:\mcc\qfe1\reach\shared\engine\source\omaha\cache\cache_file_builder_memory_override.cpp
+reach_tag_test.exe	tag_subsystem	.rdata	ascii	0x177b890	0x177c490	c:\mcc\qfe1\reach\shared\engine\source\omaha\cache\cache_file_builder_windows.cpp
+reach_tag_test.exe	tag_subsystem	.rdata	ascii	0x177bcd0	0x177c8d0	c:\mcc\qfe1\reach\shared\engine\source\omaha\cache\cache_file_builder_budgeting.cpp
+reach_tag_test.exe	tag_subsystem	.rdata	ascii	0x177bf70	0x177cb70	c:\mcc\qfe1\reach\shared\engine\source\omaha\cache\cache_file_builder_game_resource_registrar.cpp
+reach_tag_test.exe	tag_subsystem	.rdata	ascii	0x177cb30	0x177d730	c:\mcc\qfe1\reach\shared\engine\source\omaha\cache\cache_file_builder_reports.cpp
+reach_tag_test.exe	tag_subsystem	.rdata	ascii	0x177d1c0	0x177ddc0	c:\mcc\qfe1\reach\shared\engine\source\omaha\tag_files\tag_file_index_builders.cpp
+reach_tag_test.exe	tag_subsystem	.rdata	ascii	0x177e410	0x177f010	c:\mcc\qfe1\reach\shared\engine\source\omaha\cache\cache_file_builder_tag_resource_redirectors.cpp
+reach_tag_test.exe	tag_subsystem	.rdata	ascii	0x177ed60	0x177f960	c:\mcc\qfe1\reach\shared\engine\source\omaha\cache\cache_file_builder_layout_optimizer.cpp
+reach_tag_test.exe	tag_subsystem	.rdata	ascii	0x17808c0	0x17814c0	c:\mcc\qfe1\reach\shared\engine\source\omaha\cache\cache_file_builder_resource_layout_optimizer.cpp
+reach_tag_test.exe	tag_subsystem	.rdata	ascii	0x1780cd0	0x17818d0	c:\mcc\qfe1\reach\shared\engine\source\omaha\cache\cache_file_builder_map_usage_key.cpp
+reach_tag_test.exe	tag_subsystem	.rdata	ascii	0x1780dd0	0x17819d0	c:\mcc\qfe1\reach\shared\engine\source\omaha\cache\cache_file_eslib_codec.cpp
+reach_tag_test.exe	tag_subsystem	.rdata	ascii	0x17810b0	0x1781cb0	c:\mcc\qfe1\reach\shared\engine\source\omaha\cache\cache_file_codec_helpers.h
+reach_tag_test.exe	tag_subsystem	.rdata	ascii	0x1785640	0x1786240	c:\mcc\qfe1\reach\shared\engine\source\omaha\tag_files\tag_file_interface.cpp
+reach_tag_test.exe	tag_subsystem	.rdata	ascii	0x1786950	0x1787550	c:\mcc\qfe1\reach\shared\engine\source\omaha\cache\cache_file_tag_builder_copy.h
+reach_tag_test.exe	tag_subsystem	.rdata	ascii	0x1786a40	0x1787640	c:\mcc\qfe1\reach\shared\engine\source\omaha\cache\cache_file_builder_stream.cpp
+reach_tag_test.exe	tag_subsystem	.rdata	ascii	0x17877b0	0x17883b0	c:\mcc\qfe1\reach\shared\engine\source\omaha\cache\cache_file_builder_resource_library.cpp
+reach_tag_test.exe	tag_subsystem	.rdata	ascii	0x1788640	0x1789240	c:\mcc\qfe1\reach\shared\engine\source\omaha\cache\cache_file_builder_tracer.cpp
+reach_tag_test.exe	tag_subsystem	.rdata	ascii	0x1788c30	0x1789830	c:\mcc\qfe1\reach\shared\engine\source\omaha\cache\cache_file_builder_global_tag_registry.cpp
+reach_tag_test.exe	tag_subsystem	.rdata	ascii	0x1788d70	0x1789970	c:\mcc\qfe1\reach\shared\engine\source\omaha\cache\cache_file_builder_allocator.cpp
+reach_tag_test.exe	tag_subsystem	.rdata	ascii	0x1789ae0	0x178a6e0	c:\mcc\qfe1\reach\shared\engine\source\omaha\cache\cache_file_builder_output.cpp
+reach_tag_test.exe	tag_subsystem	.rdata	ascii	0x178a3c0	0x178afc0	c:\mcc\qfe1\reach\shared\engine\source\omaha\cache\cache_file_builder_dvd_strippers.cpp
+reach_tag_test.exe	tag_subsystem	.rdata	ascii	0x178a490	0x178b090	c:\mcc\qfe1\reach\shared\engine\source\omaha\cache\cache_file_builder_security.cpp
+reach_tag_test.exe	tag_subsystem	.rdata	ascii	0x178bc6f	0x178c86f	Rc:\mcc\qfe1\reach\shared\engine\source\omaha\cache\cache_file_xor_codec.cpp
+reach_tag_test.exe	tag_subsystem	.rdata	ascii	0x178c0a0	0x178cca0	c:\mcc\qfe1\reach\shared\engine\source\omaha\cache\cache_file_trans_eslib_codec.cpp
+reach_tag_test.exe	tool_command	.rdata	ascii	0x17c4db0	0x17c59b0	ai_verify_tags
+reach_tag_test.exe	tool_command	.rdata	ascii	0x17cd610	0x17ce210	net_build_map_variant
+reach_tag_test.exe	tag_subsystem	.rdata	ascii	0x17f9ae0	0x17fa6e0	c:\mcc\qfe1\reach\shared\engine\source\omaha\scenario\scenario_map_variant_action.cpp
+reach_tag_test.exe	tag_subsystem	.rdata	ascii	0x1802970	0x1803570	c:\mcc\qfe1\reach\shared\engine\source\omaha\tag_files\tag_file_remote_backend.cpp
+reach_tag_test.exe	tag_subsystem	.rdata	ascii	0x18038b0	0x18044b0	c:\mcc\qfe1\reach\shared\engine\source\omaha\tag_files\tag_dependency_index.cpp
+reach_tag_test.exe	tag_subsystem	.rdata	ascii	0x18044f0	0x18050f0	c:\mcc\qfe1\reach\shared\engine\source\omaha\tag_files\tag_file_load_predictor_windows.cpp
+reach_tag_test.exe	tag_subsystem	.rdata	ascii	0x1806150	0x1806d50	c:\mcc\qfe1\reach\shared\engine\source\omaha\tag_files\tag_file_backend_resource_manager.cpp
+reach_tag_test.exe	tag_subsystem	.rdata	ascii	0x1807490	0x1808090	c:\mcc\qfe1\reach\shared\engine\source\omaha\tag_files\tag_file_group_instance_cache.cpp
+reach_tag_test.exe	tag_subsystem	.rdata	ascii	0x1808560	0x1809160	c:\mcc\qfe1\reach\shared\engine\source\omaha\tag_files\tag_files_sync_host_target.cpp
+reach_tag_test.exe	runtime_command	.rdata	ascii	0x1808bb8	0x18097b8	debug_menu_init.txt
+reach_tag_test.exe	tag_subsystem	.rdata	ascii	0x180a900	0x180b500	c:\mcc\qfe1\reach\shared\engine\source\omaha\cache\cache_file_tag_resource_data_access.cpp
+reach_tag_test.exe	tag_subsystem	.rdata	ascii	0x180ac40	0x180b840	c:\mcc\qfe1\reach\shared\engine\source\omaha\cache\cache_file_tag_resource_location_table.cpp
+reach_tag_test.exe	tag_subsystem	.rdata	ascii	0x180bd40	0x180c940	c:\mcc\qfe1\reach\shared\engine\source\omaha\cache\cache_file_runtime_codecs.cpp
+reach_tag_test.exe	tag_subsystem	.rdata	ascii	0x180be10	0x180ca10	c:\mcc\qfe1\reach\shared\engine\source\omaha\cache\cache_file_codec_work.cpp
+reach_tag_test.exe	tag_subsystem	.rdata	ascii	0x180d940	0x180e540	c:\mcc\qfe1\reach\shared\engine\source\omaha\scenario\scenario_zone_state.cpp
+reach_tag_test.exe	tag_subsystem	.rdata	ascii	0x180da70	0x180e670	c:\mcc\qfe1\reach\shared\engine\source\omaha\cache\cache_file_tag_resource_datum_handler.cpp
+reach_tag_test.exe	tag_subsystem	.rdata	ascii	0x180e050	0x180ec50	c:\mcc\qfe1\reach\shared\engine\source\omaha\cache\cache_file_tag_resource_location_handler.cpp
+reach_tag_test.exe	tag_subsystem	.rdata	ascii	0x180e120	0x180ed20	c:\mcc\qfe1\reach\shared\engine\source\omaha\cache\cache_file_tag_resource_codec_library.cpp
+reach_tag_test.exe	tag_subsystem	.rdata	ascii	0x180e340	0x180ef40	c:\mcc\qfe1\reach\shared\engine\source\omaha\cache\cache_file_tag_resource_control_manager.cpp
+reach_tag_test.exe	tag_subsystem	.rdata	ascii	0x180e580	0x180f180	c:\mcc\qfe1\reach\shared\engine\source\omaha\cache\cache_file_uncompressed_codec.cpp
+reach_tag_test.exe	tag_subsystem	.rdata	ascii	0x18164a0	0x18170a0	c:\mcc\qfe1\reach\shared\engine\source\omaha\cache\cache_file_tag_resource_checksum.cpp
+reach_tag_test.exe	tag_subsystem	.rdata	ascii	0x1816f90	0x1817b90	c:\mcc\qfe1\reach\shared\engine\source\omaha\cache\cache_file_builder_output_persist_streams.cpp
+reach_tag_test.exe	tag_subsystem	.rdata	ascii	0x18172f0	0x1817ef0	c:\mcc\qfe1\reach\shared\engine\source\omaha\cache\cache_file_codec_helpers.cpp
+reach_tag_test.exe	tag_subsystem	.rdata	ascii	0x18183c0	0x1818fc0	c:\mcc\qfe1\reach\shared\engine\source\omaha\cache\cache_file_codec_transforms.h
+reach_tag_test.exe	tag_subsystem	.rdata	ascii	0x1818500	0x1819100	c:\mcc\qfe1\reach\shared\engine\source\omaha\cache\cache_file_codec_transforms.cpp
+reach_tag_test.exe	tag_subsystem	.rdata	ascii	0x1823c90	0x1824890	c:\mcc\qfe1\reach\shared\engine\source\omaha\cache\cache_file_io_failure.cpp
+reach_tag_test.exe	tag_subsystem	.rdata	ascii	0x18254a0	0x18260a0	c:\mcc\qfe1\reach\shared\engine\source\omaha\cache\cache_file_tag_resource_helpers.cpp
+reach_tag_test.exe	assertion_text	.rdata	ascii	0x1acfb78	0x1ad0778	### ASSERTION FAILED: at %s,#%d
+reach_tag_test.exe	assertion_text	.rdata	ascii	0x1acfb9f	0x1ad079f	### ASSERTION FAILED:  at %s,#%d
+reach_tag_test.exe	tag_subsystem	.rdata	ascii	0x1b2ec30	0x1b2f830	c:\mcc\qfe1\reach\shared\engine\source\omaha\scenario\scenario_map_variant_utilities.cpp
+reach_tag_test.exe	tag_subsystem	.rdata	ascii	0x1b2ee70	0x1b2fa70	c:\mcc\qfe1\reach\shared\engine\source\omaha\scenario\scenario_placement.cpp
+reach_tag_test.exe	assertion_text	.rdata	ascii	0x1b31e90	0x1b32a90	assertion failed: ctx->cipher->block_size == 1 || ctx->cipher->block_size == 8 || ctx->cipher->block_size == 16
+reach_tag_test.exe	assertion_text	.rdata	ascii	0x1b31f00	0x1b32b00	assertion failed: EVP_CIPHER_CTX_iv_length(ctx) <= (int)sizeof(ctx->iv)
+reach_tag_test.exe	assertion_text	.rdata	ascii	0x1b31f48	0x1b32b48	assertion failed: bl <= (int)sizeof(ctx->buf)
+reach_tag_test.exe	assertion_text	.rdata	ascii	0x1b31f78	0x1b32b78	assertion failed: b <= sizeof(ctx->buf)
+reach_tag_test.exe	assertion_text	.rdata	ascii	0x1b31fa0	0x1b32ba0	assertion failed: b <= sizeof(ctx->final)
+reach_tag_test.exe	assertion_text	.rdata	ascii	0x1b32e40	0x1b33a40	assertion failed: l <= sizeof(c->iv)
+reach_tag_test.exe	assertion_text	.rdata	ascii	0x1b32e68	0x1b33a68	assertion failed: j <= sizeof(c->iv)
+reach_tag_test.exe	assertion_text	.rdata	ascii	0x1b5de40	0x1b5ea40	assertion failed: ctx->digest->md_size <= EVP_MAX_MD_SIZE
+reach_tag_test.exe	assertion_text	.rdata	ascii	0x1b5e518	0x1b5f118	assertion failed: keylen <= sizeof(key)
+reach_tag_test.exe	assertion_text	.rdata	ascii	0x1b6ac10	0x1b6b810	assertion failed: EVP_CIPHER_key_length(cipher) <= (int)sizeof(md_tmp)
+reach_tag_test.exe	assertion_text	.rdata	ascii	0x1b6ac58	0x1b6b858	assertion failed: EVP_CIPHER_iv_length(cipher) <= 16
+reach_tag_test.exe	assertion_text	.rdata	ascii	0x1b6bdd0	0x1b6c9d0	assertion failed: l <= sizeof(iv)
+reach_tag_test.exe	assertion_text	.rdata	ascii	0x1b97288	0x1b97e88	assertion failed: nkey <= EVP_MAX_KEY_LENGTH
+reach_tag_test.exe	assertion_text	.rdata	ascii	0x1b972b8	0x1b97eb8	assertion failed: niv <= EVP_MAX_IV_LENGTH
+reach_tag_test.exe	assertion_text	.rdata	ascii	0x1b974a8	0x1b980a8	assertion failed: ctx->length <= (int)sizeof(ctx->enc_data)
+reach_tag_test.exe	assertion_text	.rdata	ascii	0x1b976d8	0x1b982d8	assertion failed: ctx->buf_len >= ctx->buf_off
+reach_tag_test.exe	assertion_text	.rdata	ascii	0x1b97708	0x1b98308	assertion failed: ctx->buf_off + i < (int)sizeof(ctx->buf)
+reach_tag_test.exe	assertion_text	.rdata	ascii	0x1b97748	0x1b98348	assertion failed: ctx->buf_off < (int)sizeof(ctx->buf)
+reach_tag_test.exe	assertion_text	.rdata	ascii	0x1b97780	0x1b98380	assertion failed: ctx->buf_len <= (int)sizeof(ctx->buf)
+reach_tag_test.exe	assertion_text	.rdata	ascii	0x1b977b8	0x1b983b8	assertion failed: i <= n
+reach_tag_test.exe	assertion_text	.rdata	ascii	0x1b977d8	0x1b983d8	assertion failed: ctx->buf_off <= (int)sizeof(ctx->buf)
+reach_tag_test.exe	assertion_text	.rdata	ascii	0x1b97810	0x1b98410	assertion failed: ctx->tmp_len <= 3
+sapien.exe	tag_subsystem	.rdata	ascii	0x17fc2e0	0x17fd0e0	c:\mcc\qfe1\reach\shared\engine\source\omaha\sapien\scenario_nonobject_block_field_extractor.h
+sapien.exe	tag_subsystem	.rdata	ascii	0x1800880	0x1801680	c:\mcc\qfe1\reach\shared\engine\source\omaha\sapien\scenario_block_field_extractor.cpp
+sapien.exe	tag_subsystem	.rdata	ascii	0x1800fa0	0x1801da0	c:\mcc\qfe1\reach\shared\engine\source\omaha\sapien\scenario_object_collection.cpp
+sapien.exe	tag_subsystem	.rdata	ascii	0x1801420	0x1802220	c:\mcc\qfe1\reach\shared\engine\source\omaha\sapien\scenario_object_node_helper.cpp
+sapien.exe	tag_subsystem	.rdata	ascii	0x1801530	0x1802330	c:\mcc\qfe1\reach\shared\engine\source\omaha\sapien\scenario_object_node_information_factory.cpp
+sapien.exe	tag_subsystem	.rdata	ascii	0x18018d0	0x18026d0	c:\mcc\qfe1\reach\shared\engine\source\omaha\sapien\scenario_object_placement_picker.cpp
+sapien.exe	tag_subsystem	.rdata	ascii	0x187a3a0	0x187b1a0	c:\mcc\qfe1\reach\shared\engine\source\omaha\tag_files\tag_groups.cpp
+sapien.exe	tag_subsystem	.rdata	ascii	0x18824e0	0x18832e0	c:\mcc\qfe1\reach\shared\engine\source\omaha\tag_files\tag_files.cpp
+sapien.exe	runtime_command	.rdata	ascii	0x1890110	0x1890f10	game_variant
+sapien.exe	tag_subsystem	.rdata	ascii	0x189cb60	0x189d960	c:\mcc\qfe1\reach\shared\engine\source\omaha\scenario\scenario.cpp
+sapien.exe	runtime_command	.rdata	ascii	0x189dd28	0x189eb28	scenario_load
+sapien.exe	tag_subsystem	.rdata	ascii	0x189f350	0x18a0150	c:\mcc\qfe1\reach\shared\engine\source\omaha\scenario\scenario_trigger_volumes.h
+sapien.exe	tag_subsystem	.rdata	ascii	0x189f4e0	0x18a02e0	c:\mcc\qfe1\reach\shared\engine\source\omaha\scenario\scenario_trigger_volumes.cpp
+sapien.exe	tag_subsystem	.rdata	ascii	0x18a0960	0x18a1760	c:\mcc\qfe1\reach\shared\engine\source\omaha\scenario\scenario_named_location_volumes.cpp
+sapien.exe	tag_subsystem	.rdata	ascii	0x18a3310	0x18a4110	c:\mcc\qfe1\reach\shared\engine\source\omaha\scenario\scenario_definitions.cpp
+sapien.exe	tag_subsystem	.rdata	ascii	0x18a90b0	0x18a9eb0	c:\mcc\qfe1\reach\shared\engine\source\omaha\scenario\scenario_dumplings.cpp
+sapien.exe	runtime_command	.rdata	ascii	0x18aec70	0x18afa70	map_name
+sapien.exe	runtime_command	.rdata	ascii	0x18c6fd0	0x18c7dd0	game_start
+sapien.exe	tag_subsystem	.rdata	ascii	0x18f43c0	0x18f51c0	c:\mcc\qfe1\reach\shared\engine\source\omaha\scenario\scenario_resource_definitions.cpp
+sapien.exe	runtime_command	.rdata	ascii	0x18f6b28	0x18f7928	init.txt
+sapien.exe	tag_subsystem	.rdata	ascii	0x18f9ce0	0x18faae0	c:\mcc\qfe1\reach\shared\engine\source\omaha\scenario\scenario_object_definitions.cpp
+sapien.exe	tag_subsystem	.rdata	ascii	0x18fe560	0x18ff360	c:\mcc\qfe1\reach\shared\engine\source\omaha\scenario\scenario_decorator_definitions.cpp
+sapien.exe	assertion_text	.rdata	ascii	0x190e178	0x190ef78	### ASSERTION FAILED:
+sapien.exe	tag_subsystem	.rdata	ascii	0x191c700	0x191d500	c:\mcc\qfe1\reach\shared\engine\source\omaha\scenario\scenario_pvs_builder.cpp
+sapien.exe	tag_subsystem	.rdata	ascii	0x191d480	0x191e280	c:\mcc\qfe1\reach\shared\engine\source\omaha\scenario\scenario_scripting.cpp
+sapien.exe	tag_subsystem	.rdata	ascii	0x192d090	0x192de90	c:\mcc\qfe1\reach\shared\engine\source\omaha\scenario\scenario_designer_zones_definitions.cpp
+sapien.exe	tag_subsystem	.rdata	ascii	0x1984e50	0x1985c50	c:\mcc\qfe1\reach\shared\engine\source\omaha\scenario\scenario_lightmap_definitions.cpp
+sapien.exe	tool_link	.rdata	ascii	0x1986320	0x1987120	inspection: scenario_lightmap need to be updated by 'link to scenario lightmap', and try force-xsync with the latest tool.exe
+sapien.exe	tag_subsystem	.rdata	ascii	0x1986690	0x1987490	c:\mcc\qfe1\reach\shared\engine\source\omaha\scenario\scenario_faux_data_definitions.cpp
+sapien.exe	tag_subsystem	.rdata	ascii	0x198d2d0	0x198e0d0	c:\mcc\qfe1\reach\shared\engine\source\omaha\scenario\scenario_interpolators.cpp
+sapien.exe	tag_subsystem	.rdata	ascii	0x19a1c30	0x19a2a30	c:\mcc\qfe1\reach\shared\engine\source\omaha\cache\cache_file_builder_tag_resource_manager.cpp
+sapien.exe	tag_subsystem	.rdata	ascii	0x19a4840	0x19a5640	c:\mcc\qfe1\reach\shared\engine\source\omaha\cache\cache_file_builder.h
+sapien.exe	tag_subsystem	.rdata	ascii	0x19a54a0	0x19a62a0	c:\mcc\qfe1\reach\shared\engine\source\omaha\cache\cache_file_builder_sharing_optimizer.cpp
+sapien.exe	tag_subsystem	.rdata	ascii	0x19a6820	0x19a7620	c:\mcc\qfe1\reach\shared\engine\source\omaha\cache\cache_file_builder_layout_optimizer.h
+sapien.exe	tag_subsystem	.rdata	ascii	0x19b05c0	0x19b13c0	c:\mcc\qfe1\reach\shared\engine\source\omaha\cache\cache_file_tag_package_definitions.cpp
+sapien.exe	tag_subsystem	.rdata	ascii	0x19b0fb0	0x19b1db0	c:\mcc\qfe1\reach\shared\engine\source\omaha\tag_files\tag_dependency_definitions.cpp
+sapien.exe	tag_subsystem	.rdata	ascii	0x19b6d10	0x19b7b10	c:\mcc\qfe1\reach\shared\engine\source\omaha\tag_files\tag_groups_sync.cpp
+sapien.exe	tag_subsystem	.rdata	ascii	0x19ba510	0x19bb310	c:\mcc\qfe1\reach\shared\engine\source\omaha\cache\cache_file_builder.cpp
+sapien.exe	tool_command	.rdata	ascii	0x19bb970	0x19bc770	build_cache_file_initialize_cache_file_gestalt_observer
+sapien.exe	tool_command	.rdata	ascii	0x19bbbb8	0x19bc9b8	build_cache_file_mark_sampled_bitmaps
+sapien.exe	tool_command	.rdata	ascii	0x19bbd68	0x19bcb68	build_cache_file_process_zone_set_lightmaps
+sapien.exe	tool_command	.rdata	ascii	0x19bbe98	0x19bcc98	build_cache_file_cull_tags
+sapien.exe	tool_command	.rdata	ascii	0x19bbf58	0x19bcd58	build_cache_file_record_max_shader_gpr_usage
+sapien.exe	tool_command	.rdata	ascii	0x19bbfc8	0x19bcdc8	build_cache_file_strip_debug_geometry
+sapien.exe	tool_command	.rdata	ascii	0x19bc040	0x19bce40	build_cache_file_strip_unused_collision_model_physics
+sapien.exe	tool_command	.rdata	ascii	0x19bc0b0	0x19bceb0	build_cache_file_optimize_tags
+sapien.exe	tool_command	.rdata	ascii	0x19bc1d8	0x19bcfd8	build_cache_file_add_additional_music
+sapien.exe	tool_command	.rdata	ascii	0x19bc248	0x19bd048	build_cache_file_create_and_register_resources
+sapien.exe	tool_command	.rdata	ascii	0x19bc2c8	0x19bd0c8	build_cache_file_remove_content_for_dvd_build
+sapien.exe	tool_command	.rdata	ascii	0x19bc340	0x19bd140	build_cache_file_attach_resources_to_zones
+sapien.exe	tool_command	.rdata	ascii	0x19bc3b0	0x19bd1b0	build_cache_file_tag_resources_names
+sapien.exe	tool_command	.rdata	ascii	0x19bc440	0x19bd240	build_cache_file_add_tag_resources
+sapien.exe	tool_command	.rdata	ascii	0x19bcff8	0x19bddf8	build_cache_file_get_used_shared_files
+sapien.exe	tool_command	.rdata	ascii	0x19bd058	0x19bde58	build_cache_file_begin_sharing
+sapien.exe	tool_command	.rdata	ascii	0x19bd0f8	0x19bdef8	build_cache_file_count_sound_samples
+sapien.exe	tool_command	.rdata	ascii	0x19bd158	0x19bdf58	build_cache_file_sound_gestalt
+sapien.exe	tool_command	.rdata	ascii	0x19bd1b0	0x19bdfb0	build_cache_file_shader_optimize
+sapien.exe	tool_command	.rdata	ascii	0x19bd228	0x19be028	build_cache_file_create_tag_group_name_string_ids
+sapien.exe	tool_command	.rdata	ascii	0x19bd2a8	0x19be0a8	build_cache_file_stream_tag_physical_sections
+sapien.exe	tool_command	.rdata	ascii	0x19bd558	0x19be358	build_cache_file_compute_content_hashes
+sapien.exe	tool_command	.rdata	ascii	0x19bd5b8	0x19be3b8	build_cache_file_write_tags
+sapien.exe	tool_command	.rdata	ascii	0x19bd610	0x19be410	build_cache_file_add_string_ids
+sapien.exe	tool_command	.rdata	ascii	0x19bd670	0x19be470	build_cache_file_add_debug_tag_names
+sapien.exe	tool_command	.rdata	ascii	0x19bd6e0	0x19be4e0	build_cache_file_add_additional_debug_info
+sapien.exe	tool_command	.rdata	ascii	0x19bd748	0x19be548	build_cache_file_end_sharing
+sapien.exe	tool_command	.rdata	ascii	0x19bd7b8	0x19be5b8	build_cache_file_finalize_and_byte_swap_header
+sapien.exe	tool_command	.rdata	ascii	0x19bd820	0x19be620	build_cache_file_sign_header
+sapien.exe	tool_command	.rdata	ascii	0x19bd880	0x19be680	build_cache_file_write_header_and_compress
+sapien.exe	tool_command	.rdata	ascii	0x19bd958	0x19be758	build_cache_file_generate_resource_report
+sapien.exe	tag_subsystem	.rdata	ascii	0x19c11b0	0x19c1fb0	c:\mcc\qfe1\reach\shared\engine\source\omaha\cache\cache_file_definitions.h
+sapien.exe	tag_subsystem	.rdata	ascii	0x19c1530	0x19c2330	c:\mcc\qfe1\reach\shared\engine\source\omaha\cache\cache_file_future_development.h
+sapien.exe	tag_subsystem	.rdata	ascii	0x19c1fe0	0x19c2de0	c:\mcc\qfe1\reach\shared\engine\source\omaha\tag_files\tag_file_index.cpp
+sapien.exe	tool_link	.rdata	ascii	0x19c6c98	0x19c7a98	\tool.exe
+sapien.exe	tag_subsystem	.rdata	ascii	0x19cb5d0	0x19cc3d0	c:\mcc\qfe1\reach\shared\engine\source\omaha\scenario\scenario_map_variant.cpp
+sapien.exe	tag_subsystem	.rdata	ascii	0x19d1c80	0x19d2a80	c:\mcc\qfe1\reach\shared\engine\source\omaha\cache\cache_files.cpp
+sapien.exe	tag_subsystem	.rdata	ascii	0x19e32f0	0x19e40f0	c:\mcc\qfe1\reach\shared\engine\source\omaha\scenario\scenario_zone_resource_set.cpp
+sapien.exe	tag_subsystem	.rdata	ascii	0x19e3db0	0x19e4bb0	c:\mcc\qfe1\reach\shared\engine\source\omaha\scenario\scenario_load_parameters.cpp
+sapien.exe	tag_subsystem	.rdata	ascii	0x19e41e0	0x19e4fe0	c:\mcc\qfe1\reach\shared\engine\source\omaha\scenario\scenario_pvs.cpp
+sapien.exe	tag_subsystem	.rdata	ascii	0x19e4990	0x19e5790	c:\mcc\qfe1\reach\shared\engine\source\omaha\scenario\scenario_content_status.cpp
+sapien.exe	tag_subsystem	.rdata	ascii	0x19e6d20	0x19e7b20	c:\mcc\qfe1\reach\shared\engine\source\omaha\scenario\scenario_zone_resources.cpp
+sapien.exe	tag_subsystem	.rdata	ascii	0x19e7c50	0x19e8a50	c:\mcc\qfe1\reach\shared\engine\source\omaha\scenario\scenario_audibility_builder.cpp
+sapien.exe	tag_subsystem	.rdata	ascii	0x19e8550	0x19e9350	c:\mcc\qfe1\reach\shared\engine\source\omaha\scenario\scenario_mostly_guaranteed_allocator.cpp
+sapien.exe	tag_subsystem	.rdata	ascii	0x19e8ec0	0x19e9cc0	c:\mcc\qfe1\reach\shared\engine\source\omaha\scenario\scenario_map_variant.h
+sapien.exe	tag_subsystem	.rdata	ascii	0x19ec3b0	0x19ed1b0	c:\mcc\qfe1\reach\shared\engine\source\omaha\scenario\scenario_zone_debugger_definitions.cpp
+sapien.exe	tag_subsystem	.rdata	ascii	0x19ec4f0	0x19ed2f0	c:\mcc\qfe1\reach\shared\engine\source\omaha\scenario\scenario_map_variant_definitions.cpp
+sapien.exe	tag_subsystem	.rdata	ascii	0x19ec8f0	0x19ed6f0	c:\mcc\qfe1\reach\shared\engine\source\omaha\scenario\scenario_cubemap_definitions.cpp
+sapien.exe	tag_subsystem	.rdata	ascii	0x19eedb0	0x19efbb0	c:\mcc\qfe1\reach\shared\engine\source\omaha\scenario\scenario_soft_ceilings.cpp
+sapien.exe	tool_command	.rdata	ascii	0x1a38830	0x1a39630	ai_verify_tags
+sapien.exe	tool_command	.rdata	ascii	0x1a410a0	0x1a41ea0	net_build_map_variant
+sapien.exe	tag_subsystem	.rdata	ascii	0x1a659f0	0x1a667f0	c:\mcc\qfe1\reach\shared\engine\source\omaha\scenario\scenario_sky.cpp
+sapien.exe	tag_subsystem	.rdata	ascii	0x1a67060	0x1a67e60	c:\mcc\qfe1\reach\shared\engine\source\omaha\scenario\scenario_kill_trigger_volumes.cpp
+sapien.exe	tag_subsystem	.rdata	ascii	0x1a70d30	0x1a71b30	c:\mcc\qfe1\reach\shared\engine\source\omaha\cache\cache_files_windows.cpp
+sapien.exe	tag_subsystem	.rdata	ascii	0x1a775c0	0x1a783c0	c:\mcc\qfe1\reach\shared\engine\source\omaha\tag_files\tag_files_sync_pc.cpp
+sapien.exe	tag_subsystem	.rdata	ascii	0x1a90720	0x1a91520	c:\mcc\qfe1\reach\shared\engine\source\omaha\tag_files\tag_groups_tool.cpp
+sapien.exe	tag_subsystem	.rdata	ascii	0x1a99c40	0x1a9aa40	c:\mcc\qfe1\reach\shared\engine\source\omaha\cache\cache_file_tag_builder_copy.h
+sapien.exe	tag_subsystem	.rdata	ascii	0x1a99d30	0x1a9ab30	c:\mcc\qfe1\reach\shared\engine\source\omaha\cache\cache_file_builder_stream.cpp
+sapien.exe	tag_subsystem	.rdata	ascii	0x1aa5870	0x1aa6670	c:\mcc\qfe1\reach\shared\engine\source\omaha\cache\cache_file_tag_api_interop.cpp
+sapien.exe	tag_subsystem	.rdata	ascii	0x1ab7320	0x1ab8120	c:\mcc\qfe1\reach\shared\engine\source\omaha\cache\cache_file_builder_memory_override.cpp
+sapien.exe	tag_subsystem	.rdata	ascii	0x1ab74c0	0x1ab82c0	c:\mcc\qfe1\reach\shared\engine\source\omaha\cache\cache_file_builder_windows.cpp
+sapien.exe	tag_subsystem	.rdata	ascii	0x1ab7900	0x1ab8700	c:\mcc\qfe1\reach\shared\engine\source\omaha\cache\cache_file_builder_budgeting.cpp
+sapien.exe	tag_subsystem	.rdata	ascii	0x1ab8000	0x1ab8e00	c:\mcc\qfe1\reach\shared\engine\source\omaha\cache\cache_file_builder_game_resource_registrar.cpp
+sapien.exe	tag_subsystem	.rdata	ascii	0x1ab8bc0	0x1ab99c0	c:\mcc\qfe1\reach\shared\engine\source\omaha\cache\cache_file_builder_reports.cpp
+sapien.exe	tag_subsystem	.rdata	ascii	0x1ab90b0	0x1ab9eb0	c:\mcc\qfe1\reach\shared\engine\source\omaha\tag_files\tag_file_index_builders.cpp
+sapien.exe	tag_subsystem	.rdata	ascii	0x1aba310	0x1abb110	c:\mcc\qfe1\reach\shared\engine\source\omaha\cache\cache_file_builder_tag_resource_redirectors.cpp
+sapien.exe	tag_subsystem	.rdata	ascii	0x1aba9a0	0x1abb7a0	c:\mcc\qfe1\reach\shared\engine\source\omaha\cache\cache_file_builder_sectioned.cpp
+sapien.exe	tag_subsystem	.rdata	ascii	0x1abc660	0x1abd460	c:\mcc\qfe1\reach\shared\engine\source\omaha\cache\cache_file_builder_layout_optimizer.cpp
+sapien.exe	tag_subsystem	.rdata	ascii	0x1abe1c0	0x1abefc0	c:\mcc\qfe1\reach\shared\engine\source\omaha\cache\cache_file_builder_resource_layout_optimizer.cpp
+sapien.exe	tag_subsystem	.rdata	ascii	0x1abe5d0	0x1abf3d0	c:\mcc\qfe1\reach\shared\engine\source\omaha\cache\cache_file_builder_map_usage_key.cpp
+sapien.exe	tag_subsystem	.rdata	ascii	0x1abe6d0	0x1abf4d0	c:\mcc\qfe1\reach\shared\engine\source\omaha\cache\cache_file_eslib_codec.cpp
+sapien.exe	tag_subsystem	.rdata	ascii	0x1abe9b0	0x1abf7b0	c:\mcc\qfe1\reach\shared\engine\source\omaha\cache\cache_file_codec_helpers.h
+sapien.exe	tag_subsystem	.rdata	ascii	0x1ac1040	0x1ac1e40	c:\mcc\qfe1\reach\shared\engine\source\omaha\tag_files\tag_file_interface.cpp
+sapien.exe	tag_subsystem	.rdata	ascii	0x1ac25a0	0x1ac33a0	c:\mcc\qfe1\reach\shared\engine\source\omaha\cache\cache_file_builder_resource_library.cpp
+sapien.exe	tag_subsystem	.rdata	ascii	0x1ac3430	0x1ac4230	c:\mcc\qfe1\reach\shared\engine\source\omaha\cache\cache_file_builder_tracer.cpp
+sapien.exe	tag_subsystem	.rdata	ascii	0x1ac3a20	0x1ac4820	c:\mcc\qfe1\reach\shared\engine\source\omaha\cache\cache_file_builder_global_tag_registry.cpp
+sapien.exe	tag_subsystem	.rdata	ascii	0x1ac3b60	0x1ac4960	c:\mcc\qfe1\reach\shared\engine\source\omaha\cache\cache_file_builder_allocator.cpp
+sapien.exe	tag_subsystem	.rdata	ascii	0x1ac48e0	0x1ac56e0	c:\mcc\qfe1\reach\shared\engine\source\omaha\cache\cache_file_builder_output.cpp
+sapien.exe	tag_subsystem	.rdata	ascii	0x1ac51c0	0x1ac5fc0	c:\mcc\qfe1\reach\shared\engine\source\omaha\cache\cache_file_builder_dvd_strippers.cpp
+sapien.exe	tag_subsystem	.rdata	ascii	0x1ac5270	0x1ac6070	c:\mcc\qfe1\reach\shared\engine\source\omaha\cache\cache_file_builder_security.cpp
+sapien.exe	tag_subsystem	.rdata	ascii	0x1ac695f	0x1ac775f	Rc:\mcc\qfe1\reach\shared\engine\source\omaha\cache\cache_file_xor_codec.cpp
+sapien.exe	tag_subsystem	.rdata	ascii	0x1ac6d90	0x1ac7b90	c:\mcc\qfe1\reach\shared\engine\source\omaha\cache\cache_file_trans_eslib_codec.cpp
+sapien.exe	tool_command	.rdata	ascii	0x1acc3b0	0x1acd1b0	tag_build_cache
+sapien.exe	tag_subsystem	.rdata	ascii	0x1ace5b0	0x1acf3b0	c:\mcc\qfe1\reach\shared\engine\source\omaha\tag_files\tag_file_layout_persist.cpp
+sapien.exe	tag_subsystem	.rdata	ascii	0x1ad09a0	0x1ad17a0	c:\mcc\qfe1\reach\shared\engine\source\omaha\scenario\scenario_map_variant_blf.cpp
+sapien.exe	tag_subsystem	.rdata	ascii	0x1ad1410	0x1ad2210	c:\mcc\qfe1\reach\shared\engine\source\omaha\cache\cache_file_tag_resource_runtime.cpp
+sapien.exe	tag_subsystem	.rdata	ascii	0x1aefaf0	0x1af08f0	c:\mcc\qfe1\reach\shared\engine\source\omaha\cache\cache_file_bulk_reader.cpp
+sapien.exe	tag_subsystem	.rdata	ascii	0x1af40a0	0x1af4ea0	c:\mcc\qfe1\reach\shared\engine\source\omaha\scenario\scenario_zone_resource_attachment.cpp
+sapien.exe	tag_subsystem	.rdata	ascii	0x1af4160	0x1af4f60	c:\mcc\qfe1\reach\shared\engine\source\omaha\scenario\scenario_zone_set_multi_bsp.cpp
+sapien.exe	tag_subsystem	.rdata	ascii	0x1af4ec0	0x1af5cc0	c:\mcc\qfe1\reach\shared\engine\source\omaha\scenario\scenario_map_variant_action.cpp
+sapien.exe	tag_subsystem	.rdata	ascii	0x1afb810	0x1afc610	c:\mcc\qfe1\reach\shared\engine\source\omaha\cache\cache_file_tag_resource_location_handler.cpp
+sapien.exe	tag_subsystem	.rdata	ascii	0x1afe050	0x1afee50	c:\mcc\qfe1\reach\shared\engine\source\omaha\tag_files\tag_files_sync_host_target.cpp
+sapien.exe	runtime_command	.rdata	ascii	0x1afe680	0x1aff480	debug_menu_init.txt
+sapien.exe	tag_subsystem	.rdata	ascii	0x1b018e0	0x1b026e0	c:\mcc\qfe1\reach\shared\engine\source\omaha\cache\cache_file_tag_resource_checksum.cpp
+sapien.exe	tag_subsystem	.rdata	ascii	0x1b023d0	0x1b031d0	c:\mcc\qfe1\reach\shared\engine\source\omaha\cache\cache_file_builder_output_persist_streams.cpp
+sapien.exe	tag_subsystem	.rdata	ascii	0x1b02730	0x1b03530	c:\mcc\qfe1\reach\shared\engine\source\omaha\cache\cache_file_codec_helpers.cpp
+sapien.exe	tag_subsystem	.rdata	ascii	0x1b04330	0x1b05130	c:\mcc\qfe1\reach\shared\engine\source\omaha\cache\cache_file_codec_transforms.h
+sapien.exe	tag_subsystem	.rdata	ascii	0x1b04470	0x1b05270	c:\mcc\qfe1\reach\shared\engine\source\omaha\cache\cache_file_codec_transforms.cpp
+sapien.exe	tag_subsystem	.rdata	ascii	0x1b06480	0x1b07280	c:\mcc\qfe1\reach\shared\engine\source\omaha\tag_files\tag_file_remote_backend.cpp
+sapien.exe	tag_subsystem	.rdata	ascii	0x1b073a0	0x1b081a0	c:\mcc\qfe1\reach\shared\engine\source\omaha\tag_files\tag_dependency_index.cpp
+sapien.exe	tag_subsystem	.rdata	ascii	0x1b07fa0	0x1b08da0	c:\mcc\qfe1\reach\shared\engine\source\omaha\tag_files\tag_file_load_predictor_windows.cpp
+sapien.exe	tag_subsystem	.rdata	ascii	0x1b09c00	0x1b0aa00	c:\mcc\qfe1\reach\shared\engine\source\omaha\tag_files\tag_file_backend_resource_manager.cpp
+sapien.exe	tag_subsystem	.rdata	ascii	0x1b0af40	0x1b0bd40	c:\mcc\qfe1\reach\shared\engine\source\omaha\tag_files\tag_file_group_instance_cache.cpp
+sapien.exe	tag_subsystem	.rdata	ascii	0x1b0bf00	0x1b0cd00	c:\mcc\qfe1\reach\shared\engine\source\omaha\cache\cache_file_tag_resource_data_access.cpp
+sapien.exe	tag_subsystem	.rdata	ascii	0x1b0c240	0x1b0d040	c:\mcc\qfe1\reach\shared\engine\source\omaha\cache\cache_file_tag_resource_location_table.cpp
+sapien.exe	tag_subsystem	.rdata	ascii	0x1b0d340	0x1b0e140	c:\mcc\qfe1\reach\shared\engine\source\omaha\cache\cache_file_runtime_codecs.cpp
+sapien.exe	tag_subsystem	.rdata	ascii	0x1b0d410	0x1b0e210	c:\mcc\qfe1\reach\shared\engine\source\omaha\cache\cache_file_codec_work.cpp
+sapien.exe	tag_subsystem	.rdata	ascii	0x1b0e430	0x1b0f230	c:\mcc\qfe1\reach\shared\engine\source\omaha\scenario\scenario_zone_state.cpp
+sapien.exe	tag_subsystem	.rdata	ascii	0x1b0e560	0x1b0f360	c:\mcc\qfe1\reach\shared\engine\source\omaha\cache\cache_file_tag_resource_datum_handler.cpp
+sapien.exe	tag_subsystem	.rdata	ascii	0x1b0eb50	0x1b0f950	c:\mcc\qfe1\reach\shared\engine\source\omaha\cache\cache_file_tag_resource_codec_library.cpp
+sapien.exe	tag_subsystem	.rdata	ascii	0x1b0ed70	0x1b0fb70	c:\mcc\qfe1\reach\shared\engine\source\omaha\cache\cache_file_tag_resource_control_manager.cpp
+sapien.exe	tag_subsystem	.rdata	ascii	0x1b0efb0	0x1b0fdb0	c:\mcc\qfe1\reach\shared\engine\source\omaha\cache\cache_file_uncompressed_codec.cpp
+sapien.exe	tag_subsystem	.rdata	ascii	0x1b16030	0x1b16e30	c:\mcc\qfe1\reach\shared\engine\source\omaha\cache\cache_file_io_failure.cpp
+sapien.exe	tag_subsystem	.rdata	ascii	0x1b1a630	0x1b1b430	c:\mcc\qfe1\reach\shared\engine\source\omaha\cache\cache_file_tag_resource_helpers.cpp
+sapien.exe	assertion_text	.rdata	ascii	0x1de5658	0x1de6458	### ASSERTION FAILED: at %s,#%d
+sapien.exe	assertion_text	.rdata	ascii	0x1de567f	0x1de647f	### ASSERTION FAILED:  at %s,#%d
+sapien.exe	tag_subsystem	.rdata	ascii	0x1decba0	0x1ded9a0	c:\mcc\qfe1\reach\shared\engine\source\omaha\scenario\scenario_map_variant_utilities.cpp
+sapien.exe	tag_subsystem	.rdata	ascii	0x1decde0	0x1dedbe0	c:\mcc\qfe1\reach\shared\engine\source\omaha\scenario\scenario_placement.cpp
+sapien.exe	assertion_text	.rdata	ascii	0x1defaf0	0x1df08f0	assertion failed: ctx->cipher->block_size == 1 || ctx->cipher->block_size == 8 || ctx->cipher->block_size == 16
+sapien.exe	assertion_text	.rdata	ascii	0x1defb60	0x1df0960	assertion failed: EVP_CIPHER_CTX_iv_length(ctx) <= (int)sizeof(ctx->iv)
+sapien.exe	assertion_text	.rdata	ascii	0x1defba8	0x1df09a8	assertion failed: bl <= (int)sizeof(ctx->buf)
+sapien.exe	assertion_text	.rdata	ascii	0x1defbd8	0x1df09d8	assertion failed: b <= sizeof(ctx->buf)
+sapien.exe	assertion_text	.rdata	ascii	0x1defc00	0x1df0a00	assertion failed: b <= sizeof(ctx->final)
+sapien.exe	assertion_text	.rdata	ascii	0x1df0aa0	0x1df18a0	assertion failed: l <= sizeof(c->iv)
+sapien.exe	assertion_text	.rdata	ascii	0x1df0ac8	0x1df18c8	assertion failed: j <= sizeof(c->iv)
+sapien.exe	assertion_text	.rdata	ascii	0x1e1ba68	0x1e1c868	assertion failed: ctx->digest->md_size <= EVP_MAX_MD_SIZE
+sapien.exe	assertion_text	.rdata	ascii	0x1e1c148	0x1e1cf48	assertion failed: keylen <= sizeof(key)
+sapien.exe	assertion_text	.rdata	ascii	0x1e28820	0x1e29620	assertion failed: EVP_CIPHER_key_length(cipher) <= (int)sizeof(md_tmp)
+sapien.exe	assertion_text	.rdata	ascii	0x1e28868	0x1e29668	assertion failed: EVP_CIPHER_iv_length(cipher) <= 16
+sapien.exe	assertion_text	.rdata	ascii	0x1e299e0	0x1e2a7e0	assertion failed: l <= sizeof(iv)
+sapien.exe	assertion_text	.rdata	ascii	0x1e54e78	0x1e55c78	assertion failed: nkey <= EVP_MAX_KEY_LENGTH
+sapien.exe	assertion_text	.rdata	ascii	0x1e54ea8	0x1e55ca8	assertion failed: niv <= EVP_MAX_IV_LENGTH
+sapien.exe	assertion_text	.rdata	ascii	0x1e55098	0x1e55e98	assertion failed: ctx->length <= (int)sizeof(ctx->enc_data)
+sapien.exe	assertion_text	.rdata	ascii	0x1e552c8	0x1e560c8	assertion failed: ctx->buf_len >= ctx->buf_off
+sapien.exe	assertion_text	.rdata	ascii	0x1e552f8	0x1e560f8	assertion failed: ctx->buf_off + i < (int)sizeof(ctx->buf)
+sapien.exe	assertion_text	.rdata	ascii	0x1e55338	0x1e56138	assertion failed: ctx->buf_off < (int)sizeof(ctx->buf)
+sapien.exe	assertion_text	.rdata	ascii	0x1e55370	0x1e56170	assertion failed: ctx->buf_len <= (int)sizeof(ctx->buf)
+sapien.exe	assertion_text	.rdata	ascii	0x1e553a8	0x1e561a8	assertion failed: i <= n
+sapien.exe	assertion_text	.rdata	ascii	0x1e553c8	0x1e561c8	assertion failed: ctx->buf_off <= (int)sizeof(ctx->buf)
+sapien.exe	assertion_text	.rdata	ascii	0x1e55400	0x1e56200	assertion failed: ctx->tmp_len <= 3
+sapien.exe	tool_link	.rsrc	utf16le	0x26e5c1c	0x66a161c	sapien.exe
+sapien_play.exe	assertion_text	.rdata	ascii	0x10ef400	0x10f0c00	assertion failed: ctx->cipher->block_size == 1 || ctx->cipher->block_size == 8 || ctx->cipher->block_size == 16
+sapien_play.exe	assertion_text	.rdata	ascii	0x10ef470	0x10f0c70	assertion failed: EVP_CIPHER_CTX_iv_length(ctx) <= (int)sizeof(ctx->iv)
+sapien_play.exe	assertion_text	.rdata	ascii	0x10ef4b8	0x10f0cb8	assertion failed: bl <= (int)sizeof(ctx->buf)
+sapien_play.exe	assertion_text	.rdata	ascii	0x10ef4e8	0x10f0ce8	assertion failed: b <= sizeof(ctx->buf)
+sapien_play.exe	assertion_text	.rdata	ascii	0x10ef510	0x10f0d10	assertion failed: b <= sizeof(ctx->final)
+sapien_play.exe	assertion_text	.rdata	ascii	0x10f03b0	0x10f1bb0	assertion failed: l <= sizeof(c->iv)
+sapien_play.exe	assertion_text	.rdata	ascii	0x10f03d8	0x10f1bd8	assertion failed: j <= sizeof(c->iv)
+sapien_play.exe	assertion_text	.rdata	ascii	0x111afd8	0x111c7d8	assertion failed: ctx->digest->md_size <= EVP_MAX_MD_SIZE
+sapien_play.exe	assertion_text	.rdata	ascii	0x111b650	0x111ce50	assertion failed: keylen <= sizeof(key)
+sapien_play.exe	assertion_text	.rdata	ascii	0x11279b0	0x11291b0	assertion failed: EVP_CIPHER_key_length(cipher) <= (int)sizeof(md_tmp)
+sapien_play.exe	assertion_text	.rdata	ascii	0x11279f8	0x11291f8	assertion failed: EVP_CIPHER_iv_length(cipher) <= 16
+sapien_play.exe	assertion_text	.rdata	ascii	0x1128b50	0x112a350	assertion failed: l <= sizeof(iv)
+sapien_play.exe	assertion_text	.rdata	ascii	0x11537c8	0x1154fc8	assertion failed: nkey <= EVP_MAX_KEY_LENGTH
+sapien_play.exe	assertion_text	.rdata	ascii	0x11537f8	0x1154ff8	assertion failed: niv <= EVP_MAX_IV_LENGTH
+sapien_play.exe	assertion_text	.rdata	ascii	0x11539e8	0x11551e8	assertion failed: ctx->length <= (int)sizeof(ctx->enc_data)
+sapien_play.exe	assertion_text	.rdata	ascii	0x1153b98	0x1155398	assertion failed: ctx->buf_len >= ctx->buf_off
+sapien_play.exe	assertion_text	.rdata	ascii	0x1153bc8	0x11553c8	assertion failed: ctx->buf_off + i < (int)sizeof(ctx->buf)
+sapien_play.exe	assertion_text	.rdata	ascii	0x1153c08	0x1155408	assertion failed: ctx->buf_off < (int)sizeof(ctx->buf)
+sapien_play.exe	assertion_text	.rdata	ascii	0x1153c40	0x1155440	assertion failed: ctx->buf_len <= (int)sizeof(ctx->buf)
+sapien_play.exe	assertion_text	.rdata	ascii	0x1153c78	0x1155478	assertion failed: i <= n
+sapien_play.exe	assertion_text	.rdata	ascii	0x1153c98	0x1155498	assertion failed: ctx->buf_off <= (int)sizeof(ctx->buf)
+sapien_play.exe	assertion_text	.rdata	ascii	0x1153cd0	0x11554d0	assertion failed: ctx->tmp_len <= 3
+sapien_play.exe	tag_subsystem	.rdata	ascii	0x116a960	0x116c160	c:\mcc\qfe1\reach\shared\engine\source\omaha\sapien\scenario_nonobject_block_field_extractor.h
+sapien_play.exe	tag_subsystem	.rdata	ascii	0x116e22f	0x116fa2f	?c:\mcc\qfe1\reach\shared\engine\source\omaha\sapien\scenario_block_field_extractor.cpp
+sapien_play.exe	tag_subsystem	.rdata	ascii	0x116e6e0	0x116fee0	c:\mcc\qfe1\reach\shared\engine\source\omaha\sapien\scenario_object_collection.cpp
+sapien_play.exe	tag_subsystem	.rdata	ascii	0x116ec40	0x1170440	c:\mcc\qfe1\reach\shared\engine\source\omaha\sapien\scenario_object_node_helper.cpp
+sapien_play.exe	tag_subsystem	.rdata	ascii	0x116ed10	0x1170510	c:\mcc\qfe1\reach\shared\engine\source\omaha\sapien\scenario_object_node_information_factory.cpp
+sapien_play.exe	tag_subsystem	.rdata	ascii	0x116ee00	0x1170600	c:\mcc\qfe1\reach\shared\engine\source\omaha\sapien\scenario_object_placement_picker.cpp
+sapien_play.exe	tag_subsystem	.rdata	ascii	0x11cc6e0	0x11cdee0	c:\mcc\qfe1\reach\shared\engine\source\omaha\tag_files\tag_groups.cpp
+sapien_play.exe	tag_subsystem	.rdata	ascii	0x11d3170	0x11d4970	c:\mcc\qfe1\reach\shared\engine\source\omaha\tag_files\tag_files.cpp
+sapien_play.exe	runtime_command	.rdata	ascii	0x11de728	0x11dff28	game_variant
+sapien_play.exe	tag_subsystem	.rdata	ascii	0x11e67f0	0x11e7ff0	c:\mcc\qfe1\reach\shared\engine\source\omaha\scenario\scenario.cpp
+sapien_play.exe	runtime_command	.rdata	ascii	0x11e7508	0x11e8d08	scenario_load
+sapien_play.exe	tag_subsystem	.rdata	ascii	0x11e8280	0x11e9a80	c:\mcc\qfe1\reach\shared\engine\source\omaha\scenario\scenario_definitions.cpp
+sapien_play.exe	tag_subsystem	.rdata	ascii	0x11efff0	0x11f17f0	c:\mcc\qfe1\reach\shared\engine\source\omaha\scenario\scenario_trigger_volumes.h
+sapien_play.exe	tag_subsystem	.rdata	ascii	0x11f0110	0x11f1910	c:\mcc\qfe1\reach\shared\engine\source\omaha\scenario\scenario_trigger_volumes.cpp
+sapien_play.exe	tag_subsystem	.rdata	ascii	0x11f17c0	0x11f2fc0	c:\mcc\qfe1\reach\shared\engine\source\omaha\scenario\scenario_named_location_volumes.cpp
+sapien_play.exe	runtime_command	.rdata	ascii	0x11f1fc0	0x11f37c0	game_start
+sapien_play.exe	runtime_command	.rdata	ascii	0x11fb6e8	0x11fcee8	map_name
+sapien_play.exe	tag_subsystem	.rdata	ascii	0x123cf90	0x123e790	c:\mcc\qfe1\reach\shared\engine\source\omaha\scenario\scenario_resource_definitions.cpp
+sapien_play.exe	runtime_command	.rdata	ascii	0x123e0b0	0x123f8b0	init.txt
+sapien_play.exe	tag_subsystem	.rdata	ascii	0x12400c0	0x12418c0	c:\mcc\qfe1\reach\shared\engine\source\omaha\scenario\scenario_object_definitions.cpp
+sapien_play.exe	tag_subsystem	.rdata	ascii	0x1244940	0x1246140	c:\mcc\qfe1\reach\shared\engine\source\omaha\scenario\scenario_decorator_definitions.cpp
+sapien_play.exe	assertion_text	.rdata	ascii	0x12590a8	0x125a8a8	### ASSERTION FAILED:
+sapien_play.exe	tag_subsystem	.rdata	ascii	0x125d6c0	0x125eec0	c:\mcc\qfe1\reach\shared\engine\source\omaha\scenario\scenario_scripting.cpp
+sapien_play.exe	tag_subsystem	.rdata	ascii	0x125d7f0	0x125eff0	c:\mcc\qfe1\reach\shared\engine\source\omaha\scenario\scenario_pvs_builder.cpp
+sapien_play.exe	tag_subsystem	.rdata	ascii	0x12692d0	0x126aad0	c:\mcc\qfe1\reach\shared\engine\source\omaha\scenario\scenario_designer_zones_definitions.cpp
+sapien_play.exe	tag_subsystem	.rdata	ascii	0x12b1dc0	0x12b35c0	c:\mcc\qfe1\reach\shared\engine\source\omaha\scenario\scenario_lightmap_definitions.cpp
+sapien_play.exe	tool_link	.rdata	ascii	0x12b2ff0	0x12b47f0	inspection: scenario_lightmap need to be updated by 'link to scenario lightmap', and try force-xsync with the latest tool.exe
+sapien_play.exe	tag_subsystem	.rdata	ascii	0x12b9960	0x12bb160	c:\mcc\qfe1\reach\shared\engine\source\omaha\scenario\scenario_interpolators.cpp
+sapien_play.exe	tag_subsystem	.rdata	ascii	0x12cb4d0	0x12cccd0	c:\mcc\qfe1\reach\shared\engine\source\omaha\cache\cache_file_builder_tag_resource_manager.cpp
+sapien_play.exe	tag_subsystem	.rdata	ascii	0x12cc590	0x12cdd90	c:\mcc\qfe1\reach\shared\engine\source\omaha\cache\cache_file_builder.h
+sapien_play.exe	tag_subsystem	.rdata	ascii	0x12cd520	0x12ced20	c:\mcc\qfe1\reach\shared\engine\source\omaha\cache\cache_file_builder_sharing_optimizer.cpp
+sapien_play.exe	tag_subsystem	.rdata	ascii	0x12d4dd0	0x12d65d0	c:\mcc\qfe1\reach\shared\engine\source\omaha\tag_files\tag_dependency_definitions.cpp
+sapien_play.exe	tag_subsystem	.rdata	ascii	0x12d5820	0x12d7020	c:\mcc\qfe1\reach\shared\engine\source\omaha\tag_files\tag_groups_sync.cpp
+sapien_play.exe	tag_subsystem	.rdata	ascii	0x12da300	0x12dbb00	c:\mcc\qfe1\reach\shared\engine\source\omaha\tag_files\tag_file_index.cpp
+sapien_play.exe	tool_link	.rdata	ascii	0x12e0720	0x12e1f20	\tool.exe
+sapien_play.exe	tag_subsystem	.rdata	ascii	0x12eaf40	0x12ec740	c:\mcc\qfe1\reach\shared\engine\source\omaha\scenario\scenario_map_variant.cpp
+sapien_play.exe	tag_subsystem	.rdata	ascii	0x12efd50	0x12f1550	c:\mcc\qfe1\reach\shared\engine\source\omaha\scenario\scenario_zone_resource_set.cpp
+sapien_play.exe	tag_subsystem	.rdata	ascii	0x12f0650	0x12f1e50	c:\mcc\qfe1\reach\shared\engine\source\omaha\scenario\scenario_zone_resources.cpp
+sapien_play.exe	tag_subsystem	.rdata	ascii	0x12f0ee0	0x12f26e0	c:\mcc\qfe1\reach\shared\engine\source\omaha\scenario\scenario_mostly_guaranteed_allocator.cpp
+sapien_play.exe	tag_subsystem	.rdata	ascii	0x12f1040	0x12f2840	c:\mcc\qfe1\reach\shared\engine\source\omaha\scenario\scenario_content_status.cpp
+sapien_play.exe	tag_subsystem	.rdata	ascii	0x12f2630	0x12f3e30	c:\mcc\qfe1\reach\shared\engine\source\omaha\scenario\scenario_pvs.cpp
+sapien_play.exe	tag_subsystem	.rdata	ascii	0x12f2e60	0x12f4660	c:\mcc\qfe1\reach\shared\engine\source\omaha\scenario\scenario_audibility_builder.cpp
+sapien_play.exe	tag_subsystem	.rdata	ascii	0x12f3490	0x12f4c90	c:\mcc\qfe1\reach\shared\engine\source\omaha\scenario\scenario_load_parameters.cpp
+sapien_play.exe	tag_subsystem	.rdata	ascii	0x12f4cf0	0x12f64f0	c:\mcc\qfe1\reach\shared\engine\source\omaha\scenario\scenario_cubemap_definitions.cpp
+sapien_play.exe	tag_subsystem	.rdata	ascii	0x12f6c40	0x12f8440	c:\mcc\qfe1\reach\shared\engine\source\omaha\scenario\scenario_map_variant.h
+sapien_play.exe	tag_subsystem	.rdata	ascii	0x12fb520	0x12fcd20	c:\mcc\qfe1\reach\shared\engine\source\omaha\scenario\scenario_soft_ceilings.cpp
+sapien_play.exe	tool_command	.rdata	ascii	0x131a838	0x131c038	ai_verify_tags
+sapien_play.exe	tool_command	.rdata	ascii	0x132f800	0x1331000	net_build_map_variant
+sapien_play.exe	tag_subsystem	.rdata	ascii	0x136e550	0x136fd50	c:\mcc\qfe1\reach\shared\engine\source\omaha\scenario\scenario_kill_trigger_volumes.cpp
+sapien_play.exe	tag_subsystem	.rdata	ascii	0x136e8e0	0x13700e0	c:\mcc\qfe1\reach\shared\engine\source\omaha\scenario\scenario_sky.cpp
+sapien_play.exe	tag_subsystem	.rdata	ascii	0x1375cd0	0x13774d0	c:\mcc\qfe1\reach\shared\engine\source\omaha\cache\cache_files_windows.cpp
+sapien_play.exe	tag_subsystem	.rdata	ascii	0x137d410	0x137ec10	c:\mcc\qfe1\reach\shared\engine\source\omaha\tag_files\tag_files_sync_pc.cpp
+sapien_play.exe	tag_subsystem	.rdata	ascii	0x1389240	0x138aa40	c:\mcc\qfe1\reach\shared\engine\source\omaha\cache\cache_file_builder_stream.cpp
+sapien_play.exe	tag_subsystem	.rdata	ascii	0x1389350	0x138ab50	c:\mcc\qfe1\reach\shared\engine\source\omaha\cache\cache_file_tag_builder_copy.h
+sapien_play.exe	tag_subsystem	.rdata	ascii	0x13933e0	0x1394be0	c:\mcc\qfe1\reach\shared\engine\source\omaha\cache\cache_file_tag_api_interop.cpp
+sapien_play.exe	tag_subsystem	.rdata	ascii	0x139b3d0	0x139cbd0	c:\mcc\qfe1\reach\shared\engine\source\omaha\tag_files\tag_groups_tool.cpp
+sapien_play.exe	tag_subsystem	.rdata	ascii	0x13a58e0	0x13a70e0	c:\mcc\qfe1\reach\shared\engine\source\omaha\cache\cache_file_builder_budgeting.cpp
+sapien_play.exe	tag_subsystem	.rdata	ascii	0x13a6320	0x13a7b20	c:\mcc\qfe1\reach\shared\engine\source\omaha\cache\cache_file_builder_reports.cpp
+sapien_play.exe	tag_subsystem	.rdata	ascii	0x13a6630	0x13a7e30	c:\mcc\qfe1\reach\shared\engine\source\omaha\tag_files\tag_file_index_builders.cpp
+sapien_play.exe	tag_subsystem	.rdata	ascii	0x13a68d0	0x13a80d0	c:\mcc\qfe1\reach\shared\engine\source\omaha\cache\cache_file_codec_helpers.h
+sapien_play.exe	tag_subsystem	.rdata	ascii	0x13a6a60	0x13a8260	c:\mcc\qfe1\reach\shared\engine\source\omaha\cache\cache_file_eslib_codec.cpp
+sapien_play.exe	tag_subsystem	.rdata	ascii	0x13a7820	0x13a9020	c:\mcc\qfe1\reach\shared\engine\source\omaha\cache\cache_file_builder_output.cpp
+sapien_play.exe	tag_subsystem	.rdata	ascii	0x13a9b00	0x13ab300	c:\mcc\qfe1\reach\shared\engine\source\omaha\cache\cache_file_xor_codec.cpp
+sapien_play.exe	tag_subsystem	.rdata	ascii	0x13a9d60	0x13ab560	c:\mcc\qfe1\reach\shared\engine\source\omaha\cache\cache_file_trans_eslib_codec.cpp
+sapien_play.exe	tag_subsystem	.rdata	ascii	0x13aa7d0	0x13abfd0	c:\mcc\qfe1\reach\shared\engine\source\omaha\tag_files\tag_file_interface.cpp
+sapien_play.exe	tool_command	.rdata	ascii	0x13ad690	0x13aee90	tag_build_cache
+sapien_play.exe	tag_subsystem	.rdata	ascii	0x13aec40	0x13b0440	c:\mcc\qfe1\reach\shared\engine\source\omaha\tag_files\tag_file_layout_persist.cpp
+sapien_play.exe	tag_subsystem	.rdata	ascii	0x13b5c20	0x13b7420	c:\mcc\qfe1\reach\shared\engine\source\omaha\cache\cache_file_bulk_reader.cpp
+sapien_play.exe	tag_subsystem	.rdata	ascii	0x13b9d70	0x13bb570	c:\mcc\qfe1\reach\shared\engine\source\omaha\scenario\scenario_map_variant_blf.cpp
+sapien_play.exe	tag_subsystem	.rdata	ascii	0x13bb040	0x13bc840	c:\mcc\qfe1\reach\shared\engine\source\omaha\scenario\scenario_zone_resource_attachment.cpp
+sapien_play.exe	tag_subsystem	.rdata	ascii	0x13bb300	0x13bcb00	c:\mcc\qfe1\reach\shared\engine\source\omaha\scenario\scenario_zone_set_multi_bsp.cpp
+sapien_play.exe	tag_subsystem	.rdata	ascii	0x13bbb40	0x13bd340	c:\mcc\qfe1\reach\shared\engine\source\omaha\scenario\scenario_map_variant_action.cpp
+sapien_play.exe	tag_subsystem	.rdata	ascii	0x13c3560	0x13c4d60	c:\mcc\qfe1\reach\shared\engine\source\omaha\cache\cache_file_builder_output_persist_streams.cpp
+sapien_play.exe	tag_subsystem	.rdata	ascii	0x13c3a60	0x13c5260	c:\mcc\qfe1\reach\shared\engine\source\omaha\cache\cache_file_tag_resource_checksum.cpp
+sapien_play.exe	tag_subsystem	.rdata	ascii	0x13c4250	0x13c5a50	c:\mcc\qfe1\reach\shared\engine\source\omaha\cache\cache_file_codec_helpers.cpp
+sapien_play.exe	tag_subsystem	.rdata	ascii	0x13c5650	0x13c6e50	c:\mcc\qfe1\reach\shared\engine\source\omaha\cache\cache_file_codec_transforms.h
+sapien_play.exe	tag_subsystem	.rdata	ascii	0x13c5820	0x13c7020	c:\mcc\qfe1\reach\shared\engine\source\omaha\cache\cache_file_codec_transforms.cpp
+sapien_play.exe	tag_subsystem	.rdata	ascii	0x13c7580	0x13c8d80	c:\mcc\qfe1\reach\shared\engine\source\omaha\tag_files\tag_dependency_index.cpp
+sapien_play.exe	tag_subsystem	.rdata	ascii	0x13c7830	0x13c9030	c:\mcc\qfe1\reach\shared\engine\source\omaha\tag_files\tag_file_remote_backend.cpp
+sapien_play.exe	tag_subsystem	.rdata	ascii	0x13c7cb0	0x13c94b0	c:\mcc\qfe1\reach\shared\engine\source\omaha\tag_files\tag_file_load_predictor_windows.cpp
+sapien_play.exe	tag_subsystem	.rdata	ascii	0x13c7da0	0x13c95a0	c:\mcc\qfe1\reach\shared\engine\source\omaha\tag_files\tag_file_group_instance_cache.cpp
+sapien_play.exe	tag_subsystem	.rdata	ascii	0x13c8a10	0x13ca210	c:\mcc\qfe1\reach\shared\engine\source\omaha\tag_files\tag_file_backend_resource_manager.cpp
+sapien_play.exe	tag_subsystem	.rdata	ascii	0x13ce230	0x13cfa30	c:\mcc\qfe1\reach\shared\engine\source\omaha\cache\cache_file_codec_work.cpp
+sapien_play.exe	tag_subsystem	.rdata	ascii	0x13ced60	0x13d0560	c:\mcc\qfe1\reach\shared\engine\source\omaha\cache\cache_file_uncompressed_codec.cpp
+sapien_play.exe	tag_subsystem	.rdata	ascii	0x13d1060	0x13d2860	c:\mcc\qfe1\reach\shared\engine\source\omaha\cache\cache_file_io_failure.cpp
+sapien_play.exe	assertion_text	.rdata	ascii	0x1597b08	0x1599308	### ASSERTION FAILED: at %s,#%d
+sapien_play.exe	assertion_text	.rdata	ascii	0x1597b2f	0x159932f	### ASSERTION FAILED:  at %s,#%d
+sapien_play.exe	tag_subsystem	.rdata	ascii	0x159b470	0x159cc70	c:\mcc\qfe1\reach\shared\engine\source\omaha\scenario\scenario_placement.cpp
+sapien_play.exe	tool_link	.rsrc	utf16le	0x1b7f01c	0x597e61c	sapien.exe
+tool.exe	tool_link	.rdata	ascii	0x1bda280	0x1bdba80	tool.exe
+tool.exe	tool_command	.rdata	ascii	0x1beef08	0x1bf0708	count-import-bitmaps
+tool.exe	tool_command	.rdata	ascii	0x1beef58	0x1bf0758	erase-import-bitmaps
+tool.exe	tag_subsystem	.rdata	ascii	0x1c7b8c0	0x1c7d0c0	c:\mcc\qfe1\reach\shared\engine\source\omaha\tool\scenario_analyzer.cpp
+tool.exe	tag_subsystem	.rdata	ascii	0x1c860d0	0x1c878d0	c:\mcc\qfe1\reach\shared\engine\source\omaha\tool\tag_file_index_analyze.cpp
+tool.exe	tool_link	.rdata	ascii	0x1c8e9e8	0x1c901e8	# OBJ file auto-generated by tool.exe
+tool.exe	tag_subsystem	.rdata	ascii	0x1d92ff0	0x1d947f0	c:\mcc\qfe1\reach\shared\engine\source\omaha\scenario\scenario.cpp
+tool.exe	runtime_command	.rdata	ascii	0x1d941a8	0x1d959a8	scenario_load
+tool.exe	tag_subsystem	.rdata	ascii	0x1d958c0	0x1d970c0	c:\mcc\qfe1\reach\shared\engine\source\omaha\tag_files\tag_groups.cpp
+tool.exe	tag_subsystem	.rdata	ascii	0x1d9db90	0x1d9f390	c:\mcc\qfe1\reach\shared\engine\source\omaha\tag_files\tag_files.cpp
+tool.exe	runtime_command	.rdata	ascii	0x1da6ee0	0x1da86e0	game_variant
+tool.exe	assertion_text	.rdata	ascii	0x1daf128	0x1db0928	### ASSERTION FAILED:
+tool.exe	tag_subsystem	.rdata	ascii	0x1db1090	0x1db2890	c:\mcc\qfe1\reach\shared\engine\source\omaha\tag_files\tag_file_index.cpp
+tool.exe	runtime_command	.rdata	ascii	0x1dbc150	0x1dbd950	map_name
+tool.exe	runtime_command	.rdata	ascii	0x1dd4460	0x1dd5c60	game_start
+tool.exe	tag_subsystem	.rdata	ascii	0x1e0a690	0x1e0be90	c:\mcc\qfe1\reach\shared\engine\source\omaha\tag_files\tag_file_index_builders.cpp
+tool.exe	tag_subsystem	.rdata	ascii	0x1e10d20	0x1e12520	c:\mcc\qfe1\reach\shared\engine\source\omaha\scenario\scenario_resource_definitions.cpp
+tool.exe	tag_subsystem	.rdata	ascii	0x1e259a0	0x1e271a0	c:\mcc\qfe1\reach\shared\engine\source\omaha\scenario\scenario_lightmap_definitions.cpp
+tool.exe	tool_link	.rdata	ascii	0x1e26ec0	0x1e286c0	inspection: scenario_lightmap need to be updated by 'link to scenario lightmap', and try force-xsync with the latest tool.exe
+tool.exe	tag_subsystem	.rdata	ascii	0x1e364b0	0x1e37cb0	c:\mcc\qfe1\reach\shared\engine\source\omaha\scenario\scenario_definitions.cpp
+tool.exe	tag_subsystem	.rdata	ascii	0x1e3c060	0x1e3d860	c:\mcc\qfe1\reach\shared\engine\source\omaha\scenario\scenario_pvs.cpp
+tool.exe	tag_subsystem	.rdata	ascii	0x1e3ccf0	0x1e3e4f0	c:\mcc\qfe1\reach\shared\engine\source\omaha\scenario\scenario_pvs_builder.cpp
+tool.exe	tag_subsystem	.rdata	ascii	0x1e48f50	0x1e4a750	c:\mcc\qfe1\reach\shared\engine\source\omaha\scenario\scenario_placement.cpp
+tool.exe	tag_subsystem	.rdata	ascii	0x1e49d60	0x1e4b560	c:\mcc\qfe1\reach\shared\engine\source\omaha\cache\cache_file_builder_reports.cpp
+tool.exe	tag_subsystem	.rdata	ascii	0x1e4ab10	0x1e4c310	c:\mcc\qfe1\reach\shared\engine\source\omaha\tag_files\tag_files_legacy.cpp
+tool.exe	tag_subsystem	.rdata	ascii	0x1e565f0	0x1e57df0	c:\mcc\qfe1\reach\shared\engine\source\omaha\tag_files\tag_groups_tool.cpp
+tool.exe	tool_link	.rdata	ascii	0x1e57150	0x1e58950	\tool.exe
+tool.exe	tag_subsystem	.rdata	ascii	0x1e61b80	0x1e63380	c:\mcc\qfe1\reach\shared\engine\source\omaha\scenario\scenario_kill_trigger_volumes.cpp
+tool.exe	runtime_command	.rdata	ascii	0x1e66248	0x1e67a48	init.txt
+tool.exe	tag_subsystem	.rdata	ascii	0x1e668e0	0x1e680e0	c:\mcc\qfe1\reach\shared\engine\source\omaha\tag_files\tag_files_sync_host_target.cpp
+tool.exe	runtime_command	.rdata	ascii	0x1e66fc0	0x1e687c0	debug_menu_init.txt
+tool.exe	tag_subsystem	.rdata	ascii	0x1e6bc80	0x1e6d480	c:\mcc\qfe1\reach\shared\engine\source\omaha\cache\cache_files.cpp
+tool.exe	tag_subsystem	.rdata	ascii	0x1e6c940	0x1e6e140	c:\mcc\qfe1\reach\shared\engine\source\omaha\cache\cache_file_builder.cpp
+tool.exe	tool_command	.rdata	ascii	0x1e6de00	0x1e6f600	build_cache_file_initialize_cache_file_gestalt_observer
+tool.exe	tool_command	.rdata	ascii	0x1e6e028	0x1e6f828	build_cache_file_mark_sampled_bitmaps
+tool.exe	tool_command	.rdata	ascii	0x1e6e1d8	0x1e6f9d8	build_cache_file_process_zone_set_lightmaps
+tool.exe	tool_command	.rdata	ascii	0x1e6e308	0x1e6fb08	build_cache_file_cull_tags
+tool.exe	tool_command	.rdata	ascii	0x1e6e3c8	0x1e6fbc8	build_cache_file_record_max_shader_gpr_usage
+tool.exe	tool_command	.rdata	ascii	0x1e6e438	0x1e6fc38	build_cache_file_strip_debug_geometry
+tool.exe	tool_command	.rdata	ascii	0x1e6e4b0	0x1e6fcb0	build_cache_file_strip_unused_collision_model_physics
+tool.exe	tool_command	.rdata	ascii	0x1e6e520	0x1e6fd20	build_cache_file_optimize_tags
+tool.exe	tool_command	.rdata	ascii	0x1e6e648	0x1e6fe48	build_cache_file_add_additional_music
+tool.exe	tool_command	.rdata	ascii	0x1e6e6b8	0x1e6feb8	build_cache_file_create_and_register_resources
+tool.exe	tool_command	.rdata	ascii	0x1e6e738	0x1e6ff38	build_cache_file_remove_content_for_dvd_build
+tool.exe	tool_command	.rdata	ascii	0x1e6e7b0	0x1e6ffb0	build_cache_file_attach_resources_to_zones
+tool.exe	tool_command	.rdata	ascii	0x1e6e820	0x1e70020	build_cache_file_tag_resources_names
+tool.exe	tool_command	.rdata	ascii	0x1e6e8b0	0x1e700b0	build_cache_file_add_tag_resources
+tool.exe	tool_command	.rdata	ascii	0x1e6f468	0x1e70c68	build_cache_file_get_used_shared_files
+tool.exe	tool_command	.rdata	ascii	0x1e6f4c8	0x1e70cc8	build_cache_file_begin_sharing
+tool.exe	tool_command	.rdata	ascii	0x1e6f568	0x1e70d68	build_cache_file_count_sound_samples
+tool.exe	tool_command	.rdata	ascii	0x1e6f5c8	0x1e70dc8	build_cache_file_sound_gestalt
+tool.exe	tool_command	.rdata	ascii	0x1e6f620	0x1e70e20	build_cache_file_shader_optimize
+tool.exe	tool_command	.rdata	ascii	0x1e6f698	0x1e70e98	build_cache_file_create_tag_group_name_string_ids
+tool.exe	tool_command	.rdata	ascii	0x1e6f718	0x1e70f18	build_cache_file_stream_tag_physical_sections
+tool.exe	tool_command	.rdata	ascii	0x1e6f9c8	0x1e711c8	build_cache_file_compute_content_hashes
+tool.exe	tool_command	.rdata	ascii	0x1e6fa28	0x1e71228	build_cache_file_write_tags
+tool.exe	tool_command	.rdata	ascii	0x1e6fa80	0x1e71280	build_cache_file_add_string_ids
+tool.exe	tool_command	.rdata	ascii	0x1e6fae0	0x1e712e0	build_cache_file_add_debug_tag_names
+tool.exe	tool_command	.rdata	ascii	0x1e6fb50	0x1e71350	build_cache_file_add_additional_debug_info
+tool.exe	tool_command	.rdata	ascii	0x1e6fbb8	0x1e713b8	build_cache_file_end_sharing
+tool.exe	tool_command	.rdata	ascii	0x1e6fc28	0x1e71428	build_cache_file_finalize_and_byte_swap_header
+tool.exe	tool_command	.rdata	ascii	0x1e6fc90	0x1e71490	build_cache_file_sign_header
+tool.exe	tool_command	.rdata	ascii	0x1e6fcf0	0x1e714f0	build_cache_file_write_header_and_compress
+tool.exe	tool_command	.rdata	ascii	0x1e6fdb8	0x1e715b8	build_cache_file_generate_resource_report
+tool.exe	tag_subsystem	.rdata	ascii	0x1e72fb0	0x1e747b0	c:\mcc\qfe1\reach\shared\engine\source\omaha\cache\cache_file_builder.h
+tool.exe	tag_subsystem	.rdata	ascii	0x1e736b0	0x1e74eb0	c:\mcc\qfe1\reach\shared\engine\source\omaha\cache\cache_file_definitions.h
+tool.exe	tag_subsystem	.rdata	ascii	0x1e73ac0	0x1e752c0	c:\mcc\qfe1\reach\shared\engine\source\omaha\cache\cache_file_future_development.h
+tool.exe	tag_subsystem	.rdata	ascii	0x1e941b0	0x1e959b0	c:\mcc\qfe1\reach\shared\engine\source\omaha\tag_files\tag_file_interface.cpp
+tool.exe	tag_subsystem	.rdata	ascii	0x1e95930	0x1e97130	c:\mcc\qfe1\reach\shared\engine\source\omaha\tag_files\tag_file_layout_persist.cpp
+tool.exe	tag_subsystem	.rdata	ascii	0x1e96fa0	0x1e987a0	c:\mcc\qfe1\reach\shared\engine\source\omaha\cache\cache_file_builder_sectioned.cpp
+tool.exe	tag_subsystem	.rdata	ascii	0x1e9c2c0	0x1e9dac0	c:\mcc\qfe1\reach\shared\engine\source\omaha\cache\cache_file_builder_tag_resource_manager.cpp
+tool.exe	tag_subsystem	.rdata	ascii	0x1e9f830	0x1ea1030	c:\mcc\qfe1\reach\shared\engine\source\omaha\cache\cache_file_builder_sharing_optimizer.cpp
+tool.exe	tag_subsystem	.rdata	ascii	0x1ea0b70	0x1ea2370	c:\mcc\qfe1\reach\shared\engine\source\omaha\cache\cache_file_builder_layout_optimizer.h
+tool.exe	tag_subsystem	.rdata	ascii	0x1ea3e50	0x1ea5650	c:\mcc\qfe1\reach\shared\engine\source\omaha\cache\cache_file_trans_eslib_codec.cpp
+tool.exe	tag_subsystem	.rdata	ascii	0x1ea41e0	0x1ea59e0	c:\mcc\qfe1\reach\shared\engine\source\omaha\cache\cache_file_codec_helpers.h
+tool.exe	tag_subsystem	.rdata	ascii	0x1ea49c0	0x1ea61c0	c:\mcc\qfe1\reach\shared\engine\source\omaha\scenario\scenario_map_variant.cpp
+tool.exe	tag_subsystem	.rdata	ascii	0x1eb0c50	0x1eb2450	c:\mcc\qfe1\reach\shared\engine\source\omaha\scenario\scenario_object_definitions.cpp
+tool.exe	tag_subsystem	.rdata	ascii	0x1ed1d90	0x1ed3590	c:\mcc\qfe1\reach\shared\engine\source\omaha\scenario\scenario_designer_zones_definitions.cpp
+tool.exe	tag_subsystem	.rdata	ascii	0x1edf4a0	0x1ee0ca0	c:\mcc\qfe1\reach\shared\engine\source\omaha\scenario\scenario_trigger_volumes.h
+tool.exe	tag_subsystem	.rdata	ascii	0x1edf5d0	0x1ee0dd0	c:\mcc\qfe1\reach\shared\engine\source\omaha\scenario\scenario_trigger_volumes.cpp
+tool.exe	tag_subsystem	.rdata	ascii	0x1ee44a0	0x1ee5ca0	c:\mcc\qfe1\reach\shared\engine\source\omaha\scenario\scenario_zone_resource_set.cpp
+tool.exe	tag_subsystem	.rdata	ascii	0x1ee4f60	0x1ee6760	c:\mcc\qfe1\reach\shared\engine\source\omaha\scenario\scenario_load_parameters.cpp
+tool.exe	tag_subsystem	.rdata	ascii	0x1ee5380	0x1ee6b80	c:\mcc\qfe1\reach\shared\engine\source\omaha\scenario\scenario_content_status.cpp
+tool.exe	tag_subsystem	.rdata	ascii	0x1ee94b0	0x1eeacb0	c:\mcc\qfe1\reach\shared\engine\source\omaha\scenario\scenario_zone_resources.cpp
+tool.exe	tag_subsystem	.rdata	ascii	0x1eea3b0	0x1eebbb0	c:\mcc\qfe1\reach\shared\engine\source\omaha\scenario\scenario_audibility_builder.cpp
+tool.exe	tag_subsystem	.rdata	ascii	0x1eebb20	0x1eed320	c:\mcc\qfe1\reach\shared\engine\source\omaha\scenario\scenario_mostly_guaranteed_allocator.cpp
+tool.exe	tag_subsystem	.rdata	ascii	0x1ef8f90	0x1efa790	c:\mcc\qfe1\reach\shared\engine\source\omaha\scenario\scenario_faux_data_definitions.cpp
+tool.exe	tag_subsystem	.rdata	ascii	0x1effb20	0x1f01320	c:\mcc\qfe1\reach\shared\engine\source\omaha\scenario\scenario_interpolators.cpp
+tool.exe	tag_subsystem	.rdata	ascii	0x1f10740	0x1f11f40	c:\mcc\qfe1\reach\shared\engine\source\omaha\cache\cache_file_tag_package_definitions.cpp
+tool.exe	tag_subsystem	.rdata	ascii	0x1f10870	0x1f12070	c:\mcc\qfe1\reach\shared\engine\source\omaha\tag_files\tag_dependency_definitions.cpp
+tool.exe	tag_subsystem	.rdata	ascii	0x1f11b40	0x1f13340	c:\mcc\qfe1\reach\shared\engine\source\omaha\tag_files\tag_groups_sync.cpp
+tool.exe	tag_subsystem	.rdata	ascii	0x1f24e10	0x1f26610	c:\mcc\qfe1\reach\shared\engine\source\omaha\tag_files\tag_files_sync_pc.cpp
+tool.exe	tag_subsystem	.rdata	ascii	0x1f26970	0x1f28170	c:\mcc\qfe1\reach\shared\engine\source\omaha\scenario\scenario_decorator_definitions.cpp
+tool.exe	tag_subsystem	.rdata	ascii	0x1f27720	0x1f28f20	c:\mcc\qfe1\reach\shared\engine\source\omaha\scenario\scenario_cubemap_definitions.cpp
+tool.exe	tag_subsystem	.rdata	ascii	0x1f27ad0	0x1f292d0	c:\mcc\qfe1\reach\shared\engine\source\omaha\scenario\scenario_named_location_volumes.cpp
+tool.exe	tag_subsystem	.rdata	ascii	0x1f27d40	0x1f29540	c:\mcc\qfe1\reach\shared\engine\source\omaha\scenario\scenario_dumplings.cpp
+tool.exe	tag_subsystem	.rdata	ascii	0x1f29670	0x1f2ae70	c:\mcc\qfe1\reach\shared\engine\source\omaha\cache\cache_file_tag_api_interop.cpp
+tool.exe	tag_subsystem	.rdata	ascii	0x1f2ab00	0x1f2c300	c:\mcc\qfe1\reach\shared\engine\source\omaha\tag_files\tag_file_remote_backend.cpp
+tool.exe	tag_subsystem	.rdata	ascii	0x1f2ca50	0x1f2e250	c:\mcc\qfe1\reach\shared\engine\source\omaha\scenario\scenario_sky.cpp
+tool.exe	tag_subsystem	.rdata	ascii	0x1f32d30	0x1f34530	c:\mcc\qfe1\reach\shared\engine\source\omaha\scenario\scenario_soft_ceilings.cpp
+tool.exe	tag_subsystem	.rdata	ascii	0x1f3c3a0	0x1f3dba0	c:\mcc\qfe1\reach\shared\engine\source\omaha\cache\cache_files_windows.cpp
+tool.exe	tag_subsystem	.rdata	ascii	0x1f3eb80	0x1f40380	c:\mcc\qfe1\reach\shared\engine\source\omaha\scenario\scenario_zone_debugger_definitions.cpp
+tool.exe	tag_subsystem	.rdata	ascii	0x1f3ecc0	0x1f404c0	c:\mcc\qfe1\reach\shared\engine\source\omaha\scenario\scenario_map_variant_definitions.cpp
+tool.exe	tag_subsystem	.rdata	ascii	0x1f509e0	0x1f521e0	c:\mcc\qfe1\reach\shared\engine\source\omaha\cache\cache_file_tag_builder_copy.h
+tool.exe	tag_subsystem	.rdata	ascii	0x1f50ad0	0x1f522d0	c:\mcc\qfe1\reach\shared\engine\source\omaha\cache\cache_file_builder_stream.cpp
+tool.exe	tag_subsystem	.rdata	ascii	0x1f51650	0x1f52e50	c:\mcc\qfe1\reach\shared\engine\source\omaha\cache\cache_file_builder_windows.cpp
+tool.exe	tag_subsystem	.rdata	ascii	0x1f51ca0	0x1f534a0	c:\mcc\qfe1\reach\shared\engine\source\omaha\cache\cache_file_builder_resource_library.cpp
+tool.exe	tag_subsystem	.rdata	ascii	0x1f523b0	0x1f53bb0	c:\mcc\qfe1\reach\shared\engine\source\omaha\cache\cache_file_builder_tracer.cpp
+tool.exe	tag_subsystem	.rdata	ascii	0x1f529a0	0x1f541a0	c:\mcc\qfe1\reach\shared\engine\source\omaha\cache\cache_file_builder_global_tag_registry.cpp
+tool.exe	tag_subsystem	.rdata	ascii	0x1f52ae0	0x1f542e0	c:\mcc\qfe1\reach\shared\engine\source\omaha\cache\cache_file_builder_allocator.cpp
+tool.exe	tag_subsystem	.rdata	ascii	0x1f53750	0x1f54f50	c:\mcc\qfe1\reach\shared\engine\source\omaha\cache\cache_file_builder_memory_override.cpp
+tool.exe	tag_subsystem	.rdata	ascii	0x1f53930	0x1f55130	c:\mcc\qfe1\reach\shared\engine\source\omaha\cache\cache_file_builder_output.cpp
+tool.exe	tag_subsystem	.rdata	ascii	0x1f54400	0x1f55c00	c:\mcc\qfe1\reach\shared\engine\source\omaha\cache\cache_file_builder_game_resource_registrar.cpp
+tool.exe	tag_subsystem	.rdata	ascii	0x1f545f0	0x1f55df0	c:\mcc\qfe1\reach\shared\engine\source\omaha\cache\cache_file_builder_dvd_strippers.cpp
+tool.exe	tag_subsystem	.rdata	ascii	0x1f546a0	0x1f55ea0	c:\mcc\qfe1\reach\shared\engine\source\omaha\cache\cache_file_builder_security.cpp
+tool.exe	tag_subsystem	.rdata	ascii	0x1f55df0	0x1f575f0	c:\mcc\qfe1\reach\shared\engine\source\omaha\cache\cache_file_xor_codec.cpp
+tool.exe	tag_subsystem	.rdata	ascii	0x1f56220	0x1f57a20	c:\mcc\qfe1\reach\shared\engine\source\omaha\cache\cache_file_eslib_codec.cpp
+tool.exe	tag_subsystem	.rdata	ascii	0x1f77f50	0x1f79750	c:\mcc\qfe1\reach\shared\engine\source\omaha\scenario\scenario_map_variant_blf.cpp
+tool.exe	tag_subsystem	.rdata	ascii	0x1f78440	0x1f79c40	c:\mcc\qfe1\reach\shared\engine\source\omaha\scenario\scenario_map_variant_utilities.cpp
+tool.exe	tag_subsystem	.rdata	ascii	0x1f7b050	0x1f7c850	c:\mcc\qfe1\reach\shared\engine\source\omaha\cache\cache_file_bulk_reader.cpp
+tool.exe	tool_command	.rdata	ascii	0x1f80c90	0x1f82490	tag_build_cache
+tool.exe	tag_subsystem	.rdata	ascii	0x1f853f0	0x1f86bf0	c:\mcc\qfe1\reach\shared\engine\source\omaha\cache\cache_file_builder_layout_optimizer.cpp
+tool.exe	tag_subsystem	.rdata	ascii	0x1f86f30	0x1f88730	c:\mcc\qfe1\reach\shared\engine\source\omaha\cache\cache_file_builder_resource_layout_optimizer.cpp
+tool.exe	tag_subsystem	.rdata	ascii	0x1f87a60	0x1f89260	c:\mcc\qfe1\reach\shared\engine\source\omaha\tag_files\tag_file_backend_resource_manager.cpp
+tool.exe	tag_subsystem	.rdata	ascii	0x1f88970	0x1f8a170	c:\mcc\qfe1\reach\shared\engine\source\omaha\cache\cache_file_builder_budgeting.cpp
+tool.exe	tag_subsystem	.rdata	ascii	0x1f89c30	0x1f8b430	c:\mcc\qfe1\reach\shared\engine\source\omaha\cache\cache_file_builder_tag_resource_redirectors.cpp
+tool.exe	tag_subsystem	.rdata	ascii	0x1f89f20	0x1f8b720	c:\mcc\qfe1\reach\shared\engine\source\omaha\cache\cache_file_builder_map_usage_key.cpp
+tool.exe	tool_command	.rdata	ascii	0x1fbafe0	0x1fbc7e0	ai_verify_tags
+tool.exe	tool_command	.rdata	ascii	0x1fc3830	0x1fc5030	net_build_map_variant
+tool.exe	tag_subsystem	.rdata	ascii	0x1fe5360	0x1fe6b60	c:\mcc\qfe1\reach\shared\engine\source\omaha\cache\cache_file_codec_helpers.cpp
+tool.exe	tag_subsystem	.rdata	ascii	0x1fe58b0	0x1fe70b0	c:\mcc\qfe1\reach\shared\engine\source\omaha\cache\cache_file_codec_transforms.h
+tool.exe	tag_subsystem	.rdata	ascii	0x1fe59f0	0x1fe71f0	c:\mcc\qfe1\reach\shared\engine\source\omaha\cache\cache_file_codec_transforms.cpp
+tool.exe	tag_subsystem	.rdata	ascii	0x1fe7d40	0x1fe9540	c:\mcc\qfe1\reach\shared\engine\source\omaha\scenario\scenario_map_variant.h
+tool.exe	tag_subsystem	.rdata	ascii	0x20003d0	0x2001bd0	c:\mcc\qfe1\reach\shared\engine\source\omaha\scenario\scenario_zone_resource_attachment.cpp
+tool.exe	tag_subsystem	.rdata	ascii	0x2000490	0x2001c90	c:\mcc\qfe1\reach\shared\engine\source\omaha\scenario\scenario_zone_set_multi_bsp.cpp
+tool.exe	tag_subsystem	.rdata	ascii	0x2004710	0x2005f10	c:\mcc\qfe1\reach\shared\engine\source\omaha\cache\cache_file_tag_resource_runtime.cpp
+tool.exe	tag_subsystem	.rdata	ascii	0x201ae50	0x201c650	c:\mcc\qfe1\reach\shared\engine\source\omaha\cache\cache_file_builder_output_persist_streams.cpp
+tool.exe	tag_subsystem	.rdata	ascii	0x201fd40	0x2021540	c:\mcc\qfe1\reach\shared\engine\source\omaha\cache\cache_file_codec_work.cpp
+tool.exe	tag_subsystem	.rdata	ascii	0x20206f0	0x2021ef0	c:\mcc\qfe1\reach\shared\engine\source\omaha\tag_files\tag_dependency_index.cpp
+tool.exe	tag_subsystem	.rdata	ascii	0x20212e0	0x2022ae0	c:\mcc\qfe1\reach\shared\engine\source\omaha\tag_files\tag_file_load_predictor_windows.cpp
+tool.exe	tag_subsystem	.rdata	ascii	0x2023a00	0x2025200	c:\mcc\qfe1\reach\shared\engine\source\omaha\tag_files\tag_file_group_instance_cache.cpp
+tool.exe	tag_subsystem	.rdata	ascii	0x2023fc0	0x20257c0	c:\mcc\qfe1\reach\shared\engine\source\omaha\cache\cache_file_tag_resource_checksum.cpp
+tool.exe	tag_subsystem	.rdata	ascii	0x2024c10	0x2026410	c:\mcc\qfe1\reach\shared\engine\source\omaha\cache\cache_file_io_failure.cpp
+tool.exe	tag_subsystem	.rdata	ascii	0x2024cf0	0x20264f0	c:\mcc\qfe1\reach\shared\engine\source\omaha\cache\cache_file_uncompressed_codec.cpp
+tool.exe	tag_subsystem	.rdata	ascii	0x2025810	0x2027010	c:\mcc\qfe1\reach\shared\engine\source\omaha\cache\cache_file_tag_resource_location_handler.cpp
+tool.exe	tag_subsystem	.rdata	ascii	0x2025910	0x2027110	c:\mcc\qfe1\reach\shared\engine\source\omaha\scenario\scenario_map_variant_action.cpp
+tool.exe	tag_subsystem	.rdata	ascii	0x2026c90	0x2028490	c:\mcc\qfe1\reach\shared\engine\source\omaha\cache\cache_file_tag_resource_data_access.cpp
+tool.exe	tag_subsystem	.rdata	ascii	0x2026fd0	0x20287d0	c:\mcc\qfe1\reach\shared\engine\source\omaha\cache\cache_file_tag_resource_location_table.cpp
+tool.exe	tag_subsystem	.rdata	ascii	0x20280d0	0x20298d0	c:\mcc\qfe1\reach\shared\engine\source\omaha\cache\cache_file_runtime_codecs.cpp
+tool.exe	tag_subsystem	.rdata	ascii	0x20284e0	0x2029ce0	c:\mcc\qfe1\reach\shared\engine\source\omaha\scenario\scenario_zone_state.cpp
+tool.exe	tag_subsystem	.rdata	ascii	0x2028610	0x2029e10	c:\mcc\qfe1\reach\shared\engine\source\omaha\cache\cache_file_tag_resource_datum_handler.cpp
+tool.exe	tag_subsystem	.rdata	ascii	0x2028c00	0x202a400	c:\mcc\qfe1\reach\shared\engine\source\omaha\cache\cache_file_tag_resource_codec_library.cpp
+tool.exe	tag_subsystem	.rdata	ascii	0x2028e20	0x202a620	c:\mcc\qfe1\reach\shared\engine\source\omaha\cache\cache_file_tag_resource_control_manager.cpp
+tool.exe	tag_subsystem	.rdata	ascii	0x20307a0	0x2031fa0	c:\mcc\qfe1\reach\shared\engine\source\omaha\cache\cache_file_tag_resource_helpers.cpp
+tool.exe	assertion_text	.rdata	ascii	0x22a20d0	0x22a38d0	assertion failed: ctx->cipher->block_size == 1 || ctx->cipher->block_size == 8 || ctx->cipher->block_size == 16
+tool.exe	assertion_text	.rdata	ascii	0x22a2140	0x22a3940	assertion failed: EVP_CIPHER_CTX_iv_length(ctx) <= (int)sizeof(ctx->iv)
+tool.exe	assertion_text	.rdata	ascii	0x22a2188	0x22a3988	assertion failed: bl <= (int)sizeof(ctx->buf)
+tool.exe	assertion_text	.rdata	ascii	0x22a21b8	0x22a39b8	assertion failed: b <= sizeof(ctx->buf)
+tool.exe	assertion_text	.rdata	ascii	0x22a21e0	0x22a39e0	assertion failed: b <= sizeof(ctx->final)
+tool.exe	assertion_text	.rdata	ascii	0x22a3080	0x22a4880	assertion failed: l <= sizeof(c->iv)
+tool.exe	assertion_text	.rdata	ascii	0x22a30a8	0x22a48a8	assertion failed: j <= sizeof(c->iv)
+tool.exe	assertion_text	.rdata	ascii	0x22ce048	0x22cf848	assertion failed: ctx->digest->md_size <= EVP_MAX_MD_SIZE
+tool.exe	assertion_text	.rdata	ascii	0x22ce728	0x22cff28	assertion failed: keylen <= sizeof(key)
+tool.exe	assertion_text	.rdata	ascii	0x22dadf0	0x22dc5f0	assertion failed: EVP_CIPHER_key_length(cipher) <= (int)sizeof(md_tmp)
+tool.exe	assertion_text	.rdata	ascii	0x22dae38	0x22dc638	assertion failed: EVP_CIPHER_iv_length(cipher) <= 16
+tool.exe	assertion_text	.rdata	ascii	0x22dbfb0	0x22dd7b0	assertion failed: l <= sizeof(iv)
+tool.exe	assertion_text	.rdata	ascii	0x2307438	0x2308c38	assertion failed: nkey <= EVP_MAX_KEY_LENGTH
+tool.exe	assertion_text	.rdata	ascii	0x2307468	0x2308c68	assertion failed: niv <= EVP_MAX_IV_LENGTH
+tool.exe	assertion_text	.rdata	ascii	0x2307658	0x2308e58	assertion failed: ctx->length <= (int)sizeof(ctx->enc_data)
+tool.exe	assertion_text	.rdata	ascii	0x2307888	0x2309088	assertion failed: ctx->buf_len >= ctx->buf_off
+tool.exe	assertion_text	.rdata	ascii	0x23078b8	0x23090b8	assertion failed: ctx->buf_off + i < (int)sizeof(ctx->buf)
+tool.exe	assertion_text	.rdata	ascii	0x23078f8	0x23090f8	assertion failed: ctx->buf_off < (int)sizeof(ctx->buf)
+tool.exe	assertion_text	.rdata	ascii	0x2307930	0x2309130	assertion failed: ctx->buf_len <= (int)sizeof(ctx->buf)
+tool.exe	assertion_text	.rdata	ascii	0x2307968	0x2309168	assertion failed: i <= n
+tool.exe	assertion_text	.rdata	ascii	0x2307988	0x2309188	assertion failed: ctx->buf_off <= (int)sizeof(ctx->buf)
+tool.exe	assertion_text	.rdata	ascii	0x23079c0	0x23091c0	assertion failed: ctx->tmp_len <= 3
+tool.exe	assertion_text	.rdata	ascii	0x2307c38	0x2309438	### ASSERTION FAILED: at %s,#%d
+tool.exe	assertion_text	.rdata	ascii	0x2307c5f	0x230945f	### ASSERTION FAILED:  at %s,#%d
+tool.exe	assertion_text	.rdata	utf16le	0x1cda5e8	0x1cdbde8	Assertion failed
+tool_fast.exe	assertion_text	.rdata	ascii	0x1450590	0x1451590	assertion failed: ctx->cipher->block_size == 1 || ctx->cipher->block_size == 8 || ctx->cipher->block_size == 16
+tool_fast.exe	assertion_text	.rdata	ascii	0x1450600	0x1451600	assertion failed: EVP_CIPHER_CTX_iv_length(ctx) <= (int)sizeof(ctx->iv)
+tool_fast.exe	assertion_text	.rdata	ascii	0x1450648	0x1451648	assertion failed: bl <= (int)sizeof(ctx->buf)
+tool_fast.exe	assertion_text	.rdata	ascii	0x1450678	0x1451678	assertion failed: b <= sizeof(ctx->buf)
+tool_fast.exe	assertion_text	.rdata	ascii	0x14506a0	0x14516a0	assertion failed: b <= sizeof(ctx->final)
+tool_fast.exe	assertion_text	.rdata	ascii	0x1451540	0x1452540	assertion failed: l <= sizeof(c->iv)
+tool_fast.exe	assertion_text	.rdata	ascii	0x1451568	0x1452568	assertion failed: j <= sizeof(c->iv)
+tool_fast.exe	assertion_text	.rdata	ascii	0x147c178	0x147d178	assertion failed: ctx->digest->md_size <= EVP_MAX_MD_SIZE
+tool_fast.exe	assertion_text	.rdata	ascii	0x147c7f0	0x147d7f0	assertion failed: keylen <= sizeof(key)
+tool_fast.exe	assertion_text	.rdata	ascii	0x1488b30	0x1489b30	assertion failed: EVP_CIPHER_key_length(cipher) <= (int)sizeof(md_tmp)
+tool_fast.exe	assertion_text	.rdata	ascii	0x1488b78	0x1489b78	assertion failed: EVP_CIPHER_iv_length(cipher) <= 16
+tool_fast.exe	assertion_text	.rdata	ascii	0x1489cd0	0x148acd0	assertion failed: l <= sizeof(iv)
+tool_fast.exe	assertion_text	.rdata	ascii	0x14b4938	0x14b5938	assertion failed: nkey <= EVP_MAX_KEY_LENGTH
+tool_fast.exe	assertion_text	.rdata	ascii	0x14b4968	0x14b5968	assertion failed: niv <= EVP_MAX_IV_LENGTH
+tool_fast.exe	assertion_text	.rdata	ascii	0x14b4b58	0x14b5b58	assertion failed: ctx->length <= (int)sizeof(ctx->enc_data)
+tool_fast.exe	assertion_text	.rdata	ascii	0x14b4d08	0x14b5d08	assertion failed: ctx->buf_len >= ctx->buf_off
+tool_fast.exe	assertion_text	.rdata	ascii	0x14b4d38	0x14b5d38	assertion failed: ctx->buf_off + i < (int)sizeof(ctx->buf)
+tool_fast.exe	assertion_text	.rdata	ascii	0x14b4d78	0x14b5d78	assertion failed: ctx->buf_off < (int)sizeof(ctx->buf)
+tool_fast.exe	assertion_text	.rdata	ascii	0x14b4db0	0x14b5db0	assertion failed: ctx->buf_len <= (int)sizeof(ctx->buf)
+tool_fast.exe	assertion_text	.rdata	ascii	0x14b4de8	0x14b5de8	assertion failed: i <= n
+tool_fast.exe	assertion_text	.rdata	ascii	0x14b4e08	0x14b5e08	assertion failed: ctx->buf_off <= (int)sizeof(ctx->buf)
+tool_fast.exe	assertion_text	.rdata	ascii	0x14b4e40	0x14b5e40	assertion failed: ctx->tmp_len <= 3
+tool_fast.exe	tool_link	.rdata	ascii	0x14ca4d8	0x14cb4d8	tool.exe
+tool_fast.exe	tool_command	.rdata	ascii	0x14db538	0x14dc538	count-import-bitmaps
+tool_fast.exe	tool_command	.rdata	ascii	0x14db590	0x14dc590	erase-import-bitmaps
+tool_fast.exe	tag_subsystem	.rdata	ascii	0x153e280	0x153f280	c:\mcc\qfe1\reach\shared\engine\source\omaha\tool\scenario_analyzer.cpp
+tool_fast.exe	tag_subsystem	.rdata	ascii	0x15ae210	0x15af210	c:\mcc\qfe1\reach\shared\engine\source\omaha\scenario\scenario.cpp
+tool_fast.exe	runtime_command	.rdata	ascii	0x15aed98	0x15afd98	scenario_load
+tool_fast.exe	tag_subsystem	.rdata	ascii	0x15af820	0x15b0820	c:\mcc\qfe1\reach\shared\engine\source\omaha\tag_files\tag_groups.cpp
+tool_fast.exe	tag_subsystem	.rdata	ascii	0x15b68d0	0x15b78d0	c:\mcc\qfe1\reach\shared\engine\source\omaha\tag_files\tag_files.cpp
+tool_fast.exe	runtime_command	.rdata	ascii	0x15bfb30	0x15c0b30	game_variant
+tool_fast.exe	assertion_text	.rdata	ascii	0x15c1720	0x15c2720	### ASSERTION FAILED:
+tool_fast.exe	runtime_command	.rdata	ascii	0x15c7320	0x15c8320	game_start
+tool_fast.exe	runtime_command	.rdata	ascii	0x15d08b0	0x15d18b0	map_name
+tool_fast.exe	tag_subsystem	.rdata	ascii	0x16040c0	0x16050c0	c:\mcc\qfe1\reach\shared\engine\source\omaha\tag_files\tag_file_index.cpp
+tool_fast.exe	tag_subsystem	.rdata	ascii	0x1616530	0x1617530	c:\mcc\qfe1\reach\shared\engine\source\omaha\tag_files\tag_file_index_builders.cpp
+tool_fast.exe	tag_subsystem	.rdata	ascii	0x161b0e0	0x161c0e0	c:\mcc\qfe1\reach\shared\engine\source\omaha\scenario\scenario_resource_definitions.cpp
+tool_fast.exe	tag_subsystem	.rdata	ascii	0x162c170	0x162d170	c:\mcc\qfe1\reach\shared\engine\source\omaha\scenario\scenario_lightmap_definitions.cpp
+tool_fast.exe	tool_link	.rdata	ascii	0x162d220	0x162e220	inspection: scenario_lightmap need to be updated by 'link to scenario lightmap', and try force-xsync with the latest tool.exe
+tool_fast.exe	tag_subsystem	.rdata	ascii	0x16397e0	0x163a7e0	c:\mcc\qfe1\reach\shared\engine\source\omaha\scenario\scenario_pvs_builder.cpp
+tool_fast.exe	tag_subsystem	.rdata	ascii	0x163a050	0x163b050	c:\mcc\qfe1\reach\shared\engine\source\omaha\scenario\scenario_definitions.cpp
+tool_fast.exe	tag_subsystem	.rdata	ascii	0x1641890	0x1642890	c:\mcc\qfe1\reach\shared\engine\source\omaha\scenario\scenario_pvs.cpp
+tool_fast.exe	tag_subsystem	.rdata	ascii	0x1649d90	0x164ad90	c:\mcc\qfe1\reach\shared\engine\source\omaha\cache\cache_file_builder_reports.cpp
+tool_fast.exe	tag_subsystem	.rdata	ascii	0x164b4e0	0x164c4e0	c:\mcc\qfe1\reach\shared\engine\source\omaha\scenario\scenario_placement.cpp
+tool_fast.exe	tag_subsystem	.rdata	ascii	0x1654ee0	0x1655ee0	c:\mcc\qfe1\reach\shared\engine\source\omaha\tag_files\tag_groups_tool.cpp
+tool_fast.exe	tool_link	.rdata	ascii	0x1655810	0x1656810	\tool.exe
+tool_fast.exe	tag_subsystem	.rdata	ascii	0x165f030	0x1660030	c:\mcc\qfe1\reach\shared\engine\source\omaha\scenario\scenario_kill_trigger_volumes.cpp
+tool_fast.exe	runtime_command	.rdata	ascii	0x1662a80	0x1663a80	init.txt
+tool_fast.exe	tag_subsystem	.rdata	ascii	0x1662d70	0x1663d70	c:\mcc\qfe1\reach\shared\engine\source\omaha\tag_files\tag_files_sync_host_target.cpp
+tool_fast.exe	runtime_command	.rdata	ascii	0x1663310	0x1664310	debug_menu_init.txt
+tool_fast.exe	tag_subsystem	.rdata	ascii	0x16693f0	0x166a3f0	c:\mcc\qfe1\reach\shared\engine\source\omaha\cache\cache_files.cpp
+tool_fast.exe	tag_subsystem	.rdata	ascii	0x166c430	0x166d430	c:\mcc\qfe1\reach\shared\engine\source\omaha\cache\cache_file_builder.cpp
+tool_fast.exe	tool_command	.rdata	ascii	0x166c740	0x166d740	build_cache_file_initialize_cache_file_gestalt_observer
+tool_fast.exe	tool_command	.rdata	ascii	0x166cab8	0x166dab8	build_cache_file_process_zone_set_lightmaps
+tool_fast.exe	tool_command	.rdata	ascii	0x166cbe8	0x166dbe8	build_cache_file_mark_sampled_bitmaps
+tool_fast.exe	tool_command	.rdata	ascii	0x166cca8	0x166dca8	build_cache_file_record_max_shader_gpr_usage
+tool_fast.exe	tool_command	.rdata	ascii	0x166cd18	0x166dd18	build_cache_file_strip_debug_geometry
+tool_fast.exe	tool_command	.rdata	ascii	0x166cd90	0x166dd90	build_cache_file_strip_unused_collision_model_physics
+tool_fast.exe	tool_command	.rdata	ascii	0x166ce00	0x166de00	build_cache_file_optimize_tags
+tool_fast.exe	tool_command	.rdata	ascii	0x166cf00	0x166df00	build_cache_file_cull_tags
+tool_fast.exe	tool_command	.rdata	ascii	0x166cfb8	0x166dfb8	build_cache_file_remove_content_for_dvd_build
+tool_fast.exe	tool_command	.rdata	ascii	0x166d030	0x166e030	build_cache_file_attach_resources_to_zones
+tool_fast.exe	tool_command	.rdata	ascii	0x166d0a0	0x166e0a0	build_cache_file_tag_resources_names
+tool_fast.exe	tool_command	.rdata	ascii	0x166d130	0x166e130	build_cache_file_add_tag_resources
+tool_fast.exe	tool_command	.rdata	ascii	0x166d218	0x166e218	build_cache_file_add_additional_music
+tool_fast.exe	tool_command	.rdata	ascii	0x166d288	0x166e288	build_cache_file_create_and_register_resources
+tool_fast.exe	tool_command	.rdata	ascii	0x166dbd0	0x166ebd0	build_cache_file_sound_gestalt
+tool_fast.exe	tool_command	.rdata	ascii	0x166dc28	0x166ec28	build_cache_file_shader_optimize
+tool_fast.exe	tool_command	.rdata	ascii	0x166dc98	0x166ec98	build_cache_file_create_tag_group_name_string_ids
+tool_fast.exe	tool_command	.rdata	ascii	0x166dd18	0x166ed18	build_cache_file_stream_tag_physical_sections
+tool_fast.exe	tool_command	.rdata	ascii	0x166dd88	0x166ed88	build_cache_file_get_used_shared_files
+tool_fast.exe	tool_command	.rdata	ascii	0x166dde8	0x166ede8	build_cache_file_begin_sharing
+tool_fast.exe	tool_command	.rdata	ascii	0x166de88	0x166ee88	build_cache_file_count_sound_samples
+tool_fast.exe	tool_command	.rdata	ascii	0x166e130	0x166f130	build_cache_file_add_additional_debug_info
+tool_fast.exe	tool_command	.rdata	ascii	0x166e198	0x166f198	build_cache_file_end_sharing
+tool_fast.exe	tool_command	.rdata	ascii	0x166e208	0x166f208	build_cache_file_finalize_and_byte_swap_header
+tool_fast.exe	tool_command	.rdata	ascii	0x166e270	0x166f270	build_cache_file_sign_header
+tool_fast.exe	tool_command	.rdata	ascii	0x166e2d0	0x166f2d0	build_cache_file_compute_content_hashes
+tool_fast.exe	tool_command	.rdata	ascii	0x166e330	0x166f330	build_cache_file_write_tags
+tool_fast.exe	tool_command	.rdata	ascii	0x166e388	0x166f388	build_cache_file_add_string_ids
+tool_fast.exe	tool_command	.rdata	ascii	0x166e3e8	0x166f3e8	build_cache_file_add_debug_tag_names
+tool_fast.exe	tool_command	.rdata	ascii	0x166e580	0x166f580	build_cache_file_write_header_and_compress
+tool_fast.exe	tool_command	.rdata	ascii	0x166e648	0x166f648	build_cache_file_generate_resource_report
+tool_fast.exe	tag_subsystem	.rdata	ascii	0x1670e80	0x1671e80	c:\mcc\qfe1\reach\shared\engine\source\omaha\cache\cache_file_builder.h
+tool_fast.exe	tag_subsystem	.rdata	ascii	0x1670fb0	0x1671fb0	c:\mcc\qfe1\reach\shared\engine\source\omaha\cache\cache_file_definitions.h
+tool_fast.exe	tag_subsystem	.rdata	ascii	0x168a0d0	0x168b0d0	c:\mcc\qfe1\reach\shared\engine\source\omaha\tag_files\tag_file_interface.cpp
+tool_fast.exe	tag_subsystem	.rdata	ascii	0x168bc10	0x168cc10	c:\mcc\qfe1\reach\shared\engine\source\omaha\tag_files\tag_file_layout_persist.cpp
+tool_fast.exe	tool_command	.rdata	ascii	0x168db98	0x168eb98	tag_build_cache
+tool_fast.exe	tag_subsystem	.rdata	ascii	0x168f7b0	0x16907b0	c:\mcc\qfe1\reach\shared\engine\source\omaha\cache\cache_file_builder_sectioned.cpp
+tool_fast.exe	tag_subsystem	.rdata	ascii	0x1693080	0x1694080	c:\mcc\qfe1\reach\shared\engine\source\omaha\cache\cache_file_builder_tag_resource_manager.cpp
+tool_fast.exe	tag_subsystem	.rdata	ascii	0x1696000	0x1697000	c:\mcc\qfe1\reach\shared\engine\source\omaha\cache\cache_file_builder_layout_optimizer.h
+tool_fast.exe	tag_subsystem	.rdata	ascii	0x16965e0	0x16975e0	c:\mcc\qfe1\reach\shared\engine\source\omaha\cache\cache_file_builder_sharing_optimizer.cpp
+tool_fast.exe	tag_subsystem	.rdata	ascii	0x1699f30	0x169af30	c:\mcc\qfe1\reach\shared\engine\source\omaha\cache\cache_file_codec_helpers.h
+tool_fast.exe	tag_subsystem	.rdata	ascii	0x1699fc0	0x169afc0	c:\mcc\qfe1\reach\shared\engine\source\omaha\cache\cache_file_trans_eslib_codec.cpp
+tool_fast.exe	tag_subsystem	.rdata	ascii	0x169a780	0x169b780	c:\mcc\qfe1\reach\shared\engine\source\omaha\scenario\scenario_map_variant.cpp
+tool_fast.exe	tag_subsystem	.rdata	ascii	0x16a2ca0	0x16a3ca0	c:\mcc\qfe1\reach\shared\engine\source\omaha\scenario\scenario_object_definitions.cpp
+tool_fast.exe	tag_subsystem	.rdata	ascii	0x16c1620	0x16c2620	c:\mcc\qfe1\reach\shared\engine\source\omaha\scenario\scenario_designer_zones_definitions.cpp
+tool_fast.exe	tag_subsystem	.rdata	ascii	0x16c9c60	0x16cac60	c:\mcc\qfe1\reach\shared\engine\source\omaha\scenario\scenario_trigger_volumes.h
+tool_fast.exe	tag_subsystem	.rdata	ascii	0x16c9fc0	0x16cafc0	c:\mcc\qfe1\reach\shared\engine\source\omaha\scenario\scenario_trigger_volumes.cpp
+tool_fast.exe	tag_subsystem	.rdata	ascii	0x16cad30	0x16cbd30	c:\mcc\qfe1\reach\shared\engine\source\omaha\scenario\scenario_zone_resource_set.cpp
+tool_fast.exe	tag_subsystem	.rdata	ascii	0x16cbad0	0x16ccad0	c:\mcc\qfe1\reach\shared\engine\source\omaha\scenario\scenario_zone_resources.cpp
+tool_fast.exe	tag_subsystem	.rdata	ascii	0x16cbd10	0x16ccd10	c:\mcc\qfe1\reach\shared\engine\source\omaha\scenario\scenario_mostly_guaranteed_allocator.cpp
+tool_fast.exe	tag_subsystem	.rdata	ascii	0x16cbf00	0x16ccf00	c:\mcc\qfe1\reach\shared\engine\source\omaha\scenario\scenario_content_status.cpp
+tool_fast.exe	tag_subsystem	.rdata	ascii	0x16cf300	0x16d0300	c:\mcc\qfe1\reach\shared\engine\source\omaha\scenario\scenario_audibility_builder.cpp
+tool_fast.exe	tag_subsystem	.rdata	ascii	0x16cfc80	0x16d0c80	c:\mcc\qfe1\reach\shared\engine\source\omaha\scenario\scenario_load_parameters.cpp
+tool_fast.exe	tag_subsystem	.rdata	ascii	0x16e2540	0x16e3540	c:\mcc\qfe1\reach\shared\engine\source\omaha\scenario\scenario_interpolators.cpp
+tool_fast.exe	tag_subsystem	.rdata	ascii	0x16f1a30	0x16f2a30	c:\mcc\qfe1\reach\shared\engine\source\omaha\tag_files\tag_dependency_definitions.cpp
+tool_fast.exe	tag_subsystem	.rdata	ascii	0x16f1bf0	0x16f2bf0	c:\mcc\qfe1\reach\shared\engine\source\omaha\tag_files\tag_groups_sync.cpp
+tool_fast.exe	tag_subsystem	.rdata	ascii	0x16fcf40	0x16fdf40	c:\mcc\qfe1\reach\shared\engine\source\omaha\tag_files\tag_files_sync_pc.cpp
+tool_fast.exe	tag_subsystem	.rdata	ascii	0x16fe800	0x16ff800	c:\mcc\qfe1\reach\shared\engine\source\omaha\scenario\scenario_named_location_volumes.cpp
+tool_fast.exe	tag_subsystem	.rdata	ascii	0x16fed70	0x16ffd70	c:\mcc\qfe1\reach\shared\engine\source\omaha\scenario\scenario_cubemap_definitions.cpp
+tool_fast.exe	tag_subsystem	.rdata	ascii	0x16ffc30	0x1700c30	c:\mcc\qfe1\reach\shared\engine\source\omaha\scenario\scenario_decorator_definitions.cpp
+tool_fast.exe	tag_subsystem	.rdata	ascii	0x1700d70	0x1701d70	c:\mcc\qfe1\reach\shared\engine\source\omaha\cache\cache_file_tag_api_interop.cpp
+tool_fast.exe	tag_subsystem	.rdata	ascii	0x1701ef0	0x1702ef0	c:\mcc\qfe1\reach\shared\engine\source\omaha\tag_files\tag_file_remote_backend.cpp
+tool_fast.exe	tag_subsystem	.rdata	ascii	0x1705df0	0x1706df0	c:\mcc\qfe1\reach\shared\engine\source\omaha\scenario\scenario_sky.cpp
+tool_fast.exe	tag_subsystem	.rdata	ascii	0x1705f30	0x1706f30	c:\mcc\qfe1\reach\shared\engine\source\omaha\scenario\scenario_soft_ceilings.cpp
+tool_fast.exe	tag_subsystem	.rdata	ascii	0x170e430	0x170f430	c:\mcc\qfe1\reach\shared\engine\source\omaha\cache\cache_files_windows.cpp
+tool_fast.exe	tag_subsystem	.rdata	ascii	0x171fdd0	0x1720dd0	c:\mcc\qfe1\reach\shared\engine\source\omaha\cache\cache_file_builder_dvd_strippers.cpp
+tool_fast.exe	tag_subsystem	.rdata	ascii	0x171ffb0	0x1720fb0	c:\mcc\qfe1\reach\shared\engine\source\omaha\cache\cache_file_builder_windows.cpp
+tool_fast.exe	tag_subsystem	.rdata	ascii	0x17207b0	0x17217b0	c:\mcc\qfe1\reach\shared\engine\source\omaha\cache\cache_file_builder_output.cpp
+tool_fast.exe	tag_subsystem	.rdata	ascii	0x1720f30	0x1721f30	c:\mcc\qfe1\reach\shared\engine\source\omaha\cache\cache_file_builder_game_resource_registrar.cpp
+tool_fast.exe	tag_subsystem	.rdata	ascii	0x1721400	0x1722400	c:\mcc\qfe1\reach\shared\engine\source\omaha\cache\cache_file_builder_security.cpp
+tool_fast.exe	tag_subsystem	.rdata	ascii	0x1721610	0x1722610	c:\mcc\qfe1\reach\shared\engine\source\omaha\cache\cache_file_builder_global_tag_registry.cpp
+tool_fast.exe	tag_subsystem	.rdata	ascii	0x1721710	0x1722710	c:\mcc\qfe1\reach\shared\engine\source\omaha\cache\cache_file_builder_tracer.cpp
+tool_fast.exe	tag_subsystem	.rdata	ascii	0x1721f90	0x1722f90	c:\mcc\qfe1\reach\shared\engine\source\omaha\cache\cache_file_builder_resource_library.cpp
+tool_fast.exe	tag_subsystem	.rdata	ascii	0x1722130	0x1723130	c:\mcc\qfe1\reach\shared\engine\source\omaha\cache\cache_file_builder_allocator.cpp
+tool_fast.exe	tag_subsystem	.rdata	ascii	0x17232f0	0x17242f0	c:\mcc\qfe1\reach\shared\engine\source\omaha\cache\cache_file_tag_builder_copy.h
+tool_fast.exe	tag_subsystem	.rdata	ascii	0x17233b0	0x17243b0	c:\mcc\qfe1\reach\shared\engine\source\omaha\cache\cache_file_builder_stream.cpp
+tool_fast.exe	tag_subsystem	.rdata	ascii	0x1725280	0x1726280	c:\mcc\qfe1\reach\shared\engine\source\omaha\cache\cache_file_xor_codec.cpp
+tool_fast.exe	tag_subsystem	.rdata	ascii	0x1725420	0x1726420	c:\mcc\qfe1\reach\shared\engine\source\omaha\cache\cache_file_eslib_codec.cpp
+tool_fast.exe	tag_subsystem	.rdata	ascii	0x1735660	0x1736660	c:\mcc\qfe1\reach\shared\engine\source\omaha\scenario\scenario_map_variant_blf.cpp
+tool_fast.exe	tag_subsystem	.rdata	ascii	0x17367b0	0x17377b0	c:\mcc\qfe1\reach\shared\engine\source\omaha\cache\cache_file_bulk_reader.cpp
+tool_fast.exe	tag_subsystem	.rdata	ascii	0x173c570	0x173d570	c:\mcc\qfe1\reach\shared\engine\source\omaha\tag_files\tag_dependency_index.cpp
+tool_fast.exe	tag_subsystem	.rdata	ascii	0x173ca10	0x173da10	c:\mcc\qfe1\reach\shared\engine\source\omaha\tag_files\tag_file_load_predictor_windows.cpp
+tool_fast.exe	tag_subsystem	.rdata	ascii	0x173cb40	0x173db40	c:\mcc\qfe1\reach\shared\engine\source\omaha\tag_files\tag_file_group_instance_cache.cpp
+tool_fast.exe	tag_subsystem	.rdata	ascii	0x173da90	0x173ea90	c:\mcc\qfe1\reach\shared\engine\source\omaha\tag_files\tag_file_backend_resource_manager.cpp
+tool_fast.exe	tag_subsystem	.rdata	ascii	0x173f830	0x1740830	c:\mcc\qfe1\reach\shared\engine\source\omaha\cache\cache_file_builder_resource_layout_optimizer.cpp
+tool_fast.exe	tag_subsystem	.rdata	ascii	0x173fbe0	0x1740be0	c:\mcc\qfe1\reach\shared\engine\source\omaha\cache\cache_file_builder_layout_optimizer.cpp
+tool_fast.exe	tag_subsystem	.rdata	ascii	0x1741cc0	0x1742cc0	c:\mcc\qfe1\reach\shared\engine\source\omaha\cache\cache_file_builder_budgeting.cpp
+tool_fast.exe	tag_subsystem	.rdata	ascii	0x1742650	0x1743650	c:\mcc\qfe1\reach\shared\engine\source\omaha\cache\cache_file_builder_tag_resource_redirectors.cpp
+tool_fast.exe	tag_subsystem	.rdata	ascii	0x17428f0	0x17438f0	c:\mcc\qfe1\reach\shared\engine\source\omaha\cache\cache_file_builder_map_usage_key.cpp
+tool_fast.exe	tool_command	.rdata	ascii	0x1760680	0x1761680	ai_verify_tags
+tool_fast.exe	tool_command	.rdata	ascii	0x17755d8	0x17765d8	net_build_map_variant
+tool_fast.exe	tag_subsystem	.rdata	ascii	0x17a1950	0x17a2950	c:\mcc\qfe1\reach\shared\engine\source\omaha\cache\cache_file_codec_transforms.cpp
+tool_fast.exe	tag_subsystem	.rdata	ascii	0x17a19c0	0x17a29c0	c:\mcc\qfe1\reach\shared\engine\source\omaha\cache\cache_file_codec_transforms.h
+tool_fast.exe	tag_subsystem	.rdata	ascii	0x17a2120	0x17a3120	c:\mcc\qfe1\reach\shared\engine\source\omaha\cache\cache_file_codec_helpers.cpp
+tool_fast.exe	tag_subsystem	.rdata	ascii	0x17a3540	0x17a4540	c:\mcc\qfe1\reach\shared\engine\source\omaha\scenario\scenario_map_variant.h
+tool_fast.exe	tag_subsystem	.rdata	ascii	0x17b7d10	0x17b8d10	c:\mcc\qfe1\reach\shared\engine\source\omaha\scenario\scenario_zone_resource_attachment.cpp
+tool_fast.exe	tag_subsystem	.rdata	ascii	0x17b7f00	0x17b8f00	c:\mcc\qfe1\reach\shared\engine\source\omaha\scenario\scenario_zone_set_multi_bsp.cpp
+tool_fast.exe	tag_subsystem	.rdata	ascii	0x17c3aa0	0x17c4aa0	c:\mcc\qfe1\reach\shared\engine\source\omaha\cache\cache_file_builder_output_persist_streams.cpp
+tool_fast.exe	tag_subsystem	.rdata	ascii	0x17c82e0	0x17c92e0	c:\mcc\qfe1\reach\shared\engine\source\omaha\cache\cache_file_codec_work.cpp
+tool_fast.exe	tag_subsystem	.rdata	ascii	0x17c8c00	0x17c9c00	c:\mcc\qfe1\reach\shared\engine\source\omaha\cache\cache_file_uncompressed_codec.cpp
+tool_fast.exe	tag_subsystem	.rdata	ascii	0x17c9010	0x17ca010	c:\mcc\qfe1\reach\shared\engine\source\omaha\cache\cache_file_io_failure.cpp
+tool_fast.exe	tag_subsystem	.rdata	ascii	0x17c9150	0x17ca150	c:\mcc\qfe1\reach\shared\engine\source\omaha\cache\cache_file_tag_resource_checksum.cpp
+tool_fast.exe	tag_subsystem	.rdata	ascii	0x17c9e50	0x17cae50	c:\mcc\qfe1\reach\shared\engine\source\omaha\scenario\scenario_map_variant_action.cpp
+tool_fast.exe	assertion_text	.rdata	ascii	0x19879e8	0x19889e8	### ASSERTION FAILED: at %s,#%d
+tool_fast.exe	assertion_text	.rdata	ascii	0x1987a0f	0x1988a0f	### ASSERTION FAILED:  at %s,#%d

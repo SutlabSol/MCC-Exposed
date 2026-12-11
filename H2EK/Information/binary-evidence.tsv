@@ -1,0 +1,272 @@
+executable	category	section	encoding	file_offset	rva	value
+guerilla.exe	runtime_command	.rdata	ascii	0x7d0a48	0x7d1c48	-tags_dir
+guerilla.exe	runtime_command	.rdata	ascii	0x7d0a54	0x7d1c54	-data_dir
+guerilla.exe	tool_command	.rdata	ascii	0x7e9df4	0x7eaff4	bulk-import-model-folder
+guerilla.exe	tool_link	.rdata	ascii	0x7e9f38	0x7eb138	tool.exe
+guerilla.exe	tool_link	.rdata	ascii	0x7e9f44	0x7eb144	tool_fast.exe
+guerilla.exe	runtime_command	.rdata	ascii	0x7ecc68	0x7ede68	map_name
+guerilla.exe	assertion_text	.rdata	ascii	0x7ee6a8	0x7ef8a8	### ASSERTION FAILED:
+guerilla.exe	assertion_text	.rdata	ascii	0x7eeb08	0x7efd08	ASSERTION FAILED
+guerilla.exe	tag_subsystem	.rdata	ascii	0x7efb00	0x7f0d00	c:\mcc\release\h2\prjh2a2\original\source\tag_files\tag_files.cpp
+guerilla.exe	tag_subsystem	.rdata	ascii	0x7ff260	0x800460	c:\mcc\release\h2\prjh2a2\original\source\tag_files\tag_groups.cpp
+guerilla.exe	tag_subsystem	.rdata	ascii	0x812228	0x813428	c:\mcc\release\h2\prjh2a2\original\source\cache\cache_file_builder.cpp
+guerilla.exe	tag_subsystem	.rdata	ascii	0x8145b0	0x8157b0	c:\mcc\release\h2\prjh2a2\original\source\tag_files\tag_file_index.cpp
+guerilla.exe	tag_subsystem	.rdata	ascii	0x814910	0x815b10	c:\mcc\release\h2\prjh2a2\original\source\scenario\scenario.cpp
+guerilla.exe	tag_subsystem	.rdata	ascii	0x820d18	0x821f18	c:\mcc\release\h2\prjh2a2\original\source\cache\cache_files_windows.cpp
+guerilla.exe	runtime_command	.rdata	ascii	0x825d74	0x826f74	game_variant
+guerilla.exe	tag_subsystem	.rdata	ascii	0x8412b0	0x8424b0	c:\mcc\release\h2\prjh2a2\original\source\scenario\scenario_definitions.cpp
+guerilla.exe	tag_subsystem	.rdata	ascii	0x84b608	0x84c808	c:\mcc\release\h2\prjh2a2\original\source\scenario\scenario_resource_definitions.cpp
+guerilla.exe	tag_subsystem	.rdata	ascii	0x8592a0	0x85a4a0	c:\mcc\release\h2\prjh2a2\original\source\scenario\scenario_interpolators.cpp
+guerilla.exe	tag_subsystem	.rdata	ascii	0x8593f8	0x85a5f8	c:\mcc\release\h2\prjh2a2\original\source\scenario\scenario_kill_trigger_volumes.cpp
+guerilla.exe	tag_subsystem	.rdata	ascii	0x85da30	0x85ec30	c:\mcc\release\h2\prjh2a2\original\source\scenario\scenario_fog.cpp
+guerilla.exe	tag_subsystem	.rdata	ascii	0x86a230	0x86b430	c:\mcc\release\h2\prjh2a2\original\source\scenario\scenario_load_parameters.cpp
+guerilla.exe	tag_subsystem	.rdata	ascii	0x86b6b8	0x86c8b8	c:\mcc\release\h2\prjh2a2\original\source\cache\cache_files.cpp
+guerilla.exe	tag_subsystem	.rdata	ascii	0x86b9f8	0x86cbf8	c:\mcc\release\h2\prjh2a2\original\source\cache\cache_file_resource_database.cpp
+guerilla.exe	tag_subsystem	.rdata	ascii	0x86ba4c	0x86cc4c	cache_file_resource_database.cpp
+guerilla.exe	tag_subsystem	.rdata	ascii	0x87a1f0	0x87b3f0	c:\mcc\release\h2\prjh2a2\original\source\cache\cache_file_compress_windows.cpp
+guerilla.exe	tag_subsystem	.rdata	ascii	0x885950	0x886b50	c:\mcc\release\h2\prjh2a2\original\source\scenario\scenario_object_definitions.cpp
+guerilla.exe	tool_command	.rdata	ascii	0x897a0c	0x898c0c	ai_verify_tags
+guerilla.exe	runtime_command	.rdata	ascii	0x89b5ec	0x89c7ec	game_start
+guerilla.exe	assertion_text	.rdata	ascii	0xa01b48	0xa02d48	assertion failed: ctx->cipher->block_size == 1 || ctx->cipher->block_size == 8 || ctx->cipher->block_size == 16
+guerilla.exe	assertion_text	.rdata	ascii	0xa01bb8	0xa02db8	assertion failed: EVP_CIPHER_CTX_iv_length(ctx) <= (int)sizeof(ctx->iv)
+guerilla.exe	assertion_text	.rdata	ascii	0xa01c00	0xa02e00	assertion failed: bl <= (int)sizeof(ctx->buf)
+guerilla.exe	assertion_text	.rdata	ascii	0xa01c30	0xa02e30	assertion failed: b <= sizeof(ctx->buf)
+guerilla.exe	assertion_text	.rdata	ascii	0xa01c58	0xa02e58	assertion failed: b <= sizeof(ctx->final)
+guerilla.exe	assertion_text	.rdata	ascii	0xa02468	0xa03668	assertion failed: l <= sizeof(c->iv)
+guerilla.exe	assertion_text	.rdata	ascii	0xa02490	0xa03690	assertion failed: j <= sizeof(c->iv)
+guerilla.exe	assertion_text	.rdata	ascii	0xa240d8	0xa252d8	assertion failed: ctx->digest->md_size <= EVP_MAX_MD_SIZE
+guerilla.exe	assertion_text	.rdata	ascii	0xa24570	0xa25770	assertion failed: keylen <= sizeof(key)
+guerilla.exe	assertion_text	.rdata	ascii	0xa2f5f0	0xa307f0	assertion failed: EVP_CIPHER_key_length(cipher) <= (int)sizeof(md_tmp)
+guerilla.exe	assertion_text	.rdata	ascii	0xa2f638	0xa30838	assertion failed: EVP_CIPHER_iv_length(cipher) <= 16
+guerilla.exe	assertion_text	.rdata	ascii	0xa300ac	0xa312ac	assertion failed: l <= sizeof(iv)
+guerilla.exe	assertion_text	.rdata	ascii	0xa536b8	0xa548b8	assertion failed: nkey <= EVP_MAX_KEY_LENGTH
+guerilla.exe	assertion_text	.rdata	ascii	0xa536e8	0xa548e8	assertion failed: niv <= EVP_MAX_IV_LENGTH
+guerilla.exe	assertion_text	.rdata	ascii	0xa538bc	0xa54abc	assertion failed: ctx->length <= (int)sizeof(ctx->enc_data)
+guerilla.exe	assertion_text	.rdata	ascii	0xa539d8	0xa54bd8	assertion failed: ctx->buf_len >= ctx->buf_off
+guerilla.exe	assertion_text	.rdata	ascii	0xa53a08	0xa54c08	assertion failed: ctx->buf_off + i < (int)sizeof(ctx->buf)
+guerilla.exe	assertion_text	.rdata	ascii	0xa53a44	0xa54c44	assertion failed: ctx->buf_off < (int)sizeof(ctx->buf)
+guerilla.exe	assertion_text	.rdata	ascii	0xa53a7c	0xa54c7c	assertion failed: ctx->buf_len <= (int)sizeof(ctx->buf)
+guerilla.exe	assertion_text	.rdata	ascii	0xa53ab4	0xa54cb4	assertion failed: i <= n
+guerilla.exe	assertion_text	.rdata	ascii	0xa53ad0	0xa54cd0	assertion failed: ctx->buf_off <= (int)sizeof(ctx->buf)
+guerilla.exe	assertion_text	.rdata	ascii	0xa53b08	0xa54d08	assertion failed: ctx->tmp_len <= 3
+guerilla.exe	tool_link	.rsrc	utf16le	0xb55534	0x19eb134	Guerilla.exe
+halo2_tag_test.exe	runtime_command	.rdata	ascii	0x7a64c0	0x7a70c0	-tags_dir
+halo2_tag_test.exe	runtime_command	.rdata	ascii	0x7a64cc	0x7a70cc	-data_dir
+halo2_tag_test.exe	runtime_command	.rdata	ascii	0x7a74d0	0x7a80d0	map_name
+halo2_tag_test.exe	tag_subsystem	.rdata	ascii	0x7a8a98	0x7a9698	c:\mcc\release\h2\prjh2a2\original\source\scenario\scenario.cpp
+halo2_tag_test.exe	assertion_text	.rdata	ascii	0x7a96ac	0x7aa2ac	### ASSERTION FAILED:
+halo2_tag_test.exe	assertion_text	.rdata	ascii	0x7a9ba8	0x7aa7a8	ASSERTION FAILED
+halo2_tag_test.exe	tag_subsystem	.rdata	ascii	0x7ac038	0x7acc38	c:\mcc\release\h2\prjh2a2\original\source\tag_files\tag_files.cpp
+halo2_tag_test.exe	tag_subsystem	.rdata	ascii	0x7c3f88	0x7c4b88	c:\mcc\release\h2\prjh2a2\original\source\tag_files\tag_groups.cpp
+halo2_tag_test.exe	tag_subsystem	.rdata	ascii	0x7cdd10	0x7ce910	c:\mcc\release\h2\prjh2a2\original\source\cache\cache_files_windows.cpp
+halo2_tag_test.exe	runtime_command	.rdata	ascii	0x7d3d74	0x7d4974	game_variant
+halo2_tag_test.exe	tag_subsystem	.rdata	ascii	0x7d9dd0	0x7da9d0	c:\mcc\release\h2\prjh2a2\original\source\scenario\scenario_resource_definitions.cpp
+halo2_tag_test.exe	tag_subsystem	.rdata	ascii	0x7da738	0x7db338	c:\mcc\release\h2\prjh2a2\original\source\scenario\scenario_load_parameters.cpp
+halo2_tag_test.exe	tag_subsystem	.rdata	ascii	0x84fb70	0x850770	c:\mcc\release\h2\prjh2a2\original\source\scenario\scenario_definitions.cpp
+halo2_tag_test.exe	tag_subsystem	.rdata	ascii	0x8638a0	0x8644a0	c:\mcc\release\h2\prjh2a2\original\source\cache\cache_files.cpp
+halo2_tag_test.exe	tag_subsystem	.rdata	ascii	0x8660e8	0x866ce8	c:\mcc\release\h2\prjh2a2\original\source\scenario\scenario_interpolators.cpp
+halo2_tag_test.exe	tag_subsystem	.rdata	ascii	0x866240	0x866e40	c:\mcc\release\h2\prjh2a2\original\source\scenario\scenario_kill_trigger_volumes.cpp
+halo2_tag_test.exe	tag_subsystem	.rdata	ascii	0x8667d8	0x8673d8	c:\mcc\release\h2\prjh2a2\original\source\scenario\scenario_fog.cpp
+halo2_tag_test.exe	tag_subsystem	.rdata	ascii	0x86bd28	0x86c928	c:\mcc\release\h2\prjh2a2\original\source\cache\cache_file_compress_windows.cpp
+halo2_tag_test.exe	tag_subsystem	.rdata	ascii	0x86c400	0x86d000	c:\mcc\release\h2\prjh2a2\original\source\cache\cache_file_builder.cpp
+halo2_tag_test.exe	tag_subsystem	.rdata	ascii	0x877c78	0x878878	c:\mcc\release\h2\prjh2a2\original\source\scenario\scenario_object_definitions.cpp
+halo2_tag_test.exe	tag_subsystem	.rdata	ascii	0x880c38	0x881838	c:\mcc\release\h2\prjh2a2\original\source\tag_files\tag_files_sync_pc.cpp
+halo2_tag_test.exe	tool_command	.rdata	ascii	0x8927d4	0x8933d4	ai_verify_tags
+halo2_tag_test.exe	runtime_command	.rdata	ascii	0x8963bc	0x896fbc	game_start
+halo2_tag_test.exe	tag_subsystem	.rdata	ascii	0x8b1760	0x8b2360	c:\mcc\release\h2\prjh2a2\original\source\cache\cache_file_resource_database.cpp
+halo2_tag_test.exe	tag_subsystem	.rdata	ascii	0x8b17b4	0x8b23b4	cache_file_resource_database.cpp
+halo2_tag_test.exe	assertion_text	.rdata	ascii	0x9c7968	0x9c8568	assertion failed: ctx->cipher->block_size == 1 || ctx->cipher->block_size == 8 || ctx->cipher->block_size == 16
+halo2_tag_test.exe	assertion_text	.rdata	ascii	0x9c79d8	0x9c85d8	assertion failed: EVP_CIPHER_CTX_iv_length(ctx) <= (int)sizeof(ctx->iv)
+halo2_tag_test.exe	assertion_text	.rdata	ascii	0x9c7a20	0x9c8620	assertion failed: bl <= (int)sizeof(ctx->buf)
+halo2_tag_test.exe	assertion_text	.rdata	ascii	0x9c7a50	0x9c8650	assertion failed: b <= sizeof(ctx->buf)
+halo2_tag_test.exe	assertion_text	.rdata	ascii	0x9c7a78	0x9c8678	assertion failed: b <= sizeof(ctx->final)
+halo2_tag_test.exe	assertion_text	.rdata	ascii	0x9c8288	0x9c8e88	assertion failed: l <= sizeof(c->iv)
+halo2_tag_test.exe	assertion_text	.rdata	ascii	0x9c82b0	0x9c8eb0	assertion failed: j <= sizeof(c->iv)
+halo2_tag_test.exe	assertion_text	.rdata	ascii	0x9e9f20	0x9eab20	assertion failed: ctx->digest->md_size <= EVP_MAX_MD_SIZE
+halo2_tag_test.exe	assertion_text	.rdata	ascii	0x9ea3b0	0x9eafb0	assertion failed: keylen <= sizeof(key)
+halo2_tag_test.exe	assertion_text	.rdata	ascii	0x9f5438	0x9f6038	assertion failed: EVP_CIPHER_key_length(cipher) <= (int)sizeof(md_tmp)
+halo2_tag_test.exe	assertion_text	.rdata	ascii	0x9f5480	0x9f6080	assertion failed: EVP_CIPHER_iv_length(cipher) <= 16
+halo2_tag_test.exe	assertion_text	.rdata	ascii	0x9f5eec	0x9f6aec	assertion failed: l <= sizeof(iv)
+halo2_tag_test.exe	assertion_text	.rdata	ascii	0xa19518	0xa1a118	assertion failed: nkey <= EVP_MAX_KEY_LENGTH
+halo2_tag_test.exe	assertion_text	.rdata	ascii	0xa19548	0xa1a148	assertion failed: niv <= EVP_MAX_IV_LENGTH
+halo2_tag_test.exe	assertion_text	.rdata	ascii	0xa1971c	0xa1a31c	assertion failed: ctx->length <= (int)sizeof(ctx->enc_data)
+halo2_tag_test.exe	assertion_text	.rdata	ascii	0xa19838	0xa1a438	assertion failed: ctx->buf_len >= ctx->buf_off
+halo2_tag_test.exe	assertion_text	.rdata	ascii	0xa19868	0xa1a468	assertion failed: ctx->buf_off + i < (int)sizeof(ctx->buf)
+halo2_tag_test.exe	assertion_text	.rdata	ascii	0xa198a4	0xa1a4a4	assertion failed: ctx->buf_off < (int)sizeof(ctx->buf)
+halo2_tag_test.exe	assertion_text	.rdata	ascii	0xa198dc	0xa1a4dc	assertion failed: ctx->buf_len <= (int)sizeof(ctx->buf)
+halo2_tag_test.exe	assertion_text	.rdata	ascii	0xa19914	0xa1a514	assertion failed: i <= n
+halo2_tag_test.exe	assertion_text	.rdata	ascii	0xa19930	0xa1a530	assertion failed: ctx->buf_off <= (int)sizeof(ctx->buf)
+halo2_tag_test.exe	assertion_text	.rdata	ascii	0xa19968	0xa1a568	assertion failed: ctx->tmp_len <= 3
+sapien.exe	tag_subsystem	.rdata	ascii	0x845a78	0x847078	c:\mcc\release\h2\prjh2a2\original\source\sapien\scenario_type_list_dlg.h
+sapien.exe	tag_subsystem	.rdata	ascii	0x8497c0	0x84adc0	c:\mcc\release\h2\prjh2a2\original\source\sapien\scenario_object_placement_picker.cpp
+sapien.exe	runtime_command	.rdata	ascii	0x84c480	0x84da80	-tags_dir
+sapien.exe	runtime_command	.rdata	ascii	0x84c48c	0x84da8c	-data_dir
+sapien.exe	tag_subsystem	.rdata	ascii	0x84d7d0	0x84edd0	c:\mcc\release\h2\prjh2a2\original\source\sapien\scenario_object_node_information_factory.cpp
+sapien.exe	tag_subsystem	.rdata	ascii	0x84e3f8	0x84f9f8	c:\mcc\release\h2\prjh2a2\original\source\sapien\scenario_block_field_extractor.cpp
+sapien.exe	tag_subsystem	.rdata	ascii	0x84e830	0x84fe30	c:\mcc\release\h2\prjh2a2\original\source\sapien\scenario_object_collection.cpp
+sapien.exe	tag_subsystem	.rdata	ascii	0x84fd38	0x851338	c:\mcc\release\h2\prjh2a2\original\source\sapien\scenario_object_node_helper.cpp
+sapien.exe	runtime_command	.rdata	ascii	0x852120	0x853720	map_name
+sapien.exe	assertion_text	.rdata	ascii	0x874da0	0x8763a0	### ASSERTION FAILED:
+sapien.exe	assertion_text	.rdata	ascii	0x875298	0x876898	ASSERTION FAILED
+sapien.exe	tag_subsystem	.rdata	ascii	0x875370	0x876970	c:\mcc\release\h2\prjh2a2\original\source\tag_files\tag_files.cpp
+sapien.exe	tag_subsystem	.rdata	ascii	0x8847f0	0x885df0	c:\mcc\release\h2\prjh2a2\original\source\tag_files\tag_groups.cpp
+sapien.exe	tag_subsystem	.rdata	ascii	0x887528	0x888b28	c:\mcc\release\h2\prjh2a2\original\source\scenario\scenario_definitions.cpp
+sapien.exe	tag_subsystem	.rdata	ascii	0x897700	0x898d00	c:\mcc\release\h2\prjh2a2\original\source\scenario\scenario.cpp
+sapien.exe	tag_subsystem	.rdata	ascii	0x898260	0x899860	c:\mcc\release\h2\prjh2a2\original\source\scenario\scenario_object_definitions.cpp
+sapien.exe	tag_subsystem	.rdata	ascii	0x8a8188	0x8a9788	c:\mcc\release\h2\prjh2a2\original\source\scenario\scenario_resource_definitions.cpp
+sapien.exe	tag_subsystem	.rdata	ascii	0x8b78e0	0x8b8ee0	c:\mcc\release\h2\prjh2a2\original\source\cache\cache_files_windows.cpp
+sapien.exe	runtime_command	.rdata	ascii	0x8bd624	0x8bec24	game_variant
+sapien.exe	tag_subsystem	.rdata	ascii	0x8c24f8	0x8c3af8	c:\mcc\release\h2\prjh2a2\original\source\scenario\scenario_fog.cpp
+sapien.exe	tag_subsystem	.rdata	ascii	0x93d8b0	0x93eeb0	c:\mcc\release\h2\prjh2a2\original\source\scenario\scenario_load_parameters.cpp
+sapien.exe	tool_command	.rdata	ascii	0x94a47c	0x94ba7c	ai_verify_tags
+sapien.exe	runtime_command	.rdata	ascii	0x94e054	0x94f654	game_start
+sapien.exe	tag_subsystem	.rdata	ascii	0x9681c0	0x9697c0	c:\mcc\release\h2\prjh2a2\original\source\scenario\scenario_interpolators.cpp
+sapien.exe	tag_subsystem	.rdata	ascii	0x968318	0x969918	c:\mcc\release\h2\prjh2a2\original\source\scenario\scenario_kill_trigger_volumes.cpp
+sapien.exe	tag_subsystem	.rdata	ascii	0x96c828	0x96de28	c:\mcc\release\h2\prjh2a2\original\source\cache\cache_files.cpp
+sapien.exe	tag_subsystem	.rdata	ascii	0x96d3e8	0x96e9e8	c:\mcc\release\h2\prjh2a2\original\source\cache\cache_file_compress_windows.cpp
+sapien.exe	tag_subsystem	.rdata	ascii	0x96da78	0x96f078	c:\mcc\release\h2\prjh2a2\original\source\cache\cache_file_builder.cpp
+sapien.exe	tag_subsystem	.rdata	ascii	0x97cb98	0x97e198	c:\mcc\release\h2\prjh2a2\original\source\tag_files\tag_files_sync_pc.cpp
+sapien.exe	tag_subsystem	.rdata	ascii	0x97f2f8	0x9808f8	c:\mcc\release\h2\prjh2a2\original\source\cache\cache_file_resource_database.cpp
+sapien.exe	tag_subsystem	.rdata	ascii	0x97f34c	0x98094c	cache_file_resource_database.cpp
+sapien.exe	assertion_text	.rdata	ascii	0xa73518	0xa74b18	assertion failed: ctx->cipher->block_size == 1 || ctx->cipher->block_size == 8 || ctx->cipher->block_size == 16
+sapien.exe	assertion_text	.rdata	ascii	0xa73588	0xa74b88	assertion failed: EVP_CIPHER_CTX_iv_length(ctx) <= (int)sizeof(ctx->iv)
+sapien.exe	assertion_text	.rdata	ascii	0xa735d0	0xa74bd0	assertion failed: bl <= (int)sizeof(ctx->buf)
+sapien.exe	assertion_text	.rdata	ascii	0xa73600	0xa74c00	assertion failed: b <= sizeof(ctx->buf)
+sapien.exe	assertion_text	.rdata	ascii	0xa73628	0xa74c28	assertion failed: b <= sizeof(ctx->final)
+sapien.exe	assertion_text	.rdata	ascii	0xa73e38	0xa75438	assertion failed: l <= sizeof(c->iv)
+sapien.exe	assertion_text	.rdata	ascii	0xa73e60	0xa75460	assertion failed: j <= sizeof(c->iv)
+sapien.exe	assertion_text	.rdata	ascii	0xa95ab8	0xa970b8	assertion failed: ctx->digest->md_size <= EVP_MAX_MD_SIZE
+sapien.exe	assertion_text	.rdata	ascii	0xa95f50	0xa97550	assertion failed: keylen <= sizeof(key)
+sapien.exe	assertion_text	.rdata	ascii	0xaa0fd0	0xaa25d0	assertion failed: EVP_CIPHER_key_length(cipher) <= (int)sizeof(md_tmp)
+sapien.exe	assertion_text	.rdata	ascii	0xaa1018	0xaa2618	assertion failed: EVP_CIPHER_iv_length(cipher) <= 16
+sapien.exe	assertion_text	.rdata	ascii	0xaa1a8c	0xaa308c	assertion failed: l <= sizeof(iv)
+sapien.exe	assertion_text	.rdata	ascii	0xac5098	0xac6698	assertion failed: nkey <= EVP_MAX_KEY_LENGTH
+sapien.exe	assertion_text	.rdata	ascii	0xac50c8	0xac66c8	assertion failed: niv <= EVP_MAX_IV_LENGTH
+sapien.exe	assertion_text	.rdata	ascii	0xac529c	0xac689c	assertion failed: ctx->length <= (int)sizeof(ctx->enc_data)
+sapien.exe	assertion_text	.rdata	ascii	0xac53b8	0xac69b8	assertion failed: ctx->buf_len >= ctx->buf_off
+sapien.exe	assertion_text	.rdata	ascii	0xac53e8	0xac69e8	assertion failed: ctx->buf_off + i < (int)sizeof(ctx->buf)
+sapien.exe	assertion_text	.rdata	ascii	0xac5424	0xac6a24	assertion failed: ctx->buf_off < (int)sizeof(ctx->buf)
+sapien.exe	assertion_text	.rdata	ascii	0xac545c	0xac6a5c	assertion failed: ctx->buf_len <= (int)sizeof(ctx->buf)
+sapien.exe	assertion_text	.rdata	ascii	0xac5494	0xac6a94	assertion failed: i <= n
+sapien.exe	assertion_text	.rdata	ascii	0xac54b0	0xac6ab0	assertion failed: ctx->buf_off <= (int)sizeof(ctx->buf)
+sapien.exe	assertion_text	.rdata	ascii	0xac54e8	0xac6ae8	assertion failed: ctx->tmp_len <= 3
+sapien.exe	tool_link	.rsrc	utf16le	0xbc7960	0x1a68d60	sapien.exe
+tool.exe	tag_subsystem	.rdata	ascii	0x8ebb90	0x8ec990	c:\mcc\release\h2\prjh2a2\original\source\tool\scenario_analyzer.cpp
+tool.exe	runtime_command	.rdata	ascii	0x91e080	0x91ee80	map_name
+tool.exe	assertion_text	.rdata	ascii	0x94e188	0x94ef88	### ASSERTION FAILED:
+tool.exe	assertion_text	.rdata	ascii	0x94e6a0	0x94f4a0	ASSERTION FAILED
+tool.exe	tag_subsystem	.rdata	ascii	0x95df20	0x95ed20	c:\mcc\release\h2\prjh2a2\original\source\tag_files\tag_groups.cpp
+tool.exe	tag_subsystem	.rdata	ascii	0x966610	0x967410	c:\mcc\release\h2\prjh2a2\original\source\tag_files\tag_file_index.cpp
+tool.exe	tag_subsystem	.rdata	ascii	0x9677d0	0x9685d0	c:\mcc\release\h2\prjh2a2\original\source\tag_files\tag_files.cpp
+tool.exe	tag_subsystem	.rdata	ascii	0x98f948	0x990748	c:\mcc\release\h2\prjh2a2\original\source\scenario\scenario_definitions.cpp
+tool.exe	tag_subsystem	.rdata	ascii	0x999bd0	0x99a9d0	c:\mcc\release\h2\prjh2a2\original\source\scenario\scenario_resource_definitions.cpp
+tool.exe	tag_subsystem	.rdata	ascii	0x99fd28	0x9a0b28	c:\mcc\release\h2\prjh2a2\original\source\scenario\scenario.cpp
+tool.exe	tag_subsystem	.rdata	ascii	0x9a28c0	0x9a36c0	c:\mcc\release\h2\prjh2a2\original\source\cache\cache_file_builder.cpp
+tool.exe	runtime_command	.rdata	ascii	0x9a2e48	0x9a3c48	scenario_load
+tool.exe	tool_command	.rdata	ascii	0x9a2ed4	0x9a3cd4	build_cache_file_process_all_structure_bsps
+tool.exe	tool_command	.rdata	ascii	0x9a2f84	0x9a3d84	build_cache_file_cull_tags
+tool.exe	tool_command	.rdata	ascii	0x9a3058	0x9a3e58	build_cache_file_strip_debug_geometry
+tool.exe	tool_command	.rdata	ascii	0x9a30a4	0x9a3ea4	build_cache_file_prepare_sound_gestalt
+tool.exe	tool_command	.rdata	ascii	0x9a30cc	0x9a3ecc	build_cache_file_begin_sharing
+tool.exe	tool_command	.rdata	ascii	0x9a30ec	0x9a3eec	build_cache_file_begin
+tool.exe	tool_command	.rdata	ascii	0x9a3104	0x9a3f04	build_cache_file_add_tags
+tool.exe	tool_command	.rdata	ascii	0x9a3144	0x9a3f44	build_cache_file_prepare_localized_resources
+tool.exe	tool_command	.rdata	ascii	0x9a3174	0x9a3f74	build_cache_file_add_sound_samples
+tool.exe	tool_command	.rdata	ascii	0x9a3198	0x9a3f98	build_cache_file_sound_gestalt
+tool.exe	tool_command	.rdata	ascii	0x9a31d4	0x9a3fd4	build_cache_file_mark_sampling_bitmaps
+tool.exe	tool_command	.rdata	ascii	0x9a31fc	0x9a3ffc	build_cache_file_add_geometry_blocks
+tool.exe	tool_command	.rdata	ascii	0x9a3224	0x9a4024	build_cache_file_add_animation_blocks
+tool.exe	tool_command	.rdata	ascii	0x9a324c	0x9a404c	build_cache_file_add_structure_bsps
+tool.exe	tool_command	.rdata	ascii	0x9a3270	0x9a4070	build_cache_file_add_string_ids
+tool.exe	tool_command	.rdata	ascii	0x9a3290	0x9a4090	build_cache_file_add_debug_tag_names
+tool.exe	tool_command	.rdata	ascii	0x9a32cc	0x9a40cc	build_cache_file_add_bitmap_pixels
+tool.exe	tool_command	.rdata	ascii	0x9a32f0	0x9a40f0	build_cache_file_add_shared_tag_dependency_graph
+tool.exe	tool_command	.rdata	ascii	0x9a3364	0x9a4164	build_cache_file_end_sharing
+tool.exe	tool_command	.rdata	ascii	0x9a3384	0x9a4184	build_cache_file_write_header_and_compress
+tool.exe	tag_subsystem	.rdata	ascii	0x9beee0	0x9bfce0	c:\mcc\release\h2\prjh2a2\original\source\cache\cache_files_windows.cpp
+tool.exe	runtime_command	.rdata	ascii	0x9c283c	0x9c363c	game_variant
+tool.exe	tag_subsystem	.rdata	ascii	0x9c4bf8	0x9c59f8	c:\mcc\release\h2\prjh2a2\original\source\scenario\scenario_fog.cpp
+tool.exe	tag_subsystem	.rdata	ascii	0x9c6940	0x9c7740	c:\mcc\release\h2\prjh2a2\original\source\scenario\scenario_object_definitions.cpp
+tool.exe	tag_subsystem	.rdata	ascii	0xa1d380	0xa1e180	c:\mcc\release\h2\prjh2a2\original\source\scenario\scenario_load_parameters.cpp
+tool.exe	tag_subsystem	.rdata	ascii	0xa233b0	0xa241b0	c:\mcc\release\h2\prjh2a2\original\source\scenario\scenario_interpolators.cpp
+tool.exe	tag_subsystem	.rdata	ascii	0xa23508	0xa24308	c:\mcc\release\h2\prjh2a2\original\source\scenario\scenario_kill_trigger_volumes.cpp
+tool.exe	tag_subsystem	.rdata	ascii	0xa25798	0xa26598	c:\mcc\release\h2\prjh2a2\original\source\cache\cache_files.cpp
+tool.exe	tag_subsystem	.rdata	ascii	0xa25b90	0xa26990	c:\mcc\release\h2\prjh2a2\original\source\cache\cache_file_resource_database.cpp
+tool.exe	tag_subsystem	.rdata	ascii	0xa25be4	0xa269e4	cache_file_resource_database.cpp
+tool.exe	tool_command	.rdata	ascii	0xa34514	0xa35314	ai_verify_tags
+tool.exe	runtime_command	.rdata	ascii	0xa380ec	0xa38eec	game_start
+tool.exe	tag_subsystem	.rdata	ascii	0xa52008	0xa52e08	c:\mcc\release\h2\prjh2a2\original\source\cache\cache_file_compress_windows.cpp
+tool.exe	assertion_text	.rdata	ascii	0xb3add8	0xb3bbd8	assertion failed: ctx->cipher->block_size == 1 || ctx->cipher->block_size == 8 || ctx->cipher->block_size == 16
+tool.exe	assertion_text	.rdata	ascii	0xb3ae48	0xb3bc48	assertion failed: EVP_CIPHER_CTX_iv_length(ctx) <= (int)sizeof(ctx->iv)
+tool.exe	assertion_text	.rdata	ascii	0xb3ae90	0xb3bc90	assertion failed: bl <= (int)sizeof(ctx->buf)
+tool.exe	assertion_text	.rdata	ascii	0xb3aec0	0xb3bcc0	assertion failed: b <= sizeof(ctx->buf)
+tool.exe	assertion_text	.rdata	ascii	0xb3aee8	0xb3bce8	assertion failed: b <= sizeof(ctx->final)
+tool.exe	assertion_text	.rdata	ascii	0xb3b6f8	0xb3c4f8	assertion failed: l <= sizeof(c->iv)
+tool.exe	assertion_text	.rdata	ascii	0xb3b720	0xb3c520	assertion failed: j <= sizeof(c->iv)
+tool.exe	assertion_text	.rdata	ascii	0xb5d360	0xb5e160	assertion failed: ctx->digest->md_size <= EVP_MAX_MD_SIZE
+tool.exe	assertion_text	.rdata	ascii	0xb5d7f0	0xb5e5f0	assertion failed: keylen <= sizeof(key)
+tool.exe	assertion_text	.rdata	ascii	0xb68880	0xb69680	assertion failed: EVP_CIPHER_key_length(cipher) <= (int)sizeof(md_tmp)
+tool.exe	assertion_text	.rdata	ascii	0xb688c8	0xb696c8	assertion failed: EVP_CIPHER_iv_length(cipher) <= 16
+tool.exe	assertion_text	.rdata	ascii	0xb6933c	0xb6a13c	assertion failed: l <= sizeof(iv)
+tool.exe	assertion_text	.rdata	ascii	0xb8c920	0xb8d720	assertion failed: nkey <= EVP_MAX_KEY_LENGTH
+tool.exe	assertion_text	.rdata	ascii	0xb8c950	0xb8d750	assertion failed: niv <= EVP_MAX_IV_LENGTH
+tool.exe	assertion_text	.rdata	ascii	0xb8cb24	0xb8d924	assertion failed: ctx->length <= (int)sizeof(ctx->enc_data)
+tool.exe	assertion_text	.rdata	ascii	0xb8cc40	0xb8da40	assertion failed: ctx->buf_len >= ctx->buf_off
+tool.exe	assertion_text	.rdata	ascii	0xb8cc70	0xb8da70	assertion failed: ctx->buf_off + i < (int)sizeof(ctx->buf)
+tool.exe	assertion_text	.rdata	ascii	0xb8ccac	0xb8daac	assertion failed: ctx->buf_off < (int)sizeof(ctx->buf)
+tool.exe	assertion_text	.rdata	ascii	0xb8cce4	0xb8dae4	assertion failed: ctx->buf_len <= (int)sizeof(ctx->buf)
+tool.exe	assertion_text	.rdata	ascii	0xb8cd1c	0xb8db1c	assertion failed: i <= n
+tool.exe	assertion_text	.rdata	ascii	0xb8cd38	0xb8db38	assertion failed: ctx->buf_off <= (int)sizeof(ctx->buf)
+tool.exe	assertion_text	.rdata	ascii	0xb8cd70	0xb8db70	assertion failed: ctx->tmp_len <= 3
+tool.exe	runtime_command	.rdata	ascii	0xb93154	0xb93f54	-tags_dir
+tool.exe	runtime_command	.rdata	ascii	0xb93160	0xb93f60	-data_dir
+tool.exe	tool_link	.rsrc	utf16le	0xc63ba4	0x1b4dda4	tool.exe
+tool_fast.exe	assertion_text	.rdata	ascii	0x5b9c08	0x5bb608	assertion failed: ctx->cipher->block_size == 1 || ctx->cipher->block_size == 8 || ctx->cipher->block_size == 16
+tool_fast.exe	assertion_text	.rdata	ascii	0x5b9c78	0x5bb678	assertion failed: EVP_CIPHER_CTX_iv_length(ctx) <= (int)sizeof(ctx->iv)
+tool_fast.exe	assertion_text	.rdata	ascii	0x5b9cc0	0x5bb6c0	assertion failed: bl <= (int)sizeof(ctx->buf)
+tool_fast.exe	assertion_text	.rdata	ascii	0x5b9cf0	0x5bb6f0	assertion failed: b <= sizeof(ctx->buf)
+tool_fast.exe	assertion_text	.rdata	ascii	0x5b9d18	0x5bb718	assertion failed: b <= sizeof(ctx->final)
+tool_fast.exe	assertion_text	.rdata	ascii	0x5ba528	0x5bbf28	assertion failed: l <= sizeof(c->iv)
+tool_fast.exe	assertion_text	.rdata	ascii	0x5ba550	0x5bbf50	assertion failed: j <= sizeof(c->iv)
+tool_fast.exe	assertion_text	.rdata	ascii	0x5dc1d0	0x5ddbd0	assertion failed: ctx->digest->md_size <= EVP_MAX_MD_SIZE
+tool_fast.exe	assertion_text	.rdata	ascii	0x5dc660	0x5de060	assertion failed: keylen <= sizeof(key)
+tool_fast.exe	assertion_text	.rdata	ascii	0x5e7700	0x5e9100	assertion failed: EVP_CIPHER_key_length(cipher) <= (int)sizeof(md_tmp)
+tool_fast.exe	assertion_text	.rdata	ascii	0x5e7748	0x5e9148	assertion failed: EVP_CIPHER_iv_length(cipher) <= 16
+tool_fast.exe	assertion_text	.rdata	ascii	0x5e81bc	0x5e9bbc	assertion failed: l <= sizeof(iv)
+tool_fast.exe	assertion_text	.rdata	ascii	0x60b7c0	0x60d1c0	assertion failed: nkey <= EVP_MAX_KEY_LENGTH
+tool_fast.exe	assertion_text	.rdata	ascii	0x60b7f0	0x60d1f0	assertion failed: niv <= EVP_MAX_IV_LENGTH
+tool_fast.exe	assertion_text	.rdata	ascii	0x60b9c4	0x60d3c4	assertion failed: ctx->length <= (int)sizeof(ctx->enc_data)
+tool_fast.exe	assertion_text	.rdata	ascii	0x60bae0	0x60d4e0	assertion failed: ctx->buf_len >= ctx->buf_off
+tool_fast.exe	assertion_text	.rdata	ascii	0x60bb10	0x60d510	assertion failed: ctx->buf_off + i < (int)sizeof(ctx->buf)
+tool_fast.exe	assertion_text	.rdata	ascii	0x60bb4c	0x60d54c	assertion failed: ctx->buf_off < (int)sizeof(ctx->buf)
+tool_fast.exe	assertion_text	.rdata	ascii	0x60bb84	0x60d584	assertion failed: ctx->buf_len <= (int)sizeof(ctx->buf)
+tool_fast.exe	assertion_text	.rdata	ascii	0x60bbbc	0x60d5bc	assertion failed: i <= n
+tool_fast.exe	assertion_text	.rdata	ascii	0x60bbd8	0x60d5d8	assertion failed: ctx->buf_off <= (int)sizeof(ctx->buf)
+tool_fast.exe	assertion_text	.rdata	ascii	0x60bc10	0x60d610	assertion failed: ctx->tmp_len <= 3
+tool_fast.exe	runtime_command	.rdata	ascii	0x63a068	0x63ba68	-tags_dir
+tool_fast.exe	runtime_command	.rdata	ascii	0x63a084	0x63ba84	-data_dir
+tool_fast.exe	runtime_command	.rdata	ascii	0x694d6c	0x69676c	scenario_load
+tool_fast.exe	tool_command	.rdata	ascii	0x694ed8	0x6968d8	build_cache_file_cull_tags
+tool_fast.exe	tool_command	.rdata	ascii	0x694f2c	0x69692c	build_cache_file_process_all_structure_bsps
+tool_fast.exe	tool_command	.rdata	ascii	0x694fa8	0x6969a8	build_cache_file_strip_debug_geometry
+tool_fast.exe	tool_command	.rdata	ascii	0x694ff4	0x6969f4	build_cache_file_prepare_sound_gestalt
+tool_fast.exe	tool_command	.rdata	ascii	0x6950b0	0x696ab0	build_cache_file_add_sound_samples
+tool_fast.exe	tool_command	.rdata	ascii	0x6950d4	0x696ad4	build_cache_file_sound_gestalt
+tool_fast.exe	tool_command	.rdata	ascii	0x695110	0x696b10	build_cache_file_mark_sampling_bitmaps
+tool_fast.exe	tool_command	.rdata	ascii	0x695138	0x696b38	build_cache_file_begin_sharing
+tool_fast.exe	tool_command	.rdata	ascii	0x695158	0x696b58	build_cache_file_begin
+tool_fast.exe	tool_command	.rdata	ascii	0x695170	0x696b70	build_cache_file_add_tags
+tool_fast.exe	tool_command	.rdata	ascii	0x69518c	0x696b8c	build_cache_file_prepare_localized_resources
+tool_fast.exe	tool_command	.rdata	ascii	0x6951bc	0x696bbc	build_cache_file_add_debug_tag_names
+tool_fast.exe	tool_command	.rdata	ascii	0x6951f8	0x696bf8	build_cache_file_add_bitmap_pixels
+tool_fast.exe	tool_command	.rdata	ascii	0x69521c	0x696c1c	build_cache_file_add_shared_tag_dependency_graph
+tool_fast.exe	tool_command	.rdata	ascii	0x695250	0x696c50	build_cache_file_add_geometry_blocks
+tool_fast.exe	tool_command	.rdata	ascii	0x695278	0x696c78	build_cache_file_add_animation_blocks
+tool_fast.exe	tool_command	.rdata	ascii	0x6952a0	0x696ca0	build_cache_file_add_structure_bsps
+tool_fast.exe	tool_command	.rdata	ascii	0x6952c4	0x696cc4	build_cache_file_add_string_ids
+tool_fast.exe	tool_command	.rdata	ascii	0x6953f8	0x696df8	build_cache_file_end_sharing
+tool_fast.exe	tool_command	.rdata	ascii	0x695418	0x696e18	build_cache_file_write_header_and_compress
+tool_fast.exe	tool_command	.rdata	ascii	0x70cc38	0x70e638	ai_verify_tags
+tool_fast.exe	runtime_command	.rdata	ascii	0x71063c	0x71203c	map_name
+tool_fast.exe	runtime_command	.rdata	ascii	0x7108d4	0x7122d4	game_start
+tool_fast.exe	tool_link	.rsrc	utf16le	0x8633a4	0x13a7da4	tool.exe

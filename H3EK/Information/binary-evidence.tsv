@@ -1,0 +1,832 @@
+executable	category	section	encoding	file_offset	rva	value
+tool.exe	tool_command	.rdata	ascii	0xf87fe8	0xf88fe8	count-import-bitmaps
+tool.exe	tag_subsystem	.rdata	ascii	0xf98030	0xf99030	c:\mcc\release\h3\source\tool\scenario_analyzer.cpp
+tool.exe	tag_subsystem	.rdata	ascii	0xf9cf48	0xf9df48	c:\mcc\release\h3\source\tool\tag_file_index_analyze.cpp
+tool.exe	tool_link	.rdata	ascii	0xff7690	0xff8690	tool.exe
+tool.exe	tag_subsystem	.rdata	ascii	0x10b2760	0x10b3760	c:\mcc\release\h3\source\scenario\scenario_map_variant.h
+tool.exe	tool_link	.rdata	ascii	0x113e770	0x113f770	Assert hit in an untracked build of ManagedBlam:
+tool.exe	assertion_text	.rdata	ascii	0x113e828	0x113f828	### ASSERTION FAILED:
+tool.exe	tag_subsystem	.rdata	ascii	0x1141148	0x1142148	c:\mcc\release\h3\source\tag_files\tag_file_index.cpp
+tool.exe	tag_subsystem	.rdata	ascii	0x1141a80	0x1142a80	c:\mcc\release\h3\source\tag_files\tag_file_index_builders.cpp
+tool.exe	tag_subsystem	.rdata	ascii	0x1142650	0x1143650	c:\mcc\release\h3\source\tag_files\tag_groups.cpp
+tool.exe	tag_subsystem	.rdata	ascii	0x1148d20	0x1149d20	c:\mcc\release\h3\source\tag_files\tag_files.cpp
+tool.exe	runtime_command	.rdata	ascii	0x1155cf8	0x1156cf8	game_variant
+tool.exe	runtime_command	.rdata	ascii	0x115d590	0x115e590	map_name
+tool.exe	runtime_command	.rdata	ascii	0x1172480	0x1173480	game_start
+tool.exe	tag_subsystem	.rdata	ascii	0x1187738	0x1188738	c:\mcc\release\h3\source\scenario\scenario_placement.cpp
+tool.exe	tag_subsystem	.rdata	ascii	0x1187bb0	0x1188bb0	c:\mcc\release\h3\source\scenario\scenario_resource_definitions.cpp
+tool.exe	tag_subsystem	.rdata	ascii	0x118a540	0x118b540	c:\mcc\release\h3\source\scenario\scenario_lightmap_definitions.cpp
+tool.exe	tag_subsystem	.rdata	ascii	0x118c068	0x118d068	c:\mcc\release\h3\source\cache\cache_file_builder_reports.cpp
+tool.exe	tool_link	.rdata	ascii	0x11936f8	0x11946f8	\tool.exe
+tool.exe	tag_subsystem	.rdata	ascii	0x1194c00	0x1195c00	c:\mcc\release\h3\source\tag_files\tag_files_sync_host_target.cpp
+tool.exe	runtime_command	.rdata	ascii	0x1195118	0x1196118	init.txt
+tool.exe	runtime_command	.rdata	ascii	0x1195150	0x1196150	debug_menu_init.txt
+tool.exe	tag_subsystem	.rdata	ascii	0x119c4b0	0x119d4b0	c:\mcc\release\h3\source\cache\cache_files.cpp
+tool.exe	tag_subsystem	.rdata	ascii	0x11a2940	0x11a3940	c:\mcc\release\h3\source\scenario\scenario_map_variant.cpp
+tool.exe	tag_subsystem	.rdata	ascii	0x11a7d10	0x11a8d10	c:\mcc\release\h3\source\scenario\scenario.cpp
+tool.exe	tag_subsystem	.rdata	ascii	0x11aecd0	0x11afcd0	c:\mcc\release\h3\source\scenario\scenario_object_definitions.cpp
+tool.exe	tag_subsystem	.rdata	ascii	0x11b2780	0x11b3780	c:\mcc\release\h3\source\scenario\scenario_audibility_builder.cpp
+tool.exe	tag_subsystem	.rdata	ascii	0x11c2008	0x11c3008	c:\mcc\release\h3\source\tag_files\tag_file_interface.cpp
+tool.exe	tag_subsystem	.rdata	ascii	0x11c41d8	0x11c51d8	c:\mcc\release\h3\source\cache\cache_file_builder.cpp
+tool.exe	tag_subsystem	.rdata	ascii	0x11c81b0	0x11c91b0	c:\mcc\release\h3\source\cache\cache_file_builder.h
+tool.exe	tag_subsystem	.rdata	ascii	0x11c8a50	0x11c9a50	c:\mcc\release\h3\source\cache\cache_file_builder_sectioned.cpp
+tool.exe	tag_subsystem	.rdata	ascii	0x11caf70	0x11cbf70	c:\mcc\release\h3\source\cache\cache_file_builder_tag_resource_manager.cpp
+tool.exe	tag_subsystem	.rdata	ascii	0x11cff80	0x11d0f80	c:\mcc\release\h3\source\cache\cache_file_builder_sharing_optimizer.cpp
+tool.exe	tag_subsystem	.rdata	ascii	0x11d0fc0	0x11d1fc0	c:\mcc\release\h3\source\cache\cache_file_builder_layout_optimizer.h
+tool.exe	tag_subsystem	.rdata	ascii	0x11d6a50	0x11d7a50	c:\mcc\release\h3\source\cache\cache_file_trans_eslib_codec.cpp
+tool.exe	tag_subsystem	.rdata	ascii	0x11d6d58	0x11d7d58	c:\mcc\release\h3\source\cache\cache_file_codec_helpers.h
+tool.exe	tag_subsystem	.rdata	ascii	0x11d7750	0x11d8750	c:\mcc\release\h3\source\tag_files\tag_groups_tool.cpp
+tool.exe	tag_subsystem	.rdata	ascii	0x11df800	0x11e0800	c:\mcc\release\h3\source\scenario\scenario_definitions.cpp
+tool.exe	tag_subsystem	.rdata	ascii	0x11e4eb0	0x11e5eb0	c:\mcc\release\h3\source\scenario\scenario_trigger_volumes.cpp
+tool.exe	tag_subsystem	.rdata	ascii	0x11ff560	0x1200560	c:\mcc\release\h3\source\scenario\scenario_faux_data_definitions.cpp
+tool.exe	tag_subsystem	.rdata	ascii	0x11fff10	0x1200f10	c:\mcc\release\h3\source\scenario\scenario_pvs.cpp
+tool.exe	tag_subsystem	.rdata	ascii	0x1200700	0x1201700	c:\mcc\release\h3\source\scenario\scenario_pvs_builder.cpp
+tool.exe	tag_subsystem	.rdata	ascii	0x12180a0	0x12190a0	c:\mcc\release\h3\source\scenario\scenario_designer_zones_definitions.cpp
+tool.exe	tag_subsystem	.rdata	ascii	0x1250a70	0x1251a70	c:\mcc\release\h3\source\tag_files\tag_dependency_definitions.cpp
+tool.exe	tag_subsystem	.rdata	ascii	0x1254a68	0x1255a68	c:\mcc\release\h3\source\tag_files\tag_files_sync_pc.cpp
+tool.exe	tag_subsystem	.rdata	ascii	0x1259ee8	0x125aee8	c:\mcc\release\h3\source\cache\cache_file_tag_api_interop.cpp
+tool.exe	tag_subsystem	.rdata	ascii	0x125cad0	0x125dad0	c:\mcc\release\h3\source\scenario\scenario_decorator_definitions.cpp
+tool.exe	tag_subsystem	.rdata	ascii	0x125d780	0x125e780	c:\mcc\release\h3\source\scenario\scenario_cubemap_definitions.cpp
+tool.exe	tag_subsystem	.rdata	ascii	0x125e3c8	0x125f3c8	c:\mcc\release\h3\source\scenario\scenario_zone_resources.cpp
+tool.exe	tag_subsystem	.rdata	ascii	0x1260148	0x1261148	c:\mcc\release\h3\source\tag_files\tag_file_remote_backend.cpp
+tool.exe	tag_subsystem	.rdata	ascii	0x1260ef0	0x1261ef0	c:\mcc\release\h3\source\cache\cache_files_windows.cpp
+tool.exe	tag_subsystem	.rdata	ascii	0x1263928	0x1264928	c:\mcc\release\h3\source\scenario\scenario_soft_ceilings.cpp
+tool.exe	tag_subsystem	.rdata	ascii	0x1265bc0	0x1266bc0	c:\mcc\release\h3\source\scenario\scenario_sky.cpp
+tool.exe	tag_subsystem	.rdata	ascii	0x1265c78	0x1266c78	c:\mcc\release\h3\source\scenario\scenario_interpolators.cpp
+tool.exe	tag_subsystem	.rdata	ascii	0x1265e90	0x1266e90	c:\mcc\release\h3\source\scenario\scenario_kill_trigger_volumes.cpp
+tool.exe	tag_subsystem	.rdata	ascii	0x129d8a0	0x129e8a0	c:\mcc\release\h3\source\scenario\scenario_zone_resource_set.cpp
+tool.exe	tag_subsystem	.rdata	ascii	0x129e308	0x129f308	c:\mcc\release\h3\source\scenario\scenario_load_parameters.cpp
+tool.exe	tag_subsystem	.rdata	ascii	0x129f030	0x12a0030	c:\mcc\release\h3\source\scenario\scenario_zone_set_multi_bsp.cpp
+tool.exe	tag_subsystem	.rdata	ascii	0x12a18f8	0x12a28f8	c:\mcc\release\h3\source\cache\cache_file_bulk_reader.cpp
+tool.exe	tool_command	.rdata	ascii	0x12a52b8	0x12a62b8	tag_build_cache
+tool.exe	tag_subsystem	.rdata	ascii	0x12a9090	0x12aa090	c:\mcc\release\h3\source\cache\cache_file_builder_stream.cpp
+tool.exe	tag_subsystem	.rdata	ascii	0x12a9f98	0x12aaf98	c:\mcc\release\h3\source\cache\cache_file_builder_windows.cpp
+tool.exe	tag_subsystem	.rdata	ascii	0x12aa470	0x12ab470	c:\mcc\release\h3\source\cache\cache_file_builder_resource_library.cpp
+tool.exe	tag_subsystem	.rdata	ascii	0x12aaa68	0x12aba68	c:\mcc\release\h3\source\cache\cache_file_builder_tracer.cpp
+tool.exe	tag_subsystem	.rdata	ascii	0x12ab0f0	0x12ac0f0	c:\mcc\release\h3\source\cache\cache_file_builder_global_tag_registry.cpp
+tool.exe	tag_subsystem	.rdata	ascii	0x12ab200	0x12ac200	c:\mcc\release\h3\source\cache\cache_file_builder_allocator.cpp
+tool.exe	tag_subsystem	.rdata	ascii	0x12ab9e0	0x12ac9e0	c:\mcc\release\h3\source\cache\cache_file_builder_memory_override.cpp
+tool.exe	tag_subsystem	.rdata	ascii	0x12abb40	0x12acb40	c:\mcc\release\h3\source\cache\cache_file_builder_output.cpp
+tool.exe	tag_subsystem	.rdata	ascii	0x12ac530	0x12ad530	c:\mcc\release\h3\source\cache\cache_file_builder_game_resource_registrar.cpp
+tool.exe	tag_subsystem	.rdata	ascii	0x12ac6e0	0x12ad6e0	c:\mcc\release\h3\source\cache\cache_file_builder_security.cpp
+tool.exe	tag_subsystem	.rdata	ascii	0x12ae510	0x12af510	c:\mcc\release\h3\source\cache\cache_file_builder_layout_optimizer.cpp
+tool.exe	tag_subsystem	.rdata	ascii	0x12afe90	0x12b0e90	c:\mcc\release\h3\source\cache\cache_file_builder_resource_layout_optimizer.cpp
+tool.exe	tag_subsystem	.rdata	ascii	0x12b0a60	0x12b1a60	c:\mcc\release\h3\source\tag_files\tag_file_backend_resource_manager.cpp
+tool.exe	tag_subsystem	.rdata	ascii	0x12b2d20	0x12b3d20	c:\mcc\release\h3\source\cache\cache_file_builder_budgeting.cpp
+tool.exe	tag_subsystem	.rdata	ascii	0x12b3c50	0x12b4c50	c:\mcc\release\h3\source\cache\cache_file_builder_tag_resource_redirectors.cpp
+tool.exe	tag_subsystem	.rdata	ascii	0x12b3d70	0x12b4d70	c:\mcc\release\h3\source\cache\cache_file_builder_map_usage_key.cpp
+tool.exe	tag_subsystem	.rdata	ascii	0x12b3e10	0x12b4e10	c:\mcc\release\h3\source\cache\cache_file_eslib_codec.cpp
+tool.exe	tool_command	.rdata	ascii	0x12e5f18	0x12e6f18	net_build_map_variant
+tool.exe	tool_command	.rdata	ascii	0x12f1388	0x12f2388	ai_verify_tags
+tool.exe	tag_subsystem	.rdata	ascii	0x1300858	0x1301858	c:\mcc\release\h3\source\cache\cache_file_codec_helpers.cpp
+tool.exe	tag_subsystem	.rdata	ascii	0x1300d28	0x1301d28	c:\mcc\release\h3\source\cache\cache_file_codec_transforms.h
+tool.exe	tag_subsystem	.rdata	ascii	0x1300e48	0x1301e48	c:\mcc\release\h3\source\cache\cache_file_codec_transforms.cpp
+tool.exe	tag_subsystem	.rdata	ascii	0x1304800	0x1305800	c:\mcc\release\h3\source\scenario\scenario_zone_debugger_definitions.cpp
+tool.exe	tag_subsystem	.rdata	ascii	0x1316b00	0x1317b00	c:\mcc\release\h3\source\scenario\scenario_lightmap_matching.cpp
+tool.exe	tag_subsystem	.rdata	ascii	0x132ce80	0x132de80	c:\mcc\release\h3\source\scenario\scenario_zone_resource_attachment.cpp
+tool.exe	tag_subsystem	.rdata	ascii	0x13390a0	0x133a0a0	c:\mcc\release\h3\source\cache\cache_file_codec_work.cpp
+tool.exe	tag_subsystem	.rdata	ascii	0x1339880	0x133a880	c:\mcc\release\h3\source\tag_files\tag_dependency_index.cpp
+tool.exe	tag_subsystem	.rdata	ascii	0x133a190	0x133b190	c:\mcc\release\h3\source\tag_files\tag_file_load_predictor_windows.cpp
+tool.exe	tag_subsystem	.rdata	ascii	0x133c0c0	0x133d0c0	c:\mcc\release\h3\source\cache\cache_file_builder_output_persist_streams.cpp
+tool.exe	tag_subsystem	.rdata	ascii	0x133cdd0	0x133ddd0	c:\mcc\release\h3\source\cache\cache_file_tag_resource_checksum.cpp
+tool.exe	tag_subsystem	.rdata	ascii	0x133e290	0x133f290	c:\mcc\release\h3\source\cache\cache_file_io_failure.cpp
+tool.exe	assertion_text	.rdata	ascii	0x13dc030	0x13dd030	assertion failed: ctx->cipher->block_size == 1 || ctx->cipher->block_size == 8 || ctx->cipher->block_size == 16
+tool.exe	assertion_text	.rdata	ascii	0x13dc0a0	0x13dd0a0	assertion failed: EVP_CIPHER_CTX_iv_length(ctx) <= (int)sizeof(ctx->iv)
+tool.exe	assertion_text	.rdata	ascii	0x13dc0e8	0x13dd0e8	assertion failed: bl <= (int)sizeof(ctx->buf)
+tool.exe	assertion_text	.rdata	ascii	0x13dc118	0x13dd118	assertion failed: b <= sizeof(ctx->buf)
+tool.exe	assertion_text	.rdata	ascii	0x13dc140	0x13dd140	assertion failed: b <= sizeof(ctx->final)
+tool.exe	assertion_text	.rdata	ascii	0x13dcfe0	0x13ddfe0	assertion failed: l <= sizeof(c->iv)
+tool.exe	assertion_text	.rdata	ascii	0x13dd008	0x13de008	assertion failed: j <= sizeof(c->iv)
+tool.exe	assertion_text	.rdata	ascii	0x1407cb8	0x1408cb8	assertion failed: ctx->digest->md_size <= EVP_MAX_MD_SIZE
+tool.exe	assertion_text	.rdata	ascii	0x1408330	0x1409330	assertion failed: keylen <= sizeof(key)
+tool.exe	assertion_text	.rdata	ascii	0x1414690	0x1415690	assertion failed: EVP_CIPHER_key_length(cipher) <= (int)sizeof(md_tmp)
+tool.exe	assertion_text	.rdata	ascii	0x14146d8	0x14156d8	assertion failed: EVP_CIPHER_iv_length(cipher) <= 16
+tool.exe	assertion_text	.rdata	ascii	0x1415830	0x1416830	assertion failed: l <= sizeof(iv)
+tool.exe	assertion_text	.rdata	ascii	0x1440508	0x1441508	assertion failed: nkey <= EVP_MAX_KEY_LENGTH
+tool.exe	assertion_text	.rdata	ascii	0x1440538	0x1441538	assertion failed: niv <= EVP_MAX_IV_LENGTH
+tool.exe	assertion_text	.rdata	ascii	0x1440728	0x1441728	assertion failed: ctx->length <= (int)sizeof(ctx->enc_data)
+tool.exe	assertion_text	.rdata	ascii	0x14408d8	0x14418d8	assertion failed: ctx->buf_len >= ctx->buf_off
+tool.exe	assertion_text	.rdata	ascii	0x1440908	0x1441908	assertion failed: ctx->buf_off + i < (int)sizeof(ctx->buf)
+tool.exe	assertion_text	.rdata	ascii	0x1440948	0x1441948	assertion failed: ctx->buf_off < (int)sizeof(ctx->buf)
+tool.exe	assertion_text	.rdata	ascii	0x1440980	0x1441980	assertion failed: ctx->buf_len <= (int)sizeof(ctx->buf)
+tool.exe	assertion_text	.rdata	ascii	0x14409b8	0x14419b8	assertion failed: i <= n
+tool.exe	assertion_text	.rdata	ascii	0x14409d8	0x14419d8	assertion failed: ctx->buf_off <= (int)sizeof(ctx->buf)
+tool.exe	assertion_text	.rdata	ascii	0x1440a10	0x1441a10	assertion failed: ctx->tmp_len <= 3
+tool.exe	tool_link	.rsrc	utf16le	0x1a6fa80	0x19b30080	tool.exe
+tool_fast.exe	tag_subsystem	.rdata	ascii	0x10270d0	0x10284d0	c:\mcc\release\h3\source\scenario\scenario_map_variant.h
+tool_fast.exe	tool_link	.rdata	ascii	0x10aeac0	0x10afec0	Assert hit in an untracked build of ManagedBlam:
+tool_fast.exe	assertion_text	.rdata	ascii	0x10aeb78	0x10aff78	### ASSERTION FAILED:
+tool_fast.exe	tag_subsystem	.rdata	ascii	0x10b1890	0x10b2c90	c:\mcc\release\h3\source\tag_files\tag_groups.cpp
+tool_fast.exe	tag_subsystem	.rdata	ascii	0x10b6068	0x10b7468	c:\mcc\release\h3\source\tag_files\tag_file_index.cpp
+tool_fast.exe	tag_subsystem	.rdata	ascii	0x10b7160	0x10b8560	c:\mcc\release\h3\source\tag_files\tag_files.cpp
+tool_fast.exe	tag_subsystem	.rdata	ascii	0x10b76d8	0x10b8ad8	c:\mcc\release\h3\source\tag_files\tag_file_index_builders.cpp
+tool_fast.exe	runtime_command	.rdata	ascii	0x10c2030	0x10c3430	game_variant
+tool_fast.exe	runtime_command	.rdata	ascii	0x10c9908	0x10cad08	map_name
+tool_fast.exe	runtime_command	.rdata	ascii	0x10de800	0x10dfc00	game_start
+tool_fast.exe	tag_subsystem	.rdata	ascii	0x10ea028	0x10eb428	c:\mcc\release\h3\source\cache\cache_file_builder_reports.cpp
+tool_fast.exe	tag_subsystem	.rdata	ascii	0x10eacd0	0x10ec0d0	c:\mcc\release\h3\source\scenario\scenario_placement.cpp
+tool_fast.exe	tag_subsystem	.rdata	ascii	0x10ebcd0	0x10ed0d0	c:\mcc\release\h3\source\scenario\scenario_lightmap_definitions.cpp
+tool_fast.exe	tag_subsystem	.rdata	ascii	0x10ee510	0x10ef910	c:\mcc\release\h3\source\scenario\scenario_resource_definitions.cpp
+tool_fast.exe	tool_link	.rdata	ascii	0x10ff740	0x1100b40	\tool.exe
+tool_fast.exe	tag_subsystem	.rdata	ascii	0x1100c30	0x1102030	c:\mcc\release\h3\source\tag_files\tag_files_sync_host_target.cpp
+tool_fast.exe	runtime_command	.rdata	ascii	0x1101148	0x1102548	init.txt
+tool_fast.exe	runtime_command	.rdata	ascii	0x1101180	0x1102580	debug_menu_init.txt
+tool_fast.exe	tag_subsystem	.rdata	ascii	0x11070c8	0x11084c8	c:\mcc\release\h3\source\cache\cache_files.cpp
+tool_fast.exe	tag_subsystem	.rdata	ascii	0x1109980	0x110ad80	c:\mcc\release\h3\source\scenario\scenario.cpp
+tool_fast.exe	tag_subsystem	.rdata	ascii	0x11161b0	0x11175b0	c:\mcc\release\h3\source\scenario\scenario_audibility_builder.cpp
+tool_fast.exe	tag_subsystem	.rdata	ascii	0x1116890	0x1117c90	c:\mcc\release\h3\source\scenario\scenario_object_definitions.cpp
+tool_fast.exe	tag_subsystem	.rdata	ascii	0x111a2f8	0x111b6f8	c:\mcc\release\h3\source\scenario\scenario_map_variant.cpp
+tool_fast.exe	tag_subsystem	.rdata	ascii	0x112cb70	0x112df70	c:\mcc\release\h3\source\tag_files\tag_file_interface.cpp
+tool_fast.exe	tool_command	.rdata	ascii	0x112dc58	0x112f058	tag_build_cache
+tool_fast.exe	tag_subsystem	.rdata	ascii	0x11306b0	0x1131ab0	c:\mcc\release\h3\source\cache\cache_file_builder.cpp
+tool_fast.exe	tag_subsystem	.rdata	ascii	0x1134330	0x1135730	c:\mcc\release\h3\source\cache\cache_file_builder.h
+tool_fast.exe	tag_subsystem	.rdata	ascii	0x1135b50	0x1136f50	c:\mcc\release\h3\source\cache\cache_file_builder_sectioned.cpp
+tool_fast.exe	tag_subsystem	.rdata	ascii	0x1137820	0x1138c20	c:\mcc\release\h3\source\cache\cache_file_builder_sharing_optimizer.cpp
+tool_fast.exe	tag_subsystem	.rdata	ascii	0x1138320	0x1139720	c:\mcc\release\h3\source\cache\cache_file_builder_layout_optimizer.h
+tool_fast.exe	tag_subsystem	.rdata	ascii	0x113ed90	0x1140190	c:\mcc\release\h3\source\cache\cache_file_builder_tag_resource_manager.cpp
+tool_fast.exe	tag_subsystem	.rdata	ascii	0x1142030	0x1143430	c:\mcc\release\h3\source\cache\cache_file_trans_eslib_codec.cpp
+tool_fast.exe	tag_subsystem	.rdata	ascii	0x1142338	0x1143738	c:\mcc\release\h3\source\cache\cache_file_codec_helpers.h
+tool_fast.exe	tag_subsystem	.rdata	ascii	0x11441c0	0x11455c0	c:\mcc\release\h3\source\tag_files\tag_groups_tool.cpp
+tool_fast.exe	tag_subsystem	.rdata	ascii	0x114b0b0	0x114c4b0	c:\mcc\release\h3\source\scenario\scenario_trigger_volumes.cpp
+tool_fast.exe	tag_subsystem	.rdata	ascii	0x114bb70	0x114cf70	c:\mcc\release\h3\source\scenario\scenario_definitions.cpp
+tool_fast.exe	tag_subsystem	.rdata	ascii	0x116be20	0x116d220	c:\mcc\release\h3\source\scenario\scenario_pvs.cpp
+tool_fast.exe	tag_subsystem	.rdata	ascii	0x116c610	0x116da10	c:\mcc\release\h3\source\scenario\scenario_pvs_builder.cpp
+tool_fast.exe	tag_subsystem	.rdata	ascii	0x118c9b0	0x118ddb0	c:\mcc\release\h3\source\scenario\scenario_designer_zones_definitions.cpp
+tool_fast.exe	tag_subsystem	.rdata	ascii	0x11a33a8	0x11a47a8	c:\mcc\release\h3\source\tag_files\tag_files_sync_pc.cpp
+tool_fast.exe	tag_subsystem	.rdata	ascii	0x11b91e0	0x11ba5e0	c:\mcc\release\h3\source\tag_files\tag_dependency_definitions.cpp
+tool_fast.exe	tag_subsystem	.rdata	ascii	0x11bfea8	0x11c12a8	c:\mcc\release\h3\source\scenario\scenario_zone_resources.cpp
+tool_fast.exe	tag_subsystem	.rdata	ascii	0x11c25a0	0x11c39a0	c:\mcc\release\h3\source\scenario\scenario_decorator_definitions.cpp
+tool_fast.exe	tag_subsystem	.rdata	ascii	0x11c28e0	0x11c3ce0	c:\mcc\release\h3\source\scenario\scenario_cubemap_definitions.cpp
+tool_fast.exe	tag_subsystem	.rdata	ascii	0x11c2ad8	0x11c3ed8	c:\mcc\release\h3\source\cache\cache_file_tag_api_interop.cpp
+tool_fast.exe	tag_subsystem	.rdata	ascii	0x11c6038	0x11c7438	c:\mcc\release\h3\source\tag_files\tag_file_remote_backend.cpp
+tool_fast.exe	tag_subsystem	.rdata	ascii	0x11c6a40	0x11c7e40	c:\mcc\release\h3\source\cache\cache_files_windows.cpp
+tool_fast.exe	tag_subsystem	.rdata	ascii	0x11cb430	0x11cc830	c:\mcc\release\h3\source\scenario\scenario_zone_resource_set.cpp
+tool_fast.exe	tag_subsystem	.rdata	ascii	0x11cc018	0x11cd418	c:\mcc\release\h3\source\scenario\scenario_load_parameters.cpp
+tool_fast.exe	tag_subsystem	.rdata	ascii	0x11ce170	0x11cf570	c:\mcc\release\h3\source\scenario\scenario_soft_ceilings.cpp
+tool_fast.exe	tag_subsystem	.rdata	ascii	0x11cff40	0x11d1340	c:\mcc\release\h3\source\scenario\scenario_sky.cpp
+tool_fast.exe	tag_subsystem	.rdata	ascii	0x11cfff8	0x11d13f8	c:\mcc\release\h3\source\scenario\scenario_interpolators.cpp
+tool_fast.exe	tag_subsystem	.rdata	ascii	0x11d0210	0x11d1610	c:\mcc\release\h3\source\scenario\scenario_kill_trigger_volumes.cpp
+tool_fast.exe	tag_subsystem	.rdata	ascii	0x11d70f0	0x11d84f0	c:\mcc\release\h3\source\scenario\scenario_zone_set_multi_bsp.cpp
+tool_fast.exe	tag_subsystem	.rdata	ascii	0x1205af8	0x1206ef8	c:\mcc\release\h3\source\cache\cache_file_bulk_reader.cpp
+tool_fast.exe	tag_subsystem	.rdata	ascii	0x120a9e8	0x120bde8	c:\mcc\release\h3\source\tag_files\tag_dependency_index.cpp
+tool_fast.exe	tag_subsystem	.rdata	ascii	0x120aeb0	0x120c2b0	c:\mcc\release\h3\source\tag_files\tag_file_load_predictor_windows.cpp
+tool_fast.exe	tag_subsystem	.rdata	ascii	0x120c6d0	0x120dad0	c:\mcc\release\h3\source\tag_files\tag_file_backend_resource_manager.cpp
+tool_fast.exe	tag_subsystem	.rdata	ascii	0x120ecb8	0x12100b8	c:\mcc\release\h3\source\cache\cache_file_builder_stream.cpp
+tool_fast.exe	tag_subsystem	.rdata	ascii	0x120fbb8	0x1210fb8	c:\mcc\release\h3\source\cache\cache_file_builder_windows.cpp
+tool_fast.exe	tag_subsystem	.rdata	ascii	0x12101f0	0x12115f0	c:\mcc\release\h3\source\cache\cache_file_builder_resource_library.cpp
+tool_fast.exe	tag_subsystem	.rdata	ascii	0x12106f0	0x1211af0	c:\mcc\release\h3\source\cache\cache_file_builder_tracer.cpp
+tool_fast.exe	tag_subsystem	.rdata	ascii	0x1210d90	0x1212190	c:\mcc\release\h3\source\cache\cache_file_builder_global_tag_registry.cpp
+tool_fast.exe	tag_subsystem	.rdata	ascii	0x1210ea0	0x12122a0	c:\mcc\release\h3\source\cache\cache_file_builder_allocator.cpp
+tool_fast.exe	tag_subsystem	.rdata	ascii	0x1211680	0x1212a80	c:\mcc\release\h3\source\cache\cache_file_builder_memory_override.cpp
+tool_fast.exe	tag_subsystem	.rdata	ascii	0x12117e0	0x1212be0	c:\mcc\release\h3\source\cache\cache_file_builder_output.cpp
+tool_fast.exe	tag_subsystem	.rdata	ascii	0x1212130	0x1213530	c:\mcc\release\h3\source\cache\cache_file_builder_game_resource_registrar.cpp
+tool_fast.exe	tag_subsystem	.rdata	ascii	0x12122e0	0x12136e0	c:\mcc\release\h3\source\cache\cache_file_builder_security.cpp
+tool_fast.exe	tag_subsystem	.rdata	ascii	0x1215ec0	0x12172c0	c:\mcc\release\h3\source\cache\cache_file_builder_layout_optimizer.cpp
+tool_fast.exe	tag_subsystem	.rdata	ascii	0x1217710	0x1218b10	c:\mcc\release\h3\source\cache\cache_file_builder_resource_layout_optimizer.cpp
+tool_fast.exe	tag_subsystem	.rdata	ascii	0x1217b40	0x1218f40	c:\mcc\release\h3\source\cache\cache_file_builder_map_usage_key.cpp
+tool_fast.exe	tag_subsystem	.rdata	ascii	0x1217be0	0x1218fe0	c:\mcc\release\h3\source\cache\cache_file_eslib_codec.cpp
+tool_fast.exe	tool_command	.rdata	ascii	0x12447e8	0x1245be8	net_build_map_variant
+tool_fast.exe	tool_command	.rdata	ascii	0x1250c90	0x1252090	ai_verify_tags
+tool_fast.exe	tag_subsystem	.rdata	ascii	0x1263310	0x1264710	c:\mcc\release\h3\source\cache\cache_file_builder_budgeting.cpp
+tool_fast.exe	tag_subsystem	.rdata	ascii	0x12642c0	0x12656c0	c:\mcc\release\h3\source\cache\cache_file_builder_tag_resource_redirectors.cpp
+tool_fast.exe	tag_subsystem	.rdata	ascii	0x12643b0	0x12657b0	c:\mcc\release\h3\source\cache\cache_file_codec_helpers.cpp
+tool_fast.exe	tag_subsystem	.rdata	ascii	0x12648a0	0x1265ca0	c:\mcc\release\h3\source\cache\cache_file_codec_transforms.h
+tool_fast.exe	tag_subsystem	.rdata	ascii	0x12649c0	0x1265dc0	c:\mcc\release\h3\source\cache\cache_file_codec_transforms.cpp
+tool_fast.exe	tag_subsystem	.rdata	ascii	0x12908d0	0x1291cd0	c:\mcc\release\h3\source\scenario\scenario_zone_resource_attachment.cpp
+tool_fast.exe	tag_subsystem	.rdata	ascii	0x129b830	0x129cc30	c:\mcc\release\h3\source\cache\cache_file_codec_work.cpp
+tool_fast.exe	tag_subsystem	.rdata	ascii	0x129d6b8	0x129eab8	c:\mcc\release\h3\source\cache\cache_file_io_failure.cpp
+tool_fast.exe	tag_subsystem	.rdata	ascii	0x129df00	0x129f300	c:\mcc\release\h3\source\cache\cache_file_builder_output_persist_streams.cpp
+tool_fast.exe	tag_subsystem	.rdata	ascii	0x12a0b20	0x12a1f20	c:\mcc\release\h3\source\cache\cache_file_tag_resource_checksum.cpp
+tool_fast.exe	assertion_text	.rdata	ascii	0x13353d0	0x13367d0	assertion failed: ctx->cipher->block_size == 1 || ctx->cipher->block_size == 8 || ctx->cipher->block_size == 16
+tool_fast.exe	assertion_text	.rdata	ascii	0x1335440	0x1336840	assertion failed: EVP_CIPHER_CTX_iv_length(ctx) <= (int)sizeof(ctx->iv)
+tool_fast.exe	assertion_text	.rdata	ascii	0x1335488	0x1336888	assertion failed: bl <= (int)sizeof(ctx->buf)
+tool_fast.exe	assertion_text	.rdata	ascii	0x13354b8	0x13368b8	assertion failed: b <= sizeof(ctx->buf)
+tool_fast.exe	assertion_text	.rdata	ascii	0x13354e0	0x13368e0	assertion failed: b <= sizeof(ctx->final)
+tool_fast.exe	assertion_text	.rdata	ascii	0x1336380	0x1337780	assertion failed: l <= sizeof(c->iv)
+tool_fast.exe	assertion_text	.rdata	ascii	0x13363a8	0x13377a8	assertion failed: j <= sizeof(c->iv)
+tool_fast.exe	assertion_text	.rdata	ascii	0x1361068	0x1362468	assertion failed: ctx->digest->md_size <= EVP_MAX_MD_SIZE
+tool_fast.exe	assertion_text	.rdata	ascii	0x13616e0	0x1362ae0	assertion failed: keylen <= sizeof(key)
+tool_fast.exe	assertion_text	.rdata	ascii	0x136da40	0x136ee40	assertion failed: EVP_CIPHER_key_length(cipher) <= (int)sizeof(md_tmp)
+tool_fast.exe	assertion_text	.rdata	ascii	0x136da88	0x136ee88	assertion failed: EVP_CIPHER_iv_length(cipher) <= 16
+tool_fast.exe	assertion_text	.rdata	ascii	0x136ebe0	0x136ffe0	assertion failed: l <= sizeof(iv)
+tool_fast.exe	assertion_text	.rdata	ascii	0x13998b8	0x139acb8	assertion failed: nkey <= EVP_MAX_KEY_LENGTH
+tool_fast.exe	assertion_text	.rdata	ascii	0x13998e8	0x139ace8	assertion failed: niv <= EVP_MAX_IV_LENGTH
+tool_fast.exe	assertion_text	.rdata	ascii	0x1399ad8	0x139aed8	assertion failed: ctx->length <= (int)sizeof(ctx->enc_data)
+tool_fast.exe	assertion_text	.rdata	ascii	0x1399c88	0x139b088	assertion failed: ctx->buf_len >= ctx->buf_off
+tool_fast.exe	assertion_text	.rdata	ascii	0x1399cb8	0x139b0b8	assertion failed: ctx->buf_off + i < (int)sizeof(ctx->buf)
+tool_fast.exe	assertion_text	.rdata	ascii	0x1399cf8	0x139b0f8	assertion failed: ctx->buf_off < (int)sizeof(ctx->buf)
+tool_fast.exe	assertion_text	.rdata	ascii	0x1399d30	0x139b130	assertion failed: ctx->buf_len <= (int)sizeof(ctx->buf)
+tool_fast.exe	assertion_text	.rdata	ascii	0x1399d68	0x139b168	assertion failed: i <= n
+tool_fast.exe	assertion_text	.rdata	ascii	0x1399d88	0x139b188	assertion failed: ctx->buf_off <= (int)sizeof(ctx->buf)
+tool_fast.exe	assertion_text	.rdata	ascii	0x1399dc0	0x139b1c0	assertion failed: ctx->tmp_len <= 3
+tool_fast.exe	tool_command	.rdata	ascii	0x13a0848	0x13a1c48	count-import-bitmaps
+tool_fast.exe	tag_subsystem	.rdata	ascii	0x13ac250	0x13ad650	c:\mcc\release\h3\source\tool\scenario_analyzer.cpp
+tool_fast.exe	tool_link	.rdata	ascii	0x13f7a48	0x13f8e48	tool.exe
+tool_fast.exe	tool_link	.rsrc	utf16le	0x1a17480	0x199bd080	tool.exe
+halo3_tag_test.exe	tag_subsystem	.rdata	ascii	0xf6d9e0	0xf6ebe0	c:\mcc\release\h3\source\scenario\scenario_map_variant.h
+halo3_tag_test.exe	tag_subsystem	.rdata	ascii	0xfe68e0	0xfe7ae0	c:\mcc\release\h3\source\scenario\scenario.cpp
+halo3_tag_test.exe	tool_link	.rdata	ascii	0xfe82d0	0xfe94d0	Assert hit in an untracked build of ManagedBlam:
+halo3_tag_test.exe	assertion_text	.rdata	ascii	0xfe8388	0xfe9588	### ASSERTION FAILED:
+halo3_tag_test.exe	tag_subsystem	.rdata	ascii	0xff0cf0	0xff1ef0	c:\mcc\release\h3\source\tag_files\tag_files.cpp
+halo3_tag_test.exe	tag_subsystem	.rdata	ascii	0xffd618	0xffe818	c:\mcc\release\h3\source\tag_files\tag_groups.cpp
+halo3_tag_test.exe	runtime_command	.rdata	ascii	0x1006ac0	0x1007cc0	game_variant
+halo3_tag_test.exe	runtime_command	.rdata	ascii	0x100e688	0x100f888	map_name
+halo3_tag_test.exe	runtime_command	.rdata	ascii	0x10235c0	0x10247c0	game_start
+halo3_tag_test.exe	tool_link	.rdata	ascii	0x10558f0	0x1056af0	\tool.exe
+halo3_tag_test.exe	tag_subsystem	.rdata	ascii	0x105acb0	0x105beb0	c:\mcc\release\h3\source\scenario\scenario_map_variant.cpp
+halo3_tag_test.exe	tag_subsystem	.rdata	ascii	0x1079250	0x107a450	c:\mcc\release\h3\source\scenario\scenario_zone_resource_set.cpp
+halo3_tag_test.exe	tag_subsystem	.rdata	ascii	0x107a7b8	0x107b9b8	c:\mcc\release\h3\source\scenario\scenario_definitions.cpp
+halo3_tag_test.exe	tag_subsystem	.rdata	ascii	0x1080750	0x1081950	c:\mcc\release\h3\source\scenario\scenario_resource_definitions.cpp
+halo3_tag_test.exe	tag_subsystem	.rdata	ascii	0x10835e0	0x10847e0	c:\mcc\release\h3\source\scenario\scenario_load_parameters.cpp
+halo3_tag_test.exe	tag_subsystem	.rdata	ascii	0x10839e0	0x1084be0	c:\mcc\release\h3\source\scenario\scenario_pvs.cpp
+halo3_tag_test.exe	tag_subsystem	.rdata	ascii	0x10841e8	0x10853e8	c:\mcc\release\h3\source\scenario\scenario_pvs_builder.cpp
+halo3_tag_test.exe	tag_subsystem	.rdata	ascii	0x108ddc0	0x108efc0	c:\mcc\release\h3\source\scenario\scenario_trigger_volumes.cpp
+halo3_tag_test.exe	tag_subsystem	.rdata	ascii	0x108e1c8	0x108f3c8	c:\mcc\release\h3\source\scenario\scenario_zone_resources.cpp
+halo3_tag_test.exe	tag_subsystem	.rdata	ascii	0x108f0a0	0x10902a0	c:\mcc\release\h3\source\scenario\scenario_audibility_builder.cpp
+halo3_tag_test.exe	tag_subsystem	.rdata	ascii	0x1097ae0	0x1098ce0	c:\mcc\release\h3\source\tag_files\tag_files_sync.cpp
+halo3_tag_test.exe	tag_subsystem	.rdata	ascii	0x10c0020	0x10c1220	c:\mcc\release\h3\source\scenario\scenario_lightmap_definitions.cpp
+halo3_tag_test.exe	tag_subsystem	.rdata	ascii	0x10c1570	0x10c2770	c:\mcc\release\h3\source\scenario\scenario_faux_data_definitions.cpp
+halo3_tag_test.exe	tag_subsystem	.rdata	ascii	0x10d7b00	0x10d8d00	c:\mcc\release\h3\source\cache\cache_file_builder_tag_resource_manager.cpp
+halo3_tag_test.exe	tag_subsystem	.rdata	ascii	0x10dc7e8	0x10dd9e8	c:\mcc\release\h3\source\cache\cache_file_builder.h
+halo3_tag_test.exe	tag_subsystem	.rdata	ascii	0x10dd360	0x10de560	c:\mcc\release\h3\source\cache\cache_file_builder_sharing_optimizer.cpp
+halo3_tag_test.exe	tag_subsystem	.rdata	ascii	0x10de830	0x10dfa30	c:\mcc\release\h3\source\cache\cache_file_builder_layout_optimizer.h
+halo3_tag_test.exe	tag_subsystem	.rdata	ascii	0x10e2fd0	0x10e41d0	c:\mcc\release\h3\source\tag_files\tag_dependency_definitions.cpp
+halo3_tag_test.exe	tag_subsystem	.rdata	ascii	0x10e8cd0	0x10e9ed0	c:\mcc\release\h3\source\cache\cache_file_builder.cpp
+halo3_tag_test.exe	tag_subsystem	.rdata	ascii	0x10f7dd8	0x10f8fd8	c:\mcc\release\h3\source\scenario\scenario_soft_ceilings.cpp
+halo3_tag_test.exe	tag_subsystem	.rdata	ascii	0x10f9d90	0x10faf90	c:\mcc\release\h3\source\scenario\scenario_sky.cpp
+halo3_tag_test.exe	tag_subsystem	.rdata	ascii	0x10f9e48	0x10fb048	c:\mcc\release\h3\source\scenario\scenario_interpolators.cpp
+halo3_tag_test.exe	tag_subsystem	.rdata	ascii	0x10fa060	0x10fb260	c:\mcc\release\h3\source\scenario\scenario_kill_trigger_volumes.cpp
+halo3_tag_test.exe	tag_subsystem	.rdata	ascii	0x10fe688	0x10ff888	c:\mcc\release\h3\source\cache\cache_files_windows.cpp
+halo3_tag_test.exe	tag_subsystem	.rdata	ascii	0x1105f78	0x1107178	c:\mcc\release\h3\source\cache\cache_files.cpp
+halo3_tag_test.exe	tag_subsystem	.rdata	ascii	0x11784a8	0x11796a8	c:\mcc\release\h3\source\cache\cache_file_tag_api_interop.cpp
+halo3_tag_test.exe	tag_subsystem	.rdata	ascii	0x1178660	0x1179860	c:\mcc\release\h3\source\scenario\scenario_decorator_definitions.cpp
+halo3_tag_test.exe	tag_subsystem	.rdata	ascii	0x11799a0	0x117aba0	c:\mcc\release\h3\source\scenario\scenario_designer_zones_definitions.cpp
+halo3_tag_test.exe	tag_subsystem	.rdata	ascii	0x117a5d0	0x117b7d0	c:\mcc\release\h3\source\scenario\scenario_zone_debugger_definitions.cpp
+halo3_tag_test.exe	tag_subsystem	.rdata	ascii	0x117a680	0x117b880	c:\mcc\release\h3\source\scenario\scenario_cubemap_definitions.cpp
+halo3_tag_test.exe	tag_subsystem	.rdata	ascii	0x117fac0	0x1180cc0	c:\mcc\release\h3\source\scenario\scenario_object_definitions.cpp
+halo3_tag_test.exe	tag_subsystem	.rdata	ascii	0x1183c00	0x1184e00	c:\mcc\release\h3\source\tag_files\tag_groups_tool.cpp
+halo3_tag_test.exe	tag_subsystem	.rdata	ascii	0x1190470	0x1191670	c:\mcc\release\h3\source\scenario\scenario_zone_resource_attachment.cpp
+halo3_tag_test.exe	tag_subsystem	.rdata	ascii	0x1190510	0x1191710	c:\mcc\release\h3\source\scenario\scenario_zone_set_multi_bsp.cpp
+halo3_tag_test.exe	tag_subsystem	.rdata	ascii	0x1191b40	0x1192d40	c:\mcc\release\h3\source\tag_files\tag_file_interface.cpp
+halo3_tag_test.exe	tool_command	.rdata	ascii	0x1194380	0x1195580	tag_build_cache
+halo3_tag_test.exe	tag_subsystem	.rdata	ascii	0x1197dd8	0x1198fd8	c:\mcc\release\h3\source\cache\cache_file_bulk_reader.cpp
+halo3_tag_test.exe	tag_subsystem	.rdata	ascii	0x119ba08	0x119cc08	c:\mcc\release\h3\source\tag_files\tag_files_sync_pc.cpp
+halo3_tag_test.exe	tag_subsystem	.rdata	ascii	0x11a1b80	0x11a2d80	c:\mcc\release\h3\source\scenario\scenario_lightmap_matching.cpp
+halo3_tag_test.exe	tag_subsystem	.rdata	ascii	0x11a3980	0x11a4b80	c:\mcc\release\h3\source\cache\cache_file_builder_memory_override.cpp
+halo3_tag_test.exe	tag_subsystem	.rdata	ascii	0x11a3ab0	0x11a4cb0	c:\mcc\release\h3\source\cache\cache_file_builder_windows.cpp
+halo3_tag_test.exe	tag_subsystem	.rdata	ascii	0x11a3ed0	0x11a50d0	c:\mcc\release\h3\source\cache\cache_file_builder_budgeting.cpp
+halo3_tag_test.exe	tag_subsystem	.rdata	ascii	0x11a4050	0x11a5250	c:\mcc\release\h3\source\cache\cache_file_builder_game_resource_registrar.cpp
+halo3_tag_test.exe	tag_subsystem	.rdata	ascii	0x11a4b88	0x11a5d88	c:\mcc\release\h3\source\cache\cache_file_builder_reports.cpp
+halo3_tag_test.exe	tag_subsystem	.rdata	ascii	0x11a5530	0x11a6730	c:\mcc\release\h3\source\tag_files\tag_file_index.cpp
+halo3_tag_test.exe	tag_subsystem	.rdata	ascii	0x11a5ea0	0x11a70a0	c:\mcc\release\h3\source\tag_files\tag_file_index_builders.cpp
+halo3_tag_test.exe	tag_subsystem	.rdata	ascii	0x11a7300	0x11a8500	c:\mcc\release\h3\source\cache\cache_file_builder_tag_resource_redirectors.cpp
+halo3_tag_test.exe	tag_subsystem	.rdata	ascii	0x11a7860	0x11a8a60	c:\mcc\release\h3\source\cache\cache_file_builder_sectioned.cpp
+halo3_tag_test.exe	tag_subsystem	.rdata	ascii	0x11a9920	0x11aab20	c:\mcc\release\h3\source\cache\cache_file_builder_layout_optimizer.cpp
+halo3_tag_test.exe	tag_subsystem	.rdata	ascii	0x11ab430	0x11ac630	c:\mcc\release\h3\source\cache\cache_file_builder_resource_layout_optimizer.cpp
+halo3_tag_test.exe	tag_subsystem	.rdata	ascii	0x11ab880	0x11aca80	c:\mcc\release\h3\source\cache\cache_file_builder_map_usage_key.cpp
+halo3_tag_test.exe	tag_subsystem	.rdata	ascii	0x11ab938	0x11acb38	c:\mcc\release\h3\source\cache\cache_file_eslib_codec.cpp
+halo3_tag_test.exe	tag_subsystem	.rdata	ascii	0x11abc08	0x11ace08	c:\mcc\release\h3\source\cache\cache_file_codec_helpers.h
+halo3_tag_test.exe	tag_subsystem	.rdata	ascii	0x11b0eb0	0x11b20b0	c:\mcc\release\h3\source\cache\cache_file_builder_stream.cpp
+halo3_tag_test.exe	tag_subsystem	.rdata	ascii	0x11b25e0	0x11b37e0	c:\mcc\release\h3\source\cache\cache_file_builder_resource_library.cpp
+halo3_tag_test.exe	tag_subsystem	.rdata	ascii	0x11b3768	0x11b4968	c:\mcc\release\h3\source\cache\cache_file_builder_tracer.cpp
+halo3_tag_test.exe	tag_subsystem	.rdata	ascii	0x11b3e00	0x11b5000	c:\mcc\release\h3\source\cache\cache_file_builder_global_tag_registry.cpp
+halo3_tag_test.exe	tag_subsystem	.rdata	ascii	0x11b3f20	0x11b5120	c:\mcc\release\h3\source\cache\cache_file_builder_allocator.cpp
+halo3_tag_test.exe	tag_subsystem	.rdata	ascii	0x11b4b40	0x11b5d40	c:\mcc\release\h3\source\cache\cache_file_builder_output.cpp
+halo3_tag_test.exe	tag_subsystem	.rdata	ascii	0x11b56d8	0x11b68d8	c:\mcc\release\h3\source\cache\cache_file_builder_security.cpp
+halo3_tag_test.exe	tool_command	.rdata	ascii	0x11eb478	0x11ec678	net_build_map_variant
+halo3_tag_test.exe	tool_command	.rdata	ascii	0x11f68e8	0x11f7ae8	ai_verify_tags
+halo3_tag_test.exe	tag_subsystem	.rdata	ascii	0x1205630	0x1206830	c:\mcc\release\h3\source\cache\cache_file_tag_resource_runtime.cpp
+halo3_tag_test.exe	tag_subsystem	.rdata	ascii	0x1207d38	0x1208f38	c:\mcc\release\h3\source\cache\cache_file_io_failure.cpp
+halo3_tag_test.exe	tag_subsystem	.rdata	ascii	0x1211770	0x1212970	c:\mcc\release\h3\source\tag_files\tag_file_remote_backend.cpp
+halo3_tag_test.exe	tag_subsystem	.rdata	ascii	0x12125b0	0x12137b0	c:\mcc\release\h3\source\tag_files\tag_dependency_index.cpp
+halo3_tag_test.exe	tag_subsystem	.rdata	ascii	0x1213250	0x1214450	c:\mcc\release\h3\source\tag_files\tag_file_load_predictor_windows.cpp
+halo3_tag_test.exe	tag_subsystem	.rdata	ascii	0x1214e90	0x1216090	c:\mcc\release\h3\source\tag_files\tag_file_backend_resource_manager.cpp
+halo3_tag_test.exe	tag_subsystem	.rdata	ascii	0x12166b0	0x12178b0	c:\mcc\release\h3\source\tag_files\tag_files_sync_host_target.cpp
+halo3_tag_test.exe	runtime_command	.rdata	ascii	0x1216990	0x1217b90	game_start
+halo3_tag_test.exe	runtime_command	.rdata	ascii	0x1216bb0	0x1217db0	init.txt
+halo3_tag_test.exe	runtime_command	.rdata	ascii	0x1216bd8	0x1217dd8	debug_menu_init.txt
+halo3_tag_test.exe	tag_subsystem	.rdata	ascii	0x1218fd0	0x121a1d0	c:\mcc\release\h3\source\cache\cache_file_codec_work.cpp
+halo3_tag_test.exe	tag_subsystem	.rdata	ascii	0x121b930	0x121cb30	c:\mcc\release\h3\source\cache\cache_file_trans_eslib_codec.cpp
+halo3_tag_test.exe	tag_subsystem	.rdata	ascii	0x121c020	0x121d220	c:\mcc\release\h3\source\cache\cache_file_tag_resource_checksum.cpp
+halo3_tag_test.exe	tag_subsystem	.rdata	ascii	0x121cb10	0x121dd10	c:\mcc\release\h3\source\cache\cache_file_builder_output_persist_streams.cpp
+halo3_tag_test.exe	tag_subsystem	.rdata	ascii	0x121ce80	0x121e080	c:\mcc\release\h3\source\cache\cache_file_codec_helpers.cpp
+halo3_tag_test.exe	tag_subsystem	.rdata	ascii	0x12234f0	0x12246f0	c:\mcc\release\h3\source\cache\cache_file_tag_resource_location_table.cpp
+halo3_tag_test.exe	tag_subsystem	.rdata	ascii	0x1224300	0x1225500	c:\mcc\release\h3\source\scenario\scenario_zone_state.cpp
+halo3_tag_test.exe	tag_subsystem	.rdata	ascii	0x1227f20	0x1229120	c:\mcc\release\h3\source\cache\cache_file_codec_transforms.h
+halo3_tag_test.exe	tag_subsystem	.rdata	ascii	0x1228040	0x1229240	c:\mcc\release\h3\source\cache\cache_file_codec_transforms.cpp
+halo3_tag_test.exe	tag_subsystem	.rdata	ascii	0x135ddd0	0x135efd0	c:\mcc\release\h3\source\scenario\scenario_map_variant_utilities.cpp
+halo3_tag_test.exe	tag_subsystem	.rdata	ascii	0x135e3b0	0x135f5b0	c:\mcc\release\h3\source\scenario\scenario_placement.cpp
+halo3_tag_test.exe	assertion_text	.rdata	ascii	0x1360500	0x1361700	assertion failed: ctx->cipher->block_size == 1 || ctx->cipher->block_size == 8 || ctx->cipher->block_size == 16
+halo3_tag_test.exe	assertion_text	.rdata	ascii	0x1360570	0x1361770	assertion failed: EVP_CIPHER_CTX_iv_length(ctx) <= (int)sizeof(ctx->iv)
+halo3_tag_test.exe	assertion_text	.rdata	ascii	0x13605b8	0x13617b8	assertion failed: bl <= (int)sizeof(ctx->buf)
+halo3_tag_test.exe	assertion_text	.rdata	ascii	0x13605e8	0x13617e8	assertion failed: b <= sizeof(ctx->buf)
+halo3_tag_test.exe	assertion_text	.rdata	ascii	0x1360610	0x1361810	assertion failed: b <= sizeof(ctx->final)
+halo3_tag_test.exe	assertion_text	.rdata	ascii	0x13614b0	0x13626b0	assertion failed: l <= sizeof(c->iv)
+halo3_tag_test.exe	assertion_text	.rdata	ascii	0x13614d8	0x13626d8	assertion failed: j <= sizeof(c->iv)
+halo3_tag_test.exe	assertion_text	.rdata	ascii	0x138c560	0x138d760	assertion failed: ctx->digest->md_size <= EVP_MAX_MD_SIZE
+halo3_tag_test.exe	assertion_text	.rdata	ascii	0x138cc38	0x138de38	assertion failed: keylen <= sizeof(key)
+halo3_tag_test.exe	assertion_text	.rdata	ascii	0x1399340	0x139a540	assertion failed: EVP_CIPHER_key_length(cipher) <= (int)sizeof(md_tmp)
+halo3_tag_test.exe	assertion_text	.rdata	ascii	0x1399388	0x139a588	assertion failed: EVP_CIPHER_iv_length(cipher) <= 16
+halo3_tag_test.exe	assertion_text	.rdata	ascii	0x139a500	0x139b700	assertion failed: l <= sizeof(iv)
+halo3_tag_test.exe	assertion_text	.rdata	ascii	0x13c5a28	0x13c6c28	assertion failed: nkey <= EVP_MAX_KEY_LENGTH
+halo3_tag_test.exe	assertion_text	.rdata	ascii	0x13c5a58	0x13c6c58	assertion failed: niv <= EVP_MAX_IV_LENGTH
+halo3_tag_test.exe	assertion_text	.rdata	ascii	0x13c5c48	0x13c6e48	assertion failed: ctx->length <= (int)sizeof(ctx->enc_data)
+halo3_tag_test.exe	assertion_text	.rdata	ascii	0x13c5e78	0x13c7078	assertion failed: ctx->buf_len >= ctx->buf_off
+halo3_tag_test.exe	assertion_text	.rdata	ascii	0x13c5ea8	0x13c70a8	assertion failed: ctx->buf_off + i < (int)sizeof(ctx->buf)
+halo3_tag_test.exe	assertion_text	.rdata	ascii	0x13c5ee8	0x13c70e8	assertion failed: ctx->buf_off < (int)sizeof(ctx->buf)
+halo3_tag_test.exe	assertion_text	.rdata	ascii	0x13c5f20	0x13c7120	assertion failed: ctx->buf_len <= (int)sizeof(ctx->buf)
+halo3_tag_test.exe	assertion_text	.rdata	ascii	0x13c5f58	0x13c7158	assertion failed: i <= n
+halo3_tag_test.exe	assertion_text	.rdata	ascii	0x13c5f78	0x13c7178	assertion failed: ctx->buf_off <= (int)sizeof(ctx->buf)
+halo3_tag_test.exe	assertion_text	.rdata	ascii	0x13c5fb0	0x13c71b0	assertion failed: ctx->tmp_len <= 3
+halo3_tag_play.exe	tag_subsystem	.rdata	ascii	0xf74cc0	0xf764c0	c:\mcc\release\h3\source\scenario\scenario_map_variant.h
+halo3_tag_play.exe	tag_subsystem	.rdata	ascii	0xfea460	0xfebc60	c:\mcc\release\h3\source\scenario\scenario.cpp
+halo3_tag_play.exe	tool_link	.rdata	ascii	0xfebdf0	0xfed5f0	Assert hit in an untracked build of ManagedBlam:
+halo3_tag_play.exe	assertion_text	.rdata	ascii	0xfebea8	0xfed6a8	### ASSERTION FAILED:
+halo3_tag_play.exe	tag_subsystem	.rdata	ascii	0xff2500	0xff3d00	c:\mcc\release\h3\source\tag_files\tag_files.cpp
+halo3_tag_play.exe	tag_subsystem	.rdata	ascii	0xffefa8	0x10007a8	c:\mcc\release\h3\source\tag_files\tag_groups.cpp
+halo3_tag_play.exe	runtime_command	.rdata	ascii	0x1006518	0x1007d18	game_variant
+halo3_tag_play.exe	runtime_command	.rdata	ascii	0x100e108	0x100f908	map_name
+halo3_tag_play.exe	runtime_command	.rdata	ascii	0x1023040	0x1024840	game_start
+halo3_tag_play.exe	tool_link	.rdata	ascii	0x10515e0	0x1052de0	\tool.exe
+halo3_tag_play.exe	tag_subsystem	.rdata	ascii	0x10565c0	0x1057dc0	c:\mcc\release\h3\source\scenario\scenario_map_variant.cpp
+halo3_tag_play.exe	tag_subsystem	.rdata	ascii	0x1072260	0x1073a60	c:\mcc\release\h3\source\scenario\scenario_zone_resource_set.cpp
+halo3_tag_play.exe	tag_subsystem	.rdata	ascii	0x1073778	0x1074f78	c:\mcc\release\h3\source\scenario\scenario_definitions.cpp
+halo3_tag_play.exe	tag_subsystem	.rdata	ascii	0x107a800	0x107c000	c:\mcc\release\h3\source\scenario\scenario_resource_definitions.cpp
+halo3_tag_play.exe	tag_subsystem	.rdata	ascii	0x107c708	0x107df08	c:\mcc\release\h3\source\scenario\scenario_load_parameters.cpp
+halo3_tag_play.exe	tag_subsystem	.rdata	ascii	0x107c9b0	0x107e1b0	c:\mcc\release\h3\source\scenario\scenario_pvs.cpp
+halo3_tag_play.exe	tag_subsystem	.rdata	ascii	0x107d1b8	0x107e9b8	c:\mcc\release\h3\source\scenario\scenario_pvs_builder.cpp
+halo3_tag_play.exe	tag_subsystem	.rdata	ascii	0x1086b50	0x1088350	c:\mcc\release\h3\source\scenario\scenario_trigger_volumes.cpp
+halo3_tag_play.exe	tag_subsystem	.rdata	ascii	0x1086f58	0x1088758	c:\mcc\release\h3\source\scenario\scenario_zone_resources.cpp
+halo3_tag_play.exe	tag_subsystem	.rdata	ascii	0x1087e30	0x1089630	c:\mcc\release\h3\source\scenario\scenario_audibility_builder.cpp
+halo3_tag_play.exe	tag_subsystem	.rdata	ascii	0x108fcb0	0x10914b0	c:\mcc\release\h3\source\tag_files\tag_files_sync.cpp
+halo3_tag_play.exe	tag_subsystem	.rdata	ascii	0x10b7a90	0x10b9290	c:\mcc\release\h3\source\scenario\scenario_lightmap_definitions.cpp
+halo3_tag_play.exe	tag_subsystem	.rdata	ascii	0x10d28a0	0x10d40a0	c:\mcc\release\h3\source\cache\cache_file_builder_tag_resource_manager.cpp
+halo3_tag_play.exe	tag_subsystem	.rdata	ascii	0x10d3eb8	0x10d56b8	c:\mcc\release\h3\source\cache\cache_file_builder.h
+halo3_tag_play.exe	tag_subsystem	.rdata	ascii	0x10d4f60	0x10d6760	c:\mcc\release\h3\source\cache\cache_file_builder_sharing_optimizer.cpp
+halo3_tag_play.exe	tag_subsystem	.rdata	ascii	0x10d5ee0	0x10d76e0	c:\mcc\release\h3\source\cache\cache_file_builder_layout_optimizer.h
+halo3_tag_play.exe	tag_subsystem	.rdata	ascii	0x10da990	0x10dc190	c:\mcc\release\h3\source\tag_files\tag_dependency_definitions.cpp
+halo3_tag_play.exe	tag_subsystem	.rdata	ascii	0x10e04e8	0x10e1ce8	c:\mcc\release\h3\source\cache\cache_file_builder.cpp
+halo3_tag_play.exe	tag_subsystem	.rdata	ascii	0x10ee5b8	0x10efdb8	c:\mcc\release\h3\source\scenario\scenario_soft_ceilings.cpp
+halo3_tag_play.exe	tag_subsystem	.rdata	ascii	0x10f0460	0x10f1c60	c:\mcc\release\h3\source\scenario\scenario_sky.cpp
+halo3_tag_play.exe	tag_subsystem	.rdata	ascii	0x10f0518	0x10f1d18	c:\mcc\release\h3\source\scenario\scenario_interpolators.cpp
+halo3_tag_play.exe	tag_subsystem	.rdata	ascii	0x10f0730	0x10f1f30	c:\mcc\release\h3\source\scenario\scenario_kill_trigger_volumes.cpp
+halo3_tag_play.exe	tag_subsystem	.rdata	ascii	0x10f4a68	0x10f6268	c:\mcc\release\h3\source\cache\cache_files_windows.cpp
+halo3_tag_play.exe	tag_subsystem	.rdata	ascii	0x10fbd48	0x10fd548	c:\mcc\release\h3\source\cache\cache_files.cpp
+halo3_tag_play.exe	tool_command	.rdata	ascii	0x1178528	0x1179d28	net_build_map_variant
+halo3_tag_play.exe	tool_command	.rdata	ascii	0x11849f0	0x11861f0	ai_verify_tags
+halo3_tag_play.exe	tag_subsystem	.rdata	ascii	0x11a6288	0x11a7a88	c:\mcc\release\h3\source\cache\cache_file_tag_api_interop.cpp
+halo3_tag_play.exe	tag_subsystem	.rdata	ascii	0x11a7520	0x11a8d20	c:\mcc\release\h3\source\scenario\scenario_designer_zones_definitions.cpp
+halo3_tag_play.exe	tag_subsystem	.rdata	ascii	0x11a7870	0x11a9070	c:\mcc\release\h3\source\scenario\scenario_cubemap_definitions.cpp
+halo3_tag_play.exe	tag_subsystem	.rdata	ascii	0x11aca90	0x11ae290	c:\mcc\release\h3\source\scenario\scenario_object_definitions.cpp
+halo3_tag_play.exe	tag_subsystem	.rdata	ascii	0x11b15f0	0x11b2df0	c:\mcc\release\h3\source\scenario\scenario_decorator_definitions.cpp
+halo3_tag_play.exe	tag_subsystem	.rdata	ascii	0x11b17c8	0x11b2fc8	c:\mcc\release\h3\source\tag_files\tag_groups_tool.cpp
+halo3_tag_play.exe	tag_subsystem	.rdata	ascii	0x11bde30	0x11bf630	c:\mcc\release\h3\source\scenario\scenario_zone_resource_attachment.cpp
+halo3_tag_play.exe	tag_subsystem	.rdata	ascii	0x11bded0	0x11bf6d0	c:\mcc\release\h3\source\scenario\scenario_zone_set_multi_bsp.cpp
+halo3_tag_play.exe	tag_subsystem	.rdata	ascii	0x11bf500	0x11c0d00	c:\mcc\release\h3\source\tag_files\tag_file_interface.cpp
+halo3_tag_play.exe	tool_command	.rdata	ascii	0x11c1d50	0x11c3550	tag_build_cache
+halo3_tag_play.exe	tag_subsystem	.rdata	ascii	0x11c5758	0x11c6f58	c:\mcc\release\h3\source\cache\cache_file_bulk_reader.cpp
+halo3_tag_play.exe	tag_subsystem	.rdata	ascii	0x11c92c8	0x11caac8	c:\mcc\release\h3\source\tag_files\tag_files_sync_pc.cpp
+halo3_tag_play.exe	tag_subsystem	.rdata	ascii	0x11d1120	0x11d2920	c:\mcc\release\h3\source\cache\cache_file_builder_memory_override.cpp
+halo3_tag_play.exe	tag_subsystem	.rdata	ascii	0x11d1250	0x11d2a50	c:\mcc\release\h3\source\cache\cache_file_builder_windows.cpp
+halo3_tag_play.exe	tag_subsystem	.rdata	ascii	0x11d1670	0x11d2e70	c:\mcc\release\h3\source\cache\cache_file_builder_budgeting.cpp
+halo3_tag_play.exe	tag_subsystem	.rdata	ascii	0x11d17f0	0x11d2ff0	c:\mcc\release\h3\source\cache\cache_file_builder_game_resource_registrar.cpp
+halo3_tag_play.exe	tag_subsystem	.rdata	ascii	0x11d2328	0x11d3b28	c:\mcc\release\h3\source\cache\cache_file_builder_reports.cpp
+halo3_tag_play.exe	tag_subsystem	.rdata	ascii	0x11d2da0	0x11d45a0	c:\mcc\release\h3\source\tag_files\tag_file_index.cpp
+halo3_tag_play.exe	tag_subsystem	.rdata	ascii	0x11d3610	0x11d4e10	c:\mcc\release\h3\source\tag_files\tag_file_index_builders.cpp
+halo3_tag_play.exe	tag_subsystem	.rdata	ascii	0x11d4af0	0x11d62f0	c:\mcc\release\h3\source\cache\cache_file_builder_tag_resource_redirectors.cpp
+halo3_tag_play.exe	tag_subsystem	.rdata	ascii	0x11d5050	0x11d6850	c:\mcc\release\h3\source\cache\cache_file_builder_sectioned.cpp
+halo3_tag_play.exe	tag_subsystem	.rdata	ascii	0x11d7110	0x11d8910	c:\mcc\release\h3\source\cache\cache_file_builder_layout_optimizer.cpp
+halo3_tag_play.exe	tag_subsystem	.rdata	ascii	0x11d8af0	0x11da2f0	c:\mcc\release\h3\source\cache\cache_file_builder_resource_layout_optimizer.cpp
+halo3_tag_play.exe	tag_subsystem	.rdata	ascii	0x11d8f40	0x11da740	c:\mcc\release\h3\source\cache\cache_file_builder_map_usage_key.cpp
+halo3_tag_play.exe	tag_subsystem	.rdata	ascii	0x11d8ff8	0x11da7f8	c:\mcc\release\h3\source\cache\cache_file_eslib_codec.cpp
+halo3_tag_play.exe	tag_subsystem	.rdata	ascii	0x11d92c8	0x11daac8	c:\mcc\release\h3\source\cache\cache_file_codec_helpers.h
+halo3_tag_play.exe	tag_subsystem	.rdata	ascii	0x11de560	0x11dfd60	c:\mcc\release\h3\source\cache\cache_file_builder_stream.cpp
+halo3_tag_play.exe	tag_subsystem	.rdata	ascii	0x11dfdf0	0x11e15f0	c:\mcc\release\h3\source\cache\cache_file_builder_resource_library.cpp
+halo3_tag_play.exe	tag_subsystem	.rdata	ascii	0x11e0e08	0x11e2608	c:\mcc\release\h3\source\cache\cache_file_builder_tracer.cpp
+halo3_tag_play.exe	tag_subsystem	.rdata	ascii	0x11e14b0	0x11e2cb0	c:\mcc\release\h3\source\cache\cache_file_builder_global_tag_registry.cpp
+halo3_tag_play.exe	tag_subsystem	.rdata	ascii	0x11e15d0	0x11e2dd0	c:\mcc\release\h3\source\cache\cache_file_builder_allocator.cpp
+halo3_tag_play.exe	tag_subsystem	.rdata	ascii	0x11e21f0	0x11e39f0	c:\mcc\release\h3\source\cache\cache_file_builder_output.cpp
+halo3_tag_play.exe	tag_subsystem	.rdata	ascii	0x11e2d88	0x11e4588	c:\mcc\release\h3\source\cache\cache_file_builder_security.cpp
+halo3_tag_play.exe	tag_subsystem	.rdata	ascii	0x11f7bc0	0x11f93c0	c:\mcc\release\h3\source\cache\cache_file_tag_resource_runtime.cpp
+halo3_tag_play.exe	tag_subsystem	.rdata	ascii	0x11fa238	0x11fba38	c:\mcc\release\h3\source\cache\cache_file_io_failure.cpp
+halo3_tag_play.exe	tag_subsystem	.rdata	ascii	0x11ff3e8	0x1200be8	c:\mcc\release\h3\source\tag_files\tag_file_remote_backend.cpp
+halo3_tag_play.exe	tag_subsystem	.rdata	ascii	0x1200760	0x1201f60	c:\mcc\release\h3\source\tag_files\tag_dependency_index.cpp
+halo3_tag_play.exe	tag_subsystem	.rdata	ascii	0x1200e10	0x1202610	c:\mcc\release\h3\source\tag_files\tag_file_load_predictor_windows.cpp
+halo3_tag_play.exe	tag_subsystem	.rdata	ascii	0x1202a50	0x1204250	c:\mcc\release\h3\source\tag_files\tag_file_backend_resource_manager.cpp
+halo3_tag_play.exe	tag_subsystem	.rdata	ascii	0x1204250	0x1205a50	c:\mcc\release\h3\source\tag_files\tag_files_sync_host_target.cpp
+halo3_tag_play.exe	runtime_command	.rdata	ascii	0x1204530	0x1205d30	game_start
+halo3_tag_play.exe	runtime_command	.rdata	ascii	0x1204750	0x1205f50	init.txt
+halo3_tag_play.exe	runtime_command	.rdata	ascii	0x1204778	0x1205f78	debug_menu_init.txt
+halo3_tag_play.exe	tag_subsystem	.rdata	ascii	0x1206b70	0x1208370	c:\mcc\release\h3\source\cache\cache_file_codec_work.cpp
+halo3_tag_play.exe	tag_subsystem	.rdata	ascii	0x12094d0	0x120acd0	c:\mcc\release\h3\source\cache\cache_file_trans_eslib_codec.cpp
+halo3_tag_play.exe	tag_subsystem	.rdata	ascii	0x1209bc0	0x120b3c0	c:\mcc\release\h3\source\cache\cache_file_tag_resource_checksum.cpp
+halo3_tag_play.exe	tag_subsystem	.rdata	ascii	0x120a6c0	0x120bec0	c:\mcc\release\h3\source\cache\cache_file_builder_output_persist_streams.cpp
+halo3_tag_play.exe	tag_subsystem	.rdata	ascii	0x120aa30	0x120c230	c:\mcc\release\h3\source\cache\cache_file_codec_helpers.cpp
+halo3_tag_play.exe	tag_subsystem	.rdata	ascii	0x12112d0	0x1212ad0	c:\mcc\release\h3\source\cache\cache_file_tag_resource_location_table.cpp
+halo3_tag_play.exe	tag_subsystem	.rdata	ascii	0x12120e0	0x12138e0	c:\mcc\release\h3\source\scenario\scenario_zone_state.cpp
+halo3_tag_play.exe	tag_subsystem	.rdata	ascii	0x1215000	0x1216800	c:\mcc\release\h3\source\cache\cache_file_codec_transforms.h
+halo3_tag_play.exe	tag_subsystem	.rdata	ascii	0x1215120	0x1216920	c:\mcc\release\h3\source\cache\cache_file_codec_transforms.cpp
+halo3_tag_play.exe	tag_subsystem	.rdata	ascii	0x133dbe0	0x133f3e0	c:\mcc\release\h3\source\scenario\scenario_map_variant_utilities.cpp
+halo3_tag_play.exe	tag_subsystem	.rdata	ascii	0x133e1b0	0x133f9b0	c:\mcc\release\h3\source\scenario\scenario_placement.cpp
+halo3_tag_play.exe	assertion_text	.rdata	ascii	0x13402e0	0x1341ae0	assertion failed: ctx->cipher->block_size == 1 || ctx->cipher->block_size == 8 || ctx->cipher->block_size == 16
+halo3_tag_play.exe	assertion_text	.rdata	ascii	0x1340350	0x1341b50	assertion failed: EVP_CIPHER_CTX_iv_length(ctx) <= (int)sizeof(ctx->iv)
+halo3_tag_play.exe	assertion_text	.rdata	ascii	0x1340398	0x1341b98	assertion failed: bl <= (int)sizeof(ctx->buf)
+halo3_tag_play.exe	assertion_text	.rdata	ascii	0x13403c8	0x1341bc8	assertion failed: b <= sizeof(ctx->buf)
+halo3_tag_play.exe	assertion_text	.rdata	ascii	0x13403f0	0x1341bf0	assertion failed: b <= sizeof(ctx->final)
+halo3_tag_play.exe	assertion_text	.rdata	ascii	0x1341290	0x1342a90	assertion failed: l <= sizeof(c->iv)
+halo3_tag_play.exe	assertion_text	.rdata	ascii	0x13412b8	0x1342ab8	assertion failed: j <= sizeof(c->iv)
+halo3_tag_play.exe	assertion_text	.rdata	ascii	0x136c350	0x136db50	assertion failed: ctx->digest->md_size <= EVP_MAX_MD_SIZE
+halo3_tag_play.exe	assertion_text	.rdata	ascii	0x136ca28	0x136e228	assertion failed: keylen <= sizeof(key)
+halo3_tag_play.exe	assertion_text	.rdata	ascii	0x1379130	0x137a930	assertion failed: EVP_CIPHER_key_length(cipher) <= (int)sizeof(md_tmp)
+halo3_tag_play.exe	assertion_text	.rdata	ascii	0x1379178	0x137a978	assertion failed: EVP_CIPHER_iv_length(cipher) <= 16
+halo3_tag_play.exe	assertion_text	.rdata	ascii	0x137a2f0	0x137baf0	assertion failed: l <= sizeof(iv)
+halo3_tag_play.exe	assertion_text	.rdata	ascii	0x13a5818	0x13a7018	assertion failed: nkey <= EVP_MAX_KEY_LENGTH
+halo3_tag_play.exe	assertion_text	.rdata	ascii	0x13a5848	0x13a7048	assertion failed: niv <= EVP_MAX_IV_LENGTH
+halo3_tag_play.exe	assertion_text	.rdata	ascii	0x13a5a38	0x13a7238	assertion failed: ctx->length <= (int)sizeof(ctx->enc_data)
+halo3_tag_play.exe	assertion_text	.rdata	ascii	0x13a5c68	0x13a7468	assertion failed: ctx->buf_len >= ctx->buf_off
+halo3_tag_play.exe	assertion_text	.rdata	ascii	0x13a5c98	0x13a7498	assertion failed: ctx->buf_off + i < (int)sizeof(ctx->buf)
+halo3_tag_play.exe	assertion_text	.rdata	ascii	0x13a5cd8	0x13a74d8	assertion failed: ctx->buf_off < (int)sizeof(ctx->buf)
+halo3_tag_play.exe	assertion_text	.rdata	ascii	0x13a5d10	0x13a7510	assertion failed: ctx->buf_len <= (int)sizeof(ctx->buf)
+halo3_tag_play.exe	assertion_text	.rdata	ascii	0x13a5d48	0x13a7548	assertion failed: i <= n
+halo3_tag_play.exe	assertion_text	.rdata	ascii	0x13a5d68	0x13a7568	assertion failed: ctx->buf_off <= (int)sizeof(ctx->buf)
+halo3_tag_play.exe	assertion_text	.rdata	ascii	0x13a5da0	0x13a75a0	assertion failed: ctx->tmp_len <= 3
+guerilla.exe	tag_subsystem	.rdata	ascii	0xc16ec0	0xc180c0	c:\mcc\release\h3\source\guerilla\scenario_and_zone_set_dialog.cpp
+guerilla.exe	tool_command	.rdata	ascii	0xc2d978	0xc2eb78	bulk-import-model-folder
+guerilla.exe	tool_link	.rdata	ascii	0xc2e138	0xc2f338	tool.exe
+guerilla.exe	tool_link	.rdata	ascii	0xc2e148	0xc2f348	tool_fast.exe
+guerilla.exe	tag_subsystem	.rdata	ascii	0xc566b0	0xc578b0	c:\mcc\release\h3\source\scenario\scenario_map_variant.h
+guerilla.exe	tool_link	.rdata	ascii	0xcc2f50	0xcc4150	Assert hit in an untracked build of ManagedBlam:
+guerilla.exe	assertion_text	.rdata	ascii	0xcc3008	0xcc4208	### ASSERTION FAILED:
+guerilla.exe	tag_subsystem	.rdata	ascii	0xcc7b98	0xcc8d98	c:\mcc\release\h3\source\tag_files\tag_groups.cpp
+guerilla.exe	tag_subsystem	.rdata	ascii	0xcce198	0xccf398	c:\mcc\release\h3\source\tag_files\tag_file_index.cpp
+guerilla.exe	tag_subsystem	.rdata	ascii	0xcd09c8	0xcd1bc8	c:\mcc\release\h3\source\tag_files\tag_files.cpp
+guerilla.exe	tag_subsystem	.rdata	ascii	0xcd5f90	0xcd7190	c:\mcc\release\h3\source\tag_files\tag_files_sync_pc.cpp
+guerilla.exe	runtime_command	.rdata	ascii	0xce80c0	0xce92c0	game_variant
+guerilla.exe	runtime_command	.rdata	ascii	0xcefc58	0xcf0e58	map_name
+guerilla.exe	runtime_command	.rdata	ascii	0xd04b80	0xd05d80	game_start
+guerilla.exe	tag_subsystem	.rdata	ascii	0xd19fc0	0xd1b1c0	c:\mcc\release\h3\source\tag_files\tag_dependency_definitions.cpp
+guerilla.exe	tag_subsystem	.rdata	ascii	0xd1a688	0xd1b888	c:\mcc\release\h3\source\scenario\scenario.cpp
+guerilla.exe	tool_link	.rdata	ascii	0xd47398	0xd48598	\tool.exe
+guerilla.exe	tag_subsystem	.rdata	ascii	0xd4b6c8	0xd4c8c8	c:\mcc\release\h3\source\scenario\scenario_map_variant.cpp
+guerilla.exe	tag_subsystem	.rdata	ascii	0xd79f00	0xd7b100	c:\mcc\release\h3\source\scenario\scenario_lightmap_definitions.cpp
+guerilla.exe	tag_subsystem	.rdata	ascii	0xd7b0a0	0xd7c2a0	c:\mcc\release\h3\source\scenario\scenario_faux_data_definitions.cpp
+guerilla.exe	tag_subsystem	.rdata	ascii	0xd7ba28	0xd7cc28	c:\mcc\release\h3\source\scenario\scenario_definitions.cpp
+guerilla.exe	tag_subsystem	.rdata	ascii	0xd86cc0	0xd87ec0	c:\mcc\release\h3\source\scenario\scenario_resource_definitions.cpp
+guerilla.exe	tag_subsystem	.rdata	ascii	0xd96d90	0xd97f90	c:\mcc\release\h3\source\cache\cache_file_builder_tag_resource_manager.cpp
+guerilla.exe	tag_subsystem	.rdata	ascii	0xd99e70	0xd9b070	c:\mcc\release\h3\source\cache\cache_file_builder_sharing_optimizer.cpp
+guerilla.exe	tag_subsystem	.rdata	ascii	0xd9ddb8	0xd9efb8	c:\mcc\release\h3\source\cache\cache_file_builder.cpp
+guerilla.exe	tag_subsystem	.rdata	ascii	0xda4608	0xda5808	c:\mcc\release\h3\source\scenario\scenario_soft_ceilings.cpp
+guerilla.exe	tag_subsystem	.rdata	ascii	0xda7110	0xda8310	c:\mcc\release\h3\source\scenario\scenario_sky.cpp
+guerilla.exe	tag_subsystem	.rdata	ascii	0xda71c8	0xda83c8	c:\mcc\release\h3\source\scenario\scenario_interpolators.cpp
+guerilla.exe	tag_subsystem	.rdata	ascii	0xda73e0	0xda85e0	c:\mcc\release\h3\source\scenario\scenario_kill_trigger_volumes.cpp
+guerilla.exe	tag_subsystem	.rdata	ascii	0xdaba28	0xdacc28	c:\mcc\release\h3\source\scenario\scenario_pvs.cpp
+guerilla.exe	tag_subsystem	.rdata	ascii	0xdac888	0xdada88	c:\mcc\release\h3\source\cache\cache_files_windows.cpp
+guerilla.exe	runtime_command	.rdata	ascii	0xdaf420	0xdb0620	debug_menu_init.txt
+guerilla.exe	tag_subsystem	.rdata	ascii	0xdb6540	0xdb7740	c:\mcc\release\h3\source\tag_files\tag_file_interface.cpp
+guerilla.exe	tag_subsystem	.rdata	ascii	0xdb6eb8	0xdb80b8	c:\mcc\release\h3\source\tag_files\tag_groups_tool.cpp
+guerilla.exe	tag_subsystem	.rdata	ascii	0xdb88c8	0xdb9ac8	c:\mcc\release\h3\source\cache\cache_file_bulk_reader.cpp
+guerilla.exe	tool_command	.rdata	ascii	0xdbb9d8	0xdbcbd8	tag_build_cache
+guerilla.exe	tag_subsystem	.rdata	ascii	0xdbe9f0	0xdbfbf0	c:\mcc\release\h3\source\scenario\scenario_zone_resource_set.cpp
+guerilla.exe	tag_subsystem	.rdata	ascii	0xdbf550	0xdc0750	c:\mcc\release\h3\source\scenario\scenario_load_parameters.cpp
+guerilla.exe	tag_subsystem	.rdata	ascii	0xdbf8c0	0xdc0ac0	c:\mcc\release\h3\source\scenario\scenario_pvs_builder.cpp
+guerilla.exe	tag_subsystem	.rdata	ascii	0xdc0e58	0xdc2058	c:\mcc\release\h3\source\scenario\scenario_trigger_volumes.cpp
+guerilla.exe	tag_subsystem	.rdata	ascii	0xdc1130	0xdc2330	c:\mcc\release\h3\source\scenario\scenario_zone_resources.cpp
+guerilla.exe	tag_subsystem	.rdata	ascii	0xdc1d70	0xdc2f70	c:\mcc\release\h3\source\scenario\scenario_audibility_builder.cpp
+guerilla.exe	tag_subsystem	.rdata	ascii	0xdd0ad0	0xdd1cd0	c:\mcc\release\h3\source\cache\cache_files.cpp
+guerilla.exe	tag_subsystem	.rdata	ascii	0xe3f030	0xe40230	c:\mcc\release\h3\source\scenario\scenario_cubemap_definitions.cpp
+guerilla.exe	tag_subsystem	.rdata	ascii	0xe3f790	0xe40990	c:\mcc\release\h3\source\scenario\scenario_object_definitions.cpp
+guerilla.exe	tag_subsystem	.rdata	ascii	0xe43e00	0xe45000	c:\mcc\release\h3\source\scenario\scenario_decorator_definitions.cpp
+guerilla.exe	tag_subsystem	.rdata	ascii	0xe45790	0xe46990	c:\mcc\release\h3\source\scenario\scenario_lightmap_matching.cpp
+guerilla.exe	tag_subsystem	.rdata	ascii	0xe45950	0xe46b50	c:\mcc\release\h3\source\scenario\scenario_designer_zones_definitions.cpp
+guerilla.exe	tag_subsystem	.rdata	ascii	0xe46480	0xe47680	c:\mcc\release\h3\source\scenario\scenario_zone_debugger_definitions.cpp
+guerilla.exe	tag_subsystem	.rdata	ascii	0xe499e8	0xe4abe8	c:\mcc\release\h3\source\cache\cache_file_builder_reports.cpp
+guerilla.exe	tag_subsystem	.rdata	ascii	0xe49cb8	0xe4aeb8	c:\mcc\release\h3\source\cache\cache_file_tag_api_interop.cpp
+guerilla.exe	tag_subsystem	.rdata	ascii	0xe49e10	0xe4b010	c:\mcc\release\h3\source\tag_files\tag_file_index_builders.cpp
+guerilla.exe	tag_subsystem	.rdata	ascii	0xe4b280	0xe4c480	c:\mcc\release\h3\source\cache\cache_file_eslib_codec.cpp
+guerilla.exe	tag_subsystem	.rdata	ascii	0xe4b4c8	0xe4c6c8	c:\mcc\release\h3\source\cache\cache_file_codec_helpers.h
+guerilla.exe	tag_subsystem	.rdata	ascii	0xe4b898	0xe4ca98	c:\mcc\release\h3\source\cache\cache_file_builder_stream.cpp
+guerilla.exe	tool_command	.rdata	ascii	0xe80f08	0xe82108	net_build_map_variant
+guerilla.exe	tool_command	.rdata	ascii	0xe8c368	0xe8d568	ai_verify_tags
+guerilla.exe	tag_subsystem	.rdata	ascii	0xe939d0	0xe94bd0	c:\mcc\release\h3\source\tag_files\tag_file_remote_backend.cpp
+guerilla.exe	tag_subsystem	.rdata	ascii	0xe96b80	0xe97d80	c:\mcc\release\h3\source\cache\cache_file_codec_work.cpp
+guerilla.exe	tag_subsystem	.rdata	ascii	0xe977f8	0xe989f8	c:\mcc\release\h3\source\tag_files\tag_dependency_index.cpp
+guerilla.exe	tag_subsystem	.rdata	ascii	0xe97c10	0xe98e10	c:\mcc\release\h3\source\tag_files\tag_file_load_predictor_windows.cpp
+guerilla.exe	tag_subsystem	.rdata	ascii	0xe98c50	0xe99e50	c:\mcc\release\h3\source\tag_files\tag_file_backend_resource_manager.cpp
+guerilla.exe	tag_subsystem	.rdata	ascii	0xe9b6c0	0xe9c8c0	c:\mcc\release\h3\source\scenario\scenario_zone_resource_attachment.cpp
+guerilla.exe	tag_subsystem	.rdata	ascii	0xe9b760	0xe9c960	c:\mcc\release\h3\source\scenario\scenario_zone_set_multi_bsp.cpp
+guerilla.exe	tag_subsystem	.rdata	ascii	0xea4818	0xea5a18	c:\mcc\release\h3\source\cache\cache_file_io_failure.cpp
+guerilla.exe	tag_subsystem	.rdata	ascii	0xea9390	0xeaa590	c:\mcc\release\h3\source\cache\cache_file_trans_eslib_codec.cpp
+guerilla.exe	tag_subsystem	.rdata	ascii	0xea9980	0xeaab80	c:\mcc\release\h3\source\cache\cache_file_tag_resource_checksum.cpp
+guerilla.exe	tag_subsystem	.rdata	ascii	0xea9dd0	0xeaafd0	c:\mcc\release\h3\source\cache\cache_file_codec_helpers.cpp
+guerilla.exe	tag_subsystem	.rdata	ascii	0xeae868	0xeafa68	c:\mcc\release\h3\source\cache\cache_file_codec_transforms.h
+guerilla.exe	tag_subsystem	.rdata	ascii	0xeae988	0xeafb88	c:\mcc\release\h3\source\cache\cache_file_codec_transforms.cpp
+guerilla.exe	tag_subsystem	.rdata	ascii	0xfc5128	0xfc6328	c:\mcc\release\h3\source\scenario\scenario_placement.cpp
+guerilla.exe	assertion_text	.rdata	ascii	0xfc81f0	0xfc93f0	assertion failed: ctx->cipher->block_size == 1 || ctx->cipher->block_size == 8 || ctx->cipher->block_size == 16
+guerilla.exe	assertion_text	.rdata	ascii	0xfc8260	0xfc9460	assertion failed: EVP_CIPHER_CTX_iv_length(ctx) <= (int)sizeof(ctx->iv)
+guerilla.exe	assertion_text	.rdata	ascii	0xfc82a8	0xfc94a8	assertion failed: bl <= (int)sizeof(ctx->buf)
+guerilla.exe	assertion_text	.rdata	ascii	0xfc82d8	0xfc94d8	assertion failed: b <= sizeof(ctx->buf)
+guerilla.exe	assertion_text	.rdata	ascii	0xfc8300	0xfc9500	assertion failed: b <= sizeof(ctx->final)
+guerilla.exe	assertion_text	.rdata	ascii	0xfc91a0	0xfca3a0	assertion failed: l <= sizeof(c->iv)
+guerilla.exe	assertion_text	.rdata	ascii	0xfc91c8	0xfca3c8	assertion failed: j <= sizeof(c->iv)
+guerilla.exe	assertion_text	.rdata	ascii	0xff3e78	0xff5078	assertion failed: ctx->digest->md_size <= EVP_MAX_MD_SIZE
+guerilla.exe	assertion_text	.rdata	ascii	0xff44f0	0xff56f0	assertion failed: keylen <= sizeof(key)
+guerilla.exe	assertion_text	.rdata	ascii	0x1000860	0x1001a60	assertion failed: EVP_CIPHER_key_length(cipher) <= (int)sizeof(md_tmp)
+guerilla.exe	assertion_text	.rdata	ascii	0x10008a8	0x1001aa8	assertion failed: EVP_CIPHER_iv_length(cipher) <= 16
+guerilla.exe	assertion_text	.rdata	ascii	0x1001a00	0x1002c00	assertion failed: l <= sizeof(iv)
+guerilla.exe	assertion_text	.rdata	ascii	0x102c6e8	0x102d8e8	assertion failed: nkey <= EVP_MAX_KEY_LENGTH
+guerilla.exe	assertion_text	.rdata	ascii	0x102c718	0x102d918	assertion failed: niv <= EVP_MAX_IV_LENGTH
+guerilla.exe	assertion_text	.rdata	ascii	0x102c908	0x102db08	assertion failed: ctx->length <= (int)sizeof(ctx->enc_data)
+guerilla.exe	assertion_text	.rdata	ascii	0x102cab8	0x102dcb8	assertion failed: ctx->buf_len >= ctx->buf_off
+guerilla.exe	assertion_text	.rdata	ascii	0x102cae8	0x102dce8	assertion failed: ctx->buf_off + i < (int)sizeof(ctx->buf)
+guerilla.exe	assertion_text	.rdata	ascii	0x102cb28	0x102dd28	assertion failed: ctx->buf_off < (int)sizeof(ctx->buf)
+guerilla.exe	assertion_text	.rdata	ascii	0x102cb60	0x102dd60	assertion failed: ctx->buf_len <= (int)sizeof(ctx->buf)
+guerilla.exe	assertion_text	.rdata	ascii	0x102cb98	0x102dd98	assertion failed: i <= n
+guerilla.exe	assertion_text	.rdata	ascii	0x102cbb8	0x102ddb8	assertion failed: ctx->buf_off <= (int)sizeof(ctx->buf)
+guerilla.exe	assertion_text	.rdata	ascii	0x102cbf0	0x102ddf0	assertion failed: ctx->tmp_len <= 3
+guerilla.exe	tool_link	.rsrc	utf16le	0x15d0788	0x47d1788	Guerilla.exe
+guerilla_play.exe	tag_subsystem	.rdata	ascii	0xc16bf0	0xc17ff0	c:\mcc\release\h3\source\guerilla\scenario_and_zone_set_dialog.cpp
+guerilla_play.exe	tool_command	.rdata	ascii	0xc2d608	0xc2ea08	bulk-import-model-folder
+guerilla_play.exe	tool_link	.rdata	ascii	0xc2ddc8	0xc2f1c8	tool.exe
+guerilla_play.exe	tool_link	.rdata	ascii	0xc2ddd8	0xc2f1d8	tool_fast.exe
+guerilla_play.exe	tag_subsystem	.rdata	ascii	0xc554a0	0xc568a0	c:\mcc\release\h3\source\scenario\scenario_map_variant.h
+guerilla_play.exe	tool_link	.rdata	ascii	0xcbd300	0xcbe700	Assert hit in an untracked build of ManagedBlam:
+guerilla_play.exe	assertion_text	.rdata	ascii	0xcbd3b8	0xcbe7b8	### ASSERTION FAILED:
+guerilla_play.exe	tag_subsystem	.rdata	ascii	0xcc03c8	0xcc17c8	c:\mcc\release\h3\source\tag_files\tag_groups.cpp
+guerilla_play.exe	tag_subsystem	.rdata	ascii	0xcc4fc0	0xcc63c0	c:\mcc\release\h3\source\tag_files\tag_file_index.cpp
+guerilla_play.exe	tag_subsystem	.rdata	ascii	0xcc7698	0xcc8a98	c:\mcc\release\h3\source\tag_files\tag_files.cpp
+guerilla_play.exe	tag_subsystem	.rdata	ascii	0xcccc10	0xcce010	c:\mcc\release\h3\source\tag_files\tag_files_sync_pc.cpp
+guerilla_play.exe	runtime_command	.rdata	ascii	0xcdf0b0	0xce04b0	game_variant
+guerilla_play.exe	runtime_command	.rdata	ascii	0xce6c68	0xce8068	map_name
+guerilla_play.exe	runtime_command	.rdata	ascii	0xcfbb90	0xcfcf90	game_start
+guerilla_play.exe	tag_subsystem	.rdata	ascii	0xd10a10	0xd11e10	c:\mcc\release\h3\source\tag_files\tag_dependency_definitions.cpp
+guerilla_play.exe	tag_subsystem	.rdata	ascii	0xd10ca8	0xd120a8	c:\mcc\release\h3\source\scenario\scenario.cpp
+guerilla_play.exe	tool_link	.rdata	ascii	0xd3af40	0xd3c340	\tool.exe
+guerilla_play.exe	tag_subsystem	.rdata	ascii	0xd3ee48	0xd40248	c:\mcc\release\h3\source\scenario\scenario_map_variant.cpp
+guerilla_play.exe	tag_subsystem	.rdata	ascii	0xd6ac80	0xd6c080	c:\mcc\release\h3\source\scenario\scenario_lightmap_definitions.cpp
+guerilla_play.exe	tag_subsystem	.rdata	ascii	0xd6c6c0	0xd6dac0	c:\mcc\release\h3\source\scenario\scenario_definitions.cpp
+guerilla_play.exe	tag_subsystem	.rdata	ascii	0xd78760	0xd79b60	c:\mcc\release\h3\source\scenario\scenario_resource_definitions.cpp
+guerilla_play.exe	tag_subsystem	.rdata	ascii	0xd8a310	0xd8b710	c:\mcc\release\h3\source\cache\cache_file_builder_tag_resource_manager.cpp
+guerilla_play.exe	tag_subsystem	.rdata	ascii	0xd8ad60	0xd8c160	c:\mcc\release\h3\source\cache\cache_file_builder_sharing_optimizer.cpp
+guerilla_play.exe	tag_subsystem	.rdata	ascii	0xd8e710	0xd8fb10	c:\mcc\release\h3\source\cache\cache_file_builder.cpp
+guerilla_play.exe	tag_subsystem	.rdata	ascii	0xd93ba8	0xd94fa8	c:\mcc\release\h3\source\scenario\scenario_soft_ceilings.cpp
+guerilla_play.exe	tag_subsystem	.rdata	ascii	0xd965c0	0xd979c0	c:\mcc\release\h3\source\scenario\scenario_sky.cpp
+guerilla_play.exe	tag_subsystem	.rdata	ascii	0xd96678	0xd97a78	c:\mcc\release\h3\source\scenario\scenario_interpolators.cpp
+guerilla_play.exe	tag_subsystem	.rdata	ascii	0xd96890	0xd97c90	c:\mcc\release\h3\source\scenario\scenario_kill_trigger_volumes.cpp
+guerilla_play.exe	tag_subsystem	.rdata	ascii	0xd9b7b8	0xd9cbb8	c:\mcc\release\h3\source\scenario\scenario_pvs.cpp
+guerilla_play.exe	tag_subsystem	.rdata	ascii	0xd9c5a8	0xd9d9a8	c:\mcc\release\h3\source\cache\cache_files_windows.cpp
+guerilla_play.exe	runtime_command	.rdata	ascii	0xd9ed50	0xda0150	debug_menu_init.txt
+guerilla_play.exe	tag_subsystem	.rdata	ascii	0xda5b50	0xda6f50	c:\mcc\release\h3\source\tag_files\tag_file_interface.cpp
+guerilla_play.exe	tag_subsystem	.rdata	ascii	0xda64a8	0xda78a8	c:\mcc\release\h3\source\tag_files\tag_groups_tool.cpp
+guerilla_play.exe	tag_subsystem	.rdata	ascii	0xda7a58	0xda8e58	c:\mcc\release\h3\source\cache\cache_file_bulk_reader.cpp
+guerilla_play.exe	tool_command	.rdata	ascii	0xdaaac8	0xdabec8	tag_build_cache
+guerilla_play.exe	tag_subsystem	.rdata	ascii	0xdada70	0xdaee70	c:\mcc\release\h3\source\scenario\scenario_zone_resource_set.cpp
+guerilla_play.exe	tag_subsystem	.rdata	ascii	0xdae700	0xdafb00	c:\mcc\release\h3\source\scenario\scenario_load_parameters.cpp
+guerilla_play.exe	tag_subsystem	.rdata	ascii	0xdae940	0xdafd40	c:\mcc\release\h3\source\scenario\scenario_pvs_builder.cpp
+guerilla_play.exe	tag_subsystem	.rdata	ascii	0xdafd78	0xdb1178	c:\mcc\release\h3\source\scenario\scenario_trigger_volumes.cpp
+guerilla_play.exe	tag_subsystem	.rdata	ascii	0xdb0050	0xdb1450	c:\mcc\release\h3\source\scenario\scenario_zone_resources.cpp
+guerilla_play.exe	tag_subsystem	.rdata	ascii	0xdb0c90	0xdb2090	c:\mcc\release\h3\source\scenario\scenario_audibility_builder.cpp
+guerilla_play.exe	tag_subsystem	.rdata	ascii	0xdbece0	0xdc00e0	c:\mcc\release\h3\source\cache\cache_files.cpp
+guerilla_play.exe	tool_command	.rdata	ascii	0xe35c08	0xe37008	net_build_map_variant
+guerilla_play.exe	tool_command	.rdata	ascii	0xe420a0	0xe434a0	ai_verify_tags
+guerilla_play.exe	tag_subsystem	.rdata	ascii	0xe6b3b0	0xe6c7b0	c:\mcc\release\h3\source\scenario\scenario_cubemap_definitions.cpp
+guerilla_play.exe	tag_subsystem	.rdata	ascii	0xe6b9a0	0xe6cda0	c:\mcc\release\h3\source\scenario\scenario_object_definitions.cpp
+guerilla_play.exe	tag_subsystem	.rdata	ascii	0xe70a60	0xe71e60	c:\mcc\release\h3\source\scenario\scenario_decorator_definitions.cpp
+guerilla_play.exe	tag_subsystem	.rdata	ascii	0xe72470	0xe73870	c:\mcc\release\h3\source\scenario\scenario_designer_zones_definitions.cpp
+guerilla_play.exe	tag_subsystem	.rdata	ascii	0xe75988	0xe76d88	c:\mcc\release\h3\source\cache\cache_file_builder_reports.cpp
+guerilla_play.exe	tag_subsystem	.rdata	ascii	0xe75c58	0xe77058	c:\mcc\release\h3\source\cache\cache_file_tag_api_interop.cpp
+guerilla_play.exe	tag_subsystem	.rdata	ascii	0xe75db0	0xe771b0	c:\mcc\release\h3\source\tag_files\tag_file_index_builders.cpp
+guerilla_play.exe	tag_subsystem	.rdata	ascii	0xe772b0	0xe786b0	c:\mcc\release\h3\source\cache\cache_file_eslib_codec.cpp
+guerilla_play.exe	tag_subsystem	.rdata	ascii	0xe774f8	0xe788f8	c:\mcc\release\h3\source\cache\cache_file_codec_helpers.h
+guerilla_play.exe	tag_subsystem	.rdata	ascii	0xe778c8	0xe78cc8	c:\mcc\release\h3\source\cache\cache_file_builder_stream.cpp
+guerilla_play.exe	tag_subsystem	.rdata	ascii	0xe80058	0xe81458	c:\mcc\release\h3\source\tag_files\tag_file_remote_backend.cpp
+guerilla_play.exe	tag_subsystem	.rdata	ascii	0xe831f0	0xe845f0	c:\mcc\release\h3\source\cache\cache_file_codec_work.cpp
+guerilla_play.exe	tag_subsystem	.rdata	ascii	0xe84030	0xe85430	c:\mcc\release\h3\source\tag_files\tag_dependency_index.cpp
+guerilla_play.exe	tag_subsystem	.rdata	ascii	0xe84280	0xe85680	c:\mcc\release\h3\source\tag_files\tag_file_load_predictor_windows.cpp
+guerilla_play.exe	tag_subsystem	.rdata	ascii	0xe85250	0xe86650	c:\mcc\release\h3\source\tag_files\tag_file_backend_resource_manager.cpp
+guerilla_play.exe	tag_subsystem	.rdata	ascii	0xe87cc0	0xe890c0	c:\mcc\release\h3\source\scenario\scenario_zone_resource_attachment.cpp
+guerilla_play.exe	tag_subsystem	.rdata	ascii	0xe87d60	0xe89160	c:\mcc\release\h3\source\scenario\scenario_zone_set_multi_bsp.cpp
+guerilla_play.exe	tag_subsystem	.rdata	ascii	0xe943e8	0xe957e8	c:\mcc\release\h3\source\cache\cache_file_io_failure.cpp
+guerilla_play.exe	tag_subsystem	.rdata	ascii	0xe95cb0	0xe970b0	c:\mcc\release\h3\source\cache\cache_file_trans_eslib_codec.cpp
+guerilla_play.exe	tag_subsystem	.rdata	ascii	0xe962a0	0xe976a0	c:\mcc\release\h3\source\cache\cache_file_tag_resource_checksum.cpp
+guerilla_play.exe	tag_subsystem	.rdata	ascii	0xe966f0	0xe97af0	c:\mcc\release\h3\source\cache\cache_file_codec_helpers.cpp
+guerilla_play.exe	tag_subsystem	.rdata	ascii	0xe9a690	0xe9ba90	c:\mcc\release\h3\source\cache\cache_file_codec_transforms.h
+guerilla_play.exe	tag_subsystem	.rdata	ascii	0xe9a7b0	0xe9bbb0	c:\mcc\release\h3\source\cache\cache_file_codec_transforms.cpp
+guerilla_play.exe	tag_subsystem	.rdata	ascii	0xfa43b8	0xfa57b8	c:\mcc\release\h3\source\scenario\scenario_placement.cpp
+guerilla_play.exe	assertion_text	.rdata	ascii	0xfa7450	0xfa8850	assertion failed: ctx->cipher->block_size == 1 || ctx->cipher->block_size == 8 || ctx->cipher->block_size == 16
+guerilla_play.exe	assertion_text	.rdata	ascii	0xfa74c0	0xfa88c0	assertion failed: EVP_CIPHER_CTX_iv_length(ctx) <= (int)sizeof(ctx->iv)
+guerilla_play.exe	assertion_text	.rdata	ascii	0xfa7508	0xfa8908	assertion failed: bl <= (int)sizeof(ctx->buf)
+guerilla_play.exe	assertion_text	.rdata	ascii	0xfa7538	0xfa8938	assertion failed: b <= sizeof(ctx->buf)
+guerilla_play.exe	assertion_text	.rdata	ascii	0xfa7560	0xfa8960	assertion failed: b <= sizeof(ctx->final)
+guerilla_play.exe	assertion_text	.rdata	ascii	0xfa8400	0xfa9800	assertion failed: l <= sizeof(c->iv)
+guerilla_play.exe	assertion_text	.rdata	ascii	0xfa8428	0xfa9828	assertion failed: j <= sizeof(c->iv)
+guerilla_play.exe	assertion_text	.rdata	ascii	0xfd30e8	0xfd44e8	assertion failed: ctx->digest->md_size <= EVP_MAX_MD_SIZE
+guerilla_play.exe	assertion_text	.rdata	ascii	0xfd3760	0xfd4b60	assertion failed: keylen <= sizeof(key)
+guerilla_play.exe	assertion_text	.rdata	ascii	0xfdfad0	0xfe0ed0	assertion failed: EVP_CIPHER_key_length(cipher) <= (int)sizeof(md_tmp)
+guerilla_play.exe	assertion_text	.rdata	ascii	0xfdfb18	0xfe0f18	assertion failed: EVP_CIPHER_iv_length(cipher) <= 16
+guerilla_play.exe	assertion_text	.rdata	ascii	0xfe0c70	0xfe2070	assertion failed: l <= sizeof(iv)
+guerilla_play.exe	assertion_text	.rdata	ascii	0x100b958	0x100cd58	assertion failed: nkey <= EVP_MAX_KEY_LENGTH
+guerilla_play.exe	assertion_text	.rdata	ascii	0x100b988	0x100cd88	assertion failed: niv <= EVP_MAX_IV_LENGTH
+guerilla_play.exe	assertion_text	.rdata	ascii	0x100bb78	0x100cf78	assertion failed: ctx->length <= (int)sizeof(ctx->enc_data)
+guerilla_play.exe	assertion_text	.rdata	ascii	0x100bd28	0x100d128	assertion failed: ctx->buf_len >= ctx->buf_off
+guerilla_play.exe	assertion_text	.rdata	ascii	0x100bd58	0x100d158	assertion failed: ctx->buf_off + i < (int)sizeof(ctx->buf)
+guerilla_play.exe	assertion_text	.rdata	ascii	0x100bd98	0x100d198	assertion failed: ctx->buf_off < (int)sizeof(ctx->buf)
+guerilla_play.exe	assertion_text	.rdata	ascii	0x100bdd0	0x100d1d0	assertion failed: ctx->buf_len <= (int)sizeof(ctx->buf)
+guerilla_play.exe	assertion_text	.rdata	ascii	0x100be08	0x100d208	assertion failed: i <= n
+guerilla_play.exe	assertion_text	.rdata	ascii	0x100be28	0x100d228	assertion failed: ctx->buf_off <= (int)sizeof(ctx->buf)
+guerilla_play.exe	assertion_text	.rdata	ascii	0x100be60	0x100d260	assertion failed: ctx->tmp_len <= 3
+guerilla_play.exe	tool_link	.rsrc	utf16le	0x1592f88	0x467a788	Guerilla.exe
+sapien.exe	tag_subsystem	.rdata	ascii	0xd4f400	0xd50a00	c:\mcc\release\h3\source\sapien\scenario_object_placement_picker.cpp
+sapien.exe	tag_subsystem	.rdata	ascii	0xd58510	0xd59b10	c:\mcc\release\h3\source\sapien\scenario_nonobject_block_field_extractor.h
+sapien.exe	tag_subsystem	.rdata	ascii	0xd590c0	0xd5a6c0	c:\mcc\release\h3\source\sapien\scenario_object_node_information_factory.cpp
+sapien.exe	tag_subsystem	.rdata	ascii	0xd5ad30	0xd5c330	c:\mcc\release\h3\source\sapien\scenario_block_field_extractor.cpp
+sapien.exe	tag_subsystem	.rdata	ascii	0xd5b480	0xd5ca80	c:\mcc\release\h3\source\sapien\scenario_object_collection.cpp
+sapien.exe	tag_subsystem	.rdata	ascii	0xd61480	0xd62a80	c:\mcc\release\h3\source\sapien\scenario_object_node_helper.cpp
+sapien.exe	tag_subsystem	.rdata	ascii	0xd627f0	0xd63df0	c:\mcc\release\h3\source\sapien\scenario_type_list_dlg.cpp
+sapien.exe	tag_subsystem	.rdata	ascii	0xd9c0f0	0xd9d6f0	c:\mcc\release\h3\source\scenario\scenario_map_variant.h
+sapien.exe	tool_link	.rdata	ascii	0xe35690	0xe36c90	Assert hit in an untracked build of ManagedBlam:
+sapien.exe	assertion_text	.rdata	ascii	0xe35748	0xe36d48	### ASSERTION FAILED:
+sapien.exe	tag_subsystem	.rdata	ascii	0xe3a2e8	0xe3b8e8	c:\mcc\release\h3\source\tag_files\tag_groups.cpp
+sapien.exe	tag_subsystem	.rdata	ascii	0xe43ad0	0xe450d0	c:\mcc\release\h3\source\tag_files\tag_files.cpp
+sapien.exe	tag_subsystem	.rdata	ascii	0xe505f0	0xe51bf0	c:\mcc\release\h3\source\scenario\scenario_object_definitions.cpp
+sapien.exe	tag_subsystem	.rdata	ascii	0xe53d00	0xe55300	c:\mcc\release\h3\source\scenario\scenario.cpp
+sapien.exe	runtime_command	.rdata	ascii	0xe56920	0xe57f20	game_variant
+sapien.exe	runtime_command	.rdata	ascii	0xe5e208	0xe5f808	map_name
+sapien.exe	runtime_command	.rdata	ascii	0xe73120	0xe74720	game_start
+sapien.exe	tag_subsystem	.rdata	ascii	0xe74a38	0xe76038	c:\mcc\release\h3\source\scenario\scenario_definitions.cpp
+sapien.exe	tag_subsystem	.rdata	ascii	0xe7f4f8	0xe80af8	c:\mcc\release\h3\source\scenario\scenario_trigger_volumes.cpp
+sapien.exe	tag_subsystem	.rdata	ascii	0xe88b10	0xe8a110	c:\mcc\release\h3\source\scenario\scenario_resource_definitions.cpp
+sapien.exe	tag_subsystem	.rdata	ascii	0xe8b8b0	0xe8ceb0	c:\mcc\release\h3\source\scenario\scenario_decorator_definitions.cpp
+sapien.exe	tag_subsystem	.rdata	ascii	0xe9bc40	0xe9d240	c:\mcc\release\h3\source\scenario\scenario_designer_zones_definitions.cpp
+sapien.exe	tag_subsystem	.rdata	ascii	0xee55b8	0xee6bb8	c:\mcc\release\h3\source\scenario\scenario_map_variant.cpp
+sapien.exe	tool_link	.rdata	ascii	0xeed298	0xeee898	\tool.exe
+sapien.exe	tag_subsystem	.rdata	ascii	0xf090d0	0xf0a6d0	c:\mcc\release\h3\source\scenario\scenario_lightmap_definitions.cpp
+sapien.exe	tag_subsystem	.rdata	ascii	0xf0a180	0xf0b780	c:\mcc\release\h3\source\scenario\scenario_faux_data_definitions.cpp
+sapien.exe	tag_subsystem	.rdata	ascii	0xf1e790	0xf1fd90	c:\mcc\release\h3\source\cache\cache_file_builder_tag_resource_manager.cpp
+sapien.exe	tag_subsystem	.rdata	ascii	0xf218a0	0xf22ea0	c:\mcc\release\h3\source\cache\cache_file_builder_sharing_optimizer.cpp
+sapien.exe	tag_subsystem	.rdata	ascii	0xf22710	0xf23d10	c:\mcc\release\h3\source\tag_files\tag_dependency_definitions.cpp
+sapien.exe	tag_subsystem	.rdata	ascii	0xf26958	0xf27f58	c:\mcc\release\h3\source\cache\cache_file_builder.cpp
+sapien.exe	tag_subsystem	.rdata	ascii	0xf2b088	0xf2c688	c:\mcc\release\h3\source\tag_files\tag_files_sync.cpp
+sapien.exe	tag_subsystem	.rdata	ascii	0xf62260	0xf63860	c:\mcc\release\h3\source\scenario\scenario_zone_resource_set.cpp
+sapien.exe	tag_subsystem	.rdata	ascii	0xf62d68	0xf64368	c:\mcc\release\h3\source\scenario\scenario_load_parameters.cpp
+sapien.exe	tag_subsystem	.rdata	ascii	0xf63170	0xf64770	c:\mcc\release\h3\source\scenario\scenario_pvs.cpp
+sapien.exe	tag_subsystem	.rdata	ascii	0xf638e8	0xf64ee8	c:\mcc\release\h3\source\scenario\scenario_pvs_builder.cpp
+sapien.exe	tag_subsystem	.rdata	ascii	0xf65568	0xf66b68	c:\mcc\release\h3\source\scenario\scenario_zone_resources.cpp
+sapien.exe	tag_subsystem	.rdata	ascii	0xf66170	0xf67770	c:\mcc\release\h3\source\scenario\scenario_audibility_builder.cpp
+sapien.exe	tool_command	.rdata	ascii	0xf98d58	0xf9a358	net_build_map_variant
+sapien.exe	tool_command	.rdata	ascii	0xfa41c8	0xfa57c8	ai_verify_tags
+sapien.exe	tag_subsystem	.rdata	ascii	0xfb23b0	0xfb39b0	c:\mcc\release\h3\source\scenario\scenario_zone_debugger_definitions.cpp
+sapien.exe	tag_subsystem	.rdata	ascii	0xfb2460	0xfb3a60	c:\mcc\release\h3\source\scenario\scenario_cubemap_definitions.cpp
+sapien.exe	tag_subsystem	.rdata	ascii	0xfb5978	0xfb6f78	c:\mcc\release\h3\source\scenario\scenario_soft_ceilings.cpp
+sapien.exe	tag_subsystem	.rdata	ascii	0xfba098	0xfbb698	c:\mcc\release\h3\source\cache\cache_files.cpp
+sapien.exe	tag_subsystem	.rdata	ascii	0xfba740	0xfbbd40	c:\mcc\release\h3\source\tag_files\tag_groups_tool.cpp
+sapien.exe	tag_subsystem	.rdata	ascii	0xfbc0d0	0xfbd6d0	c:\mcc\release\h3\source\scenario\scenario_sky.cpp
+sapien.exe	tag_subsystem	.rdata	ascii	0xfbc188	0xfbd788	c:\mcc\release\h3\source\scenario\scenario_interpolators.cpp
+sapien.exe	tag_subsystem	.rdata	ascii	0xfbc3a0	0xfbd9a0	c:\mcc\release\h3\source\scenario\scenario_kill_trigger_volumes.cpp
+sapien.exe	tag_subsystem	.rdata	ascii	0xfbe718	0xfbfd18	c:\mcc\release\h3\source\cache\cache_files_windows.cpp
+sapien.exe	tag_subsystem	.rdata	ascii	0xfcf960	0xfd0f60	c:\mcc\release\h3\source\tag_files\tag_files_sync_pc.cpp
+sapien.exe	tag_subsystem	.rdata	ascii	0xfd3f88	0xfd5588	c:\mcc\release\h3\source\cache\cache_file_builder_stream.cpp
+sapien.exe	tag_subsystem	.rdata	ascii	0xfd4b38	0xfd6138	c:\mcc\release\h3\source\cache\cache_file_tag_api_interop.cpp
+sapien.exe	tag_subsystem	.rdata	ascii	0xfffdb0	0x10013b0	c:\mcc\release\h3\source\scenario\scenario_lightmap_matching.cpp
+sapien.exe	tag_subsystem	.rdata	ascii	0x1001f08	0x1003508	c:\mcc\release\h3\source\cache\cache_file_builder_reports.cpp
+sapien.exe	tag_subsystem	.rdata	ascii	0x10021b8	0x10037b8	c:\mcc\release\h3\source\tag_files\tag_file_index.cpp
+sapien.exe	tag_subsystem	.rdata	ascii	0x10029b0	0x1003fb0	c:\mcc\release\h3\source\tag_files\tag_file_index_builders.cpp
+sapien.exe	tag_subsystem	.rdata	ascii	0x1003e30	0x1005430	c:\mcc\release\h3\source\cache\cache_file_eslib_codec.cpp
+sapien.exe	tag_subsystem	.rdata	ascii	0x1004078	0x1005678	c:\mcc\release\h3\source\cache\cache_file_codec_helpers.h
+sapien.exe	tag_subsystem	.rdata	ascii	0x1005360	0x1006960	c:\mcc\release\h3\source\tag_files\tag_file_interface.cpp
+sapien.exe	tool_command	.rdata	ascii	0x100a498	0x100ba98	tag_build_cache
+sapien.exe	tag_subsystem	.rdata	ascii	0x100be28	0x100d428	c:\mcc\release\h3\source\cache\cache_file_bulk_reader.cpp
+sapien.exe	tag_subsystem	.rdata	ascii	0x100eb10	0x1010110	c:\mcc\release\h3\source\scenario\scenario_zone_resource_attachment.cpp
+sapien.exe	tag_subsystem	.rdata	ascii	0x100ebb0	0x10101b0	c:\mcc\release\h3\source\scenario\scenario_zone_set_multi_bsp.cpp
+sapien.exe	tag_subsystem	.rdata	ascii	0x100ffe0	0x10115e0	c:\mcc\release\h3\source\cache\cache_file_io_failure.cpp
+sapien.exe	runtime_command	.rdata	ascii	0x101a5d0	0x101bbd0	debug_menu_init.txt
+sapien.exe	tag_subsystem	.rdata	ascii	0x101d830	0x101ee30	c:\mcc\release\h3\source\cache\cache_file_trans_eslib_codec.cpp
+sapien.exe	tag_subsystem	.rdata	ascii	0x101de20	0x101f420	c:\mcc\release\h3\source\cache\cache_file_tag_resource_checksum.cpp
+sapien.exe	tag_subsystem	.rdata	ascii	0x101e270	0x101f870	c:\mcc\release\h3\source\cache\cache_file_codec_helpers.cpp
+sapien.exe	tag_subsystem	.rdata	ascii	0x1021668	0x1022c68	c:\mcc\release\h3\source\tag_files\tag_file_remote_backend.cpp
+sapien.exe	tag_subsystem	.rdata	ascii	0x1021fb8	0x10235b8	c:\mcc\release\h3\source\tag_files\tag_dependency_index.cpp
+sapien.exe	tag_subsystem	.rdata	ascii	0x10223d0	0x10239d0	c:\mcc\release\h3\source\tag_files\tag_file_load_predictor_windows.cpp
+sapien.exe	tag_subsystem	.rdata	ascii	0x1022fa0	0x10245a0	c:\mcc\release\h3\source\tag_files\tag_file_backend_resource_manager.cpp
+sapien.exe	tag_subsystem	.rdata	ascii	0x1025c90	0x1027290	c:\mcc\release\h3\source\cache\cache_file_codec_work.cpp
+sapien.exe	tag_subsystem	.rdata	ascii	0x1029148	0x102a748	c:\mcc\release\h3\source\cache\cache_file_codec_transforms.h
+sapien.exe	tag_subsystem	.rdata	ascii	0x1029268	0x102a868	c:\mcc\release\h3\source\cache\cache_file_codec_transforms.cpp
+sapien.exe	tag_subsystem	.rdata	ascii	0x1136c20	0x1138220	c:\mcc\release\h3\source\scenario\scenario_map_variant_utilities.cpp
+sapien.exe	tag_subsystem	.rdata	ascii	0x1137140	0x1138740	c:\mcc\release\h3\source\scenario\scenario_placement.cpp
+sapien.exe	assertion_text	.rdata	ascii	0x1139600	0x113ac00	assertion failed: ctx->cipher->block_size == 1 || ctx->cipher->block_size == 8 || ctx->cipher->block_size == 16
+sapien.exe	assertion_text	.rdata	ascii	0x1139670	0x113ac70	assertion failed: EVP_CIPHER_CTX_iv_length(ctx) <= (int)sizeof(ctx->iv)
+sapien.exe	assertion_text	.rdata	ascii	0x11396b8	0x113acb8	assertion failed: bl <= (int)sizeof(ctx->buf)
+sapien.exe	assertion_text	.rdata	ascii	0x11396e8	0x113ace8	assertion failed: b <= sizeof(ctx->buf)
+sapien.exe	assertion_text	.rdata	ascii	0x1139710	0x113ad10	assertion failed: b <= sizeof(ctx->final)
+sapien.exe	assertion_text	.rdata	ascii	0x113a5b0	0x113bbb0	assertion failed: l <= sizeof(c->iv)
+sapien.exe	assertion_text	.rdata	ascii	0x113a5d8	0x113bbd8	assertion failed: j <= sizeof(c->iv)
+sapien.exe	assertion_text	.rdata	ascii	0x1165298	0x1166898	assertion failed: ctx->digest->md_size <= EVP_MAX_MD_SIZE
+sapien.exe	assertion_text	.rdata	ascii	0x1165910	0x1166f10	assertion failed: keylen <= sizeof(key)
+sapien.exe	assertion_text	.rdata	ascii	0x1171c80	0x1173280	assertion failed: EVP_CIPHER_key_length(cipher) <= (int)sizeof(md_tmp)
+sapien.exe	assertion_text	.rdata	ascii	0x1171cc8	0x11732c8	assertion failed: EVP_CIPHER_iv_length(cipher) <= 16
+sapien.exe	assertion_text	.rdata	ascii	0x1172e20	0x1174420	assertion failed: l <= sizeof(iv)
+sapien.exe	assertion_text	.rdata	ascii	0x119db08	0x119f108	assertion failed: nkey <= EVP_MAX_KEY_LENGTH
+sapien.exe	assertion_text	.rdata	ascii	0x119db38	0x119f138	assertion failed: niv <= EVP_MAX_IV_LENGTH
+sapien.exe	assertion_text	.rdata	ascii	0x119dd28	0x119f328	assertion failed: ctx->length <= (int)sizeof(ctx->enc_data)
+sapien.exe	assertion_text	.rdata	ascii	0x119ded8	0x119f4d8	assertion failed: ctx->buf_len >= ctx->buf_off
+sapien.exe	assertion_text	.rdata	ascii	0x119df08	0x119f508	assertion failed: ctx->buf_off + i < (int)sizeof(ctx->buf)
+sapien.exe	assertion_text	.rdata	ascii	0x119df48	0x119f548	assertion failed: ctx->buf_off < (int)sizeof(ctx->buf)
+sapien.exe	assertion_text	.rdata	ascii	0x119df80	0x119f580	assertion failed: ctx->buf_len <= (int)sizeof(ctx->buf)
+sapien.exe	assertion_text	.rdata	ascii	0x119dfb8	0x119f5b8	assertion failed: i <= n
+sapien.exe	assertion_text	.rdata	ascii	0x119dfd8	0x119f5d8	assertion failed: ctx->buf_off <= (int)sizeof(ctx->buf)
+sapien.exe	assertion_text	.rdata	ascii	0x119e010	0x119f610	assertion failed: ctx->tmp_len <= 3
+sapien.exe	tool_link	.rsrc	utf16le	0x17861a0	0x4a3c3a0	sapien.exe
+sapien_play.exe	tag_subsystem	.rdata	ascii	0xd4e700	0xd4f700	c:\mcc\release\h3\source\sapien\scenario_object_placement_picker.cpp
+sapien_play.exe	tag_subsystem	.rdata	ascii	0xd57810	0xd58810	c:\mcc\release\h3\source\sapien\scenario_nonobject_block_field_extractor.h
+sapien_play.exe	tag_subsystem	.rdata	ascii	0xd583c0	0xd593c0	c:\mcc\release\h3\source\sapien\scenario_object_node_information_factory.cpp
+sapien_play.exe	tag_subsystem	.rdata	ascii	0xd5a030	0xd5b030	c:\mcc\release\h3\source\sapien\scenario_block_field_extractor.cpp
+sapien_play.exe	tag_subsystem	.rdata	ascii	0xd5a780	0xd5b780	c:\mcc\release\h3\source\sapien\scenario_object_collection.cpp
+sapien_play.exe	tag_subsystem	.rdata	ascii	0xd607c0	0xd617c0	c:\mcc\release\h3\source\sapien\scenario_object_node_helper.cpp
+sapien_play.exe	tag_subsystem	.rdata	ascii	0xd61b40	0xd62b40	c:\mcc\release\h3\source\sapien\scenario_type_list_dlg.cpp
+sapien_play.exe	tag_subsystem	.rdata	ascii	0xd95120	0xd96120	c:\mcc\release\h3\source\scenario\scenario_map_variant.h
+sapien_play.exe	tool_link	.rdata	ascii	0xe28d00	0xe29d00	Assert hit in an untracked build of ManagedBlam:
+sapien_play.exe	assertion_text	.rdata	ascii	0xe28db8	0xe29db8	### ASSERTION FAILED:
+sapien_play.exe	tag_subsystem	.rdata	ascii	0xe2bea8	0xe2cea8	c:\mcc\release\h3\source\tag_files\tag_groups.cpp
+sapien_play.exe	tag_subsystem	.rdata	ascii	0xe33be0	0xe34be0	c:\mcc\release\h3\source\tag_files\tag_files.cpp
+sapien_play.exe	tag_subsystem	.rdata	ascii	0xe40010	0xe41010	c:\mcc\release\h3\source\scenario\scenario_object_definitions.cpp
+sapien_play.exe	tag_subsystem	.rdata	ascii	0xe43730	0xe44730	c:\mcc\release\h3\source\scenario\scenario.cpp
+sapien_play.exe	runtime_command	.rdata	ascii	0xe46288	0xe47288	game_variant
+sapien_play.exe	runtime_command	.rdata	ascii	0xe4dbb0	0xe4ebb0	map_name
+sapien_play.exe	runtime_command	.rdata	ascii	0xe62ae0	0xe63ae0	game_start
+sapien_play.exe	tag_subsystem	.rdata	ascii	0xe64248	0xe65248	c:\mcc\release\h3\source\scenario\scenario_definitions.cpp
+sapien_play.exe	tag_subsystem	.rdata	ascii	0xe6e748	0xe6f748	c:\mcc\release\h3\source\scenario\scenario_trigger_volumes.cpp
+sapien_play.exe	tag_subsystem	.rdata	ascii	0xe78c00	0xe79c00	c:\mcc\release\h3\source\scenario\scenario_resource_definitions.cpp
+sapien_play.exe	tag_subsystem	.rdata	ascii	0xe7b3b0	0xe7c3b0	c:\mcc\release\h3\source\scenario\scenario_decorator_definitions.cpp
+sapien_play.exe	tag_subsystem	.rdata	ascii	0xe8acb0	0xe8bcb0	c:\mcc\release\h3\source\scenario\scenario_designer_zones_definitions.cpp
+sapien_play.exe	tag_subsystem	.rdata	ascii	0xecf630	0xed0630	c:\mcc\release\h3\source\scenario\scenario_map_variant.cpp
+sapien_play.exe	tool_link	.rdata	ascii	0xed58c0	0xed68c0	\tool.exe
+sapien_play.exe	tag_subsystem	.rdata	ascii	0xef05a0	0xef15a0	c:\mcc\release\h3\source\scenario\scenario_lightmap_definitions.cpp
+sapien_play.exe	tag_subsystem	.rdata	ascii	0xf08420	0xf09420	c:\mcc\release\h3\source\cache\cache_file_builder_tag_resource_manager.cpp
+sapien_play.exe	tag_subsystem	.rdata	ascii	0xf08e80	0xf09e80	c:\mcc\release\h3\source\cache\cache_file_builder_sharing_optimizer.cpp
+sapien_play.exe	tag_subsystem	.rdata	ascii	0xf09ac0	0xf0aac0	c:\mcc\release\h3\source\tag_files\tag_dependency_definitions.cpp
+sapien_play.exe	tag_subsystem	.rdata	ascii	0xf0d970	0xf0e970	c:\mcc\release\h3\source\cache\cache_file_builder.cpp
+sapien_play.exe	tag_subsystem	.rdata	ascii	0xf11d78	0xf12d78	c:\mcc\release\h3\source\tag_files\tag_files_sync.cpp
+sapien_play.exe	tag_subsystem	.rdata	ascii	0xf48a90	0xf49a90	c:\mcc\release\h3\source\scenario\scenario_zone_resource_set.cpp
+sapien_play.exe	tag_subsystem	.rdata	ascii	0xf496f8	0xf4a6f8	c:\mcc\release\h3\source\scenario\scenario_load_parameters.cpp
+sapien_play.exe	tag_subsystem	.rdata	ascii	0xf499a0	0xf4a9a0	c:\mcc\release\h3\source\scenario\scenario_pvs.cpp
+sapien_play.exe	tag_subsystem	.rdata	ascii	0xf4a118	0xf4b118	c:\mcc\release\h3\source\scenario\scenario_pvs_builder.cpp
+sapien_play.exe	tag_subsystem	.rdata	ascii	0xf4bc38	0xf4cc38	c:\mcc\release\h3\source\scenario\scenario_zone_resources.cpp
+sapien_play.exe	tag_subsystem	.rdata	ascii	0xf4c840	0xf4d840	c:\mcc\release\h3\source\scenario\scenario_audibility_builder.cpp
+sapien_play.exe	tool_command	.rdata	ascii	0xf79f18	0xf7af18	net_build_map_variant
+sapien_play.exe	tool_command	.rdata	ascii	0xf863d0	0xf873d0	ai_verify_tags
+sapien_play.exe	tag_subsystem	.rdata	ascii	0xf98be0	0xf99be0	c:\mcc\release\h3\source\scenario\scenario_cubemap_definitions.cpp
+sapien_play.exe	tag_subsystem	.rdata	ascii	0xf9bd38	0xf9cd38	c:\mcc\release\h3\source\scenario\scenario_soft_ceilings.cpp
+sapien_play.exe	tag_subsystem	.rdata	ascii	0xf9fec0	0xfa0ec0	c:\mcc\release\h3\source\cache\cache_files.cpp
+sapien_play.exe	tag_subsystem	.rdata	ascii	0xfa0560	0xfa1560	c:\mcc\release\h3\source\tag_files\tag_groups_tool.cpp
+sapien_play.exe	tag_subsystem	.rdata	ascii	0xfa1ee0	0xfa2ee0	c:\mcc\release\h3\source\scenario\scenario_sky.cpp
+sapien_play.exe	tag_subsystem	.rdata	ascii	0xfa1f98	0xfa2f98	c:\mcc\release\h3\source\scenario\scenario_interpolators.cpp
+sapien_play.exe	tag_subsystem	.rdata	ascii	0xfa21b0	0xfa31b0	c:\mcc\release\h3\source\scenario\scenario_kill_trigger_volumes.cpp
+sapien_play.exe	tag_subsystem	.rdata	ascii	0xfa4528	0xfa5528	c:\mcc\release\h3\source\cache\cache_files_windows.cpp
+sapien_play.exe	tag_subsystem	.rdata	ascii	0xfb43b0	0xfb53b0	c:\mcc\release\h3\source\tag_files\tag_files_sync_pc.cpp
+sapien_play.exe	tag_subsystem	.rdata	ascii	0xfb7b98	0xfb8b98	c:\mcc\release\h3\source\cache\cache_file_builder_stream.cpp
+sapien_play.exe	tag_subsystem	.rdata	ascii	0xfb8748	0xfb9748	c:\mcc\release\h3\source\cache\cache_file_tag_api_interop.cpp
+sapien_play.exe	tag_subsystem	.rdata	ascii	0xfe58a8	0xfe68a8	c:\mcc\release\h3\source\cache\cache_file_builder_reports.cpp
+sapien_play.exe	tag_subsystem	.rdata	ascii	0xfe5bd8	0xfe6bd8	c:\mcc\release\h3\source\tag_files\tag_file_index.cpp
+sapien_play.exe	tag_subsystem	.rdata	ascii	0xfe6330	0xfe7330	c:\mcc\release\h3\source\tag_files\tag_file_index_builders.cpp
+sapien_play.exe	tag_subsystem	.rdata	ascii	0xfe7840	0xfe8840	c:\mcc\release\h3\source\cache\cache_file_eslib_codec.cpp
+sapien_play.exe	tag_subsystem	.rdata	ascii	0xfe7a88	0xfe8a88	c:\mcc\release\h3\source\cache\cache_file_codec_helpers.h
+sapien_play.exe	tag_subsystem	.rdata	ascii	0xfe8d20	0xfe9d20	c:\mcc\release\h3\source\tag_files\tag_file_interface.cpp
+sapien_play.exe	tool_command	.rdata	ascii	0xfede68	0xfeee68	tag_build_cache
+sapien_play.exe	tag_subsystem	.rdata	ascii	0xfef7a8	0xff07a8	c:\mcc\release\h3\source\cache\cache_file_bulk_reader.cpp
+sapien_play.exe	tag_subsystem	.rdata	ascii	0xff23c0	0xff33c0	c:\mcc\release\h3\source\scenario\scenario_zone_resource_attachment.cpp
+sapien_play.exe	tag_subsystem	.rdata	ascii	0xff2460	0xff3460	c:\mcc\release\h3\source\scenario\scenario_zone_set_multi_bsp.cpp
+sapien_play.exe	tag_subsystem	.rdata	ascii	0xff72d0	0xff82d0	c:\mcc\release\h3\source\cache\cache_file_io_failure.cpp
+sapien_play.exe	runtime_command	.rdata	ascii	0xffdab0	0xffeab0	debug_menu_init.txt
+sapien_play.exe	tag_subsystem	.rdata	ascii	0x1000bb0	0x1001bb0	c:\mcc\release\h3\source\cache\cache_file_trans_eslib_codec.cpp
+sapien_play.exe	tag_subsystem	.rdata	ascii	0x10011a0	0x10021a0	c:\mcc\release\h3\source\cache\cache_file_tag_resource_checksum.cpp
+sapien_play.exe	tag_subsystem	.rdata	ascii	0x10015f0	0x10025f0	c:\mcc\release\h3\source\cache\cache_file_codec_helpers.cpp
+sapien_play.exe	tag_subsystem	.rdata	ascii	0x10049b8	0x10059b8	c:\mcc\release\h3\source\tag_files\tag_file_remote_backend.cpp
+sapien_play.exe	tag_subsystem	.rdata	ascii	0x10054c0	0x10064c0	c:\mcc\release\h3\source\tag_files\tag_dependency_index.cpp
+sapien_play.exe	tag_subsystem	.rdata	ascii	0x1005710	0x1006710	c:\mcc\release\h3\source\tag_files\tag_file_load_predictor_windows.cpp
+sapien_play.exe	tag_subsystem	.rdata	ascii	0x10062e0	0x10072e0	c:\mcc\release\h3\source\tag_files\tag_file_backend_resource_manager.cpp
+sapien_play.exe	tag_subsystem	.rdata	ascii	0x1008f50	0x1009f50	c:\mcc\release\h3\source\cache\cache_file_codec_work.cpp
+sapien_play.exe	tag_subsystem	.rdata	ascii	0x100c3c0	0x100d3c0	c:\mcc\release\h3\source\cache\cache_file_codec_transforms.h
+sapien_play.exe	tag_subsystem	.rdata	ascii	0x100c4e0	0x100d4e0	c:\mcc\release\h3\source\cache\cache_file_codec_transforms.cpp
+sapien_play.exe	tag_subsystem	.rdata	ascii	0x11129c0	0x11139c0	c:\mcc\release\h3\source\scenario\scenario_map_variant_utilities.cpp
+sapien_play.exe	tag_subsystem	.rdata	ascii	0x1112ed0	0x1113ed0	c:\mcc\release\h3\source\scenario\scenario_placement.cpp
+sapien_play.exe	assertion_text	.rdata	ascii	0x1115320	0x1116320	assertion failed: ctx->cipher->block_size == 1 || ctx->cipher->block_size == 8 || ctx->cipher->block_size == 16
+sapien_play.exe	assertion_text	.rdata	ascii	0x1115390	0x1116390	assertion failed: EVP_CIPHER_CTX_iv_length(ctx) <= (int)sizeof(ctx->iv)
+sapien_play.exe	assertion_text	.rdata	ascii	0x11153d8	0x11163d8	assertion failed: bl <= (int)sizeof(ctx->buf)
+sapien_play.exe	assertion_text	.rdata	ascii	0x1115408	0x1116408	assertion failed: b <= sizeof(ctx->buf)
+sapien_play.exe	assertion_text	.rdata	ascii	0x1115430	0x1116430	assertion failed: b <= sizeof(ctx->final)
+sapien_play.exe	assertion_text	.rdata	ascii	0x11162d0	0x11172d0	assertion failed: l <= sizeof(c->iv)
+sapien_play.exe	assertion_text	.rdata	ascii	0x11162f8	0x11172f8	assertion failed: j <= sizeof(c->iv)
+sapien_play.exe	assertion_text	.rdata	ascii	0x1140fc8	0x1141fc8	assertion failed: ctx->digest->md_size <= EVP_MAX_MD_SIZE
+sapien_play.exe	assertion_text	.rdata	ascii	0x1141640	0x1142640	assertion failed: keylen <= sizeof(key)
+sapien_play.exe	assertion_text	.rdata	ascii	0x114d9b0	0x114e9b0	assertion failed: EVP_CIPHER_key_length(cipher) <= (int)sizeof(md_tmp)
+sapien_play.exe	assertion_text	.rdata	ascii	0x114d9f8	0x114e9f8	assertion failed: EVP_CIPHER_iv_length(cipher) <= 16
+sapien_play.exe	assertion_text	.rdata	ascii	0x114eb50	0x114fb50	assertion failed: l <= sizeof(iv)
+sapien_play.exe	assertion_text	.rdata	ascii	0x1179838	0x117a838	assertion failed: nkey <= EVP_MAX_KEY_LENGTH
+sapien_play.exe	assertion_text	.rdata	ascii	0x1179868	0x117a868	assertion failed: niv <= EVP_MAX_IV_LENGTH
+sapien_play.exe	assertion_text	.rdata	ascii	0x1179a58	0x117aa58	assertion failed: ctx->length <= (int)sizeof(ctx->enc_data)
+sapien_play.exe	assertion_text	.rdata	ascii	0x1179c08	0x117ac08	assertion failed: ctx->buf_len >= ctx->buf_off
+sapien_play.exe	assertion_text	.rdata	ascii	0x1179c38	0x117ac38	assertion failed: ctx->buf_off + i < (int)sizeof(ctx->buf)
+sapien_play.exe	assertion_text	.rdata	ascii	0x1179c78	0x117ac78	assertion failed: ctx->buf_off < (int)sizeof(ctx->buf)
+sapien_play.exe	assertion_text	.rdata	ascii	0x1179cb0	0x117acb0	assertion failed: ctx->buf_len <= (int)sizeof(ctx->buf)
+sapien_play.exe	assertion_text	.rdata	ascii	0x1179ce8	0x117ace8	assertion failed: i <= n
+sapien_play.exe	assertion_text	.rdata	ascii	0x1179d08	0x117ad08	assertion failed: ctx->buf_off <= (int)sizeof(ctx->buf)
+sapien_play.exe	assertion_text	.rdata	ascii	0x1179d40	0x117ad40	assertion failed: ctx->tmp_len <= 3
+sapien_play.exe	tool_link	.rsrc	utf16le	0x17439a0	0x48df3a0	sapien.exe
